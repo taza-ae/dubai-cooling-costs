@@ -1,0 +1,1 @@
+ERA5 hourly data read through the dubai-climate cache; last local hour in the cache: 2026-12-11 03:00:00

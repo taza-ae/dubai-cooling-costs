@@ -1,0 +1,33 @@
+{
+  "about": "Tariffs the model prices cooling with. The DEWA figures are not collected here: they are the records of https://github.com/taza-ae/dubai-home-running-costs (rules/electricity.json), named by their id, with the date that repository last checked them. tests/test_tariffs.py fails if the two repositories disagree.",
+  "dewa": {
+    "from": "dubai-home-running-costs",
+    "checked": "2026-12-13",
+    "electricity_slabs": {"rule": "dewa.electricity_slabs", "value": [
+      {"up_to_kwh": 2000, "aed_per_kwh": 0.23}, {"up_to_kwh": 4000, "aed_per_kwh": 0.28},
+      {"up_to_kwh": 6000, "aed_per_kwh": 0.32}, {"up_to_kwh": null, "aed_per_kwh": 0.38}]},
+    "fuel_surcharge_aed_per_kwh": {"rule": "dewa.electricity_fuel_surcharge", "value": 0.06, "month": "2026-12"},
+    "vat": {"rule": "dewa.vat", "value": 0.05}
+  },
+  "district_cooling": {
+    "empower": {
+      "provider": "Emirates Central Cooling Systems Corporation (Empower)",
+      "consumption_aed_per_ton_hour": 0.568,
+      "capacity_aed_per_ton_year": 750,
+      "capacity_aed_per_ton_year_acquired_networks": 900,
+      "fuel_surcharge_aed_per_ton_hour_range": [0.047, 0.083],
+      "connection_aed_per_unit_once": 2000,
+      "source": "empower_prospectus",
+      "where": "pages 59 and 60, 'Tariff Structure' and the table of tariffs",
+      "as_of": "2022-10-24",
+      "note": "Consumption charge unchanged since 2011 and the AED 750 capacity ('demand') charge since 2003, according to the prospectus. Any change needs the approval of the Dubai Supreme Council of Energy."
+    },
+    "emicool": {
+      "provider": "Emirates District Cooling (Emicool)",
+      "published": "structure only: a yearly capacity charge per ton of contracted capacity paid in twelve parts whether or not the home is cooled, a consumption charge per ton-hour, the DEWA fuel surcharge passed on, a monthly metering charge, a deposit of eight months of the capacity charge. No rates are on its website.",
+      "source": "emicool_faq"
+    },
+    "vat": 0.05,
+    "vat_basis": "assumption: UAE VAT at the standard rate of 5% on the cooling bill, as on electricity"
+  }
+}

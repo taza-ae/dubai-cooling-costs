@@ -1,0 +1,105 @@
+{
+  "about": "Every assumption of the model in one file. 'basis' says where a value comes from: a source id of SOURCES.md, or the word 'assumption' with the reasoning. Change any of them in the calculator or in estimate().",
+  "homes": {
+    "studio": {
+      "label": {"en": "Studio flat, 40 m²", "ar": "شقة استوديو، 40 م²"},
+      "floor_area_m2": 40, "ceiling_height_m": 2.8, "outside_wall_m2": 14, "window_share": 0.5, "roof_m2": 0,
+      "people": 1.5, "other_electricity_kwh_month": 200,
+      "basis": "assumption: a flat on a middle floor with one outside wall 5 m wide, half of it glass; no roof or ground contact; neighbours on the other sides at the same temperature"
+    },
+    "flat_1br": {
+      "label": {"en": "One-bedroom flat, 70 m²", "ar": "شقة بغرفة نوم واحدة، 70 م²"},
+      "floor_area_m2": 70, "ceiling_height_m": 2.8, "outside_wall_m2": 24, "window_share": 0.5, "roof_m2": 0,
+      "people": 2, "other_electricity_kwh_month": 280,
+      "basis": "assumption: a flat on a middle floor with 8.6 m of outside wall, half of it glass"
+    },
+    "flat_2br": {
+      "label": {"en": "Two-bedroom flat, 120 m²", "ar": "شقة بغرفتي نوم، 120 م²"},
+      "floor_area_m2": 120, "ceiling_height_m": 2.8, "outside_wall_m2": 45, "window_share": 0.45, "roof_m2": 0,
+      "people": 3, "other_electricity_kwh_month": 400,
+      "basis": "assumption: a corner flat on a middle floor with 16 m of outside wall"
+    },
+    "townhouse_3br": {
+      "label": {"en": "Three-bedroom townhouse, 200 m²", "ar": "تاون هاوس بثلاث غرف نوم، 200 م²"},
+      "floor_area_m2": 200, "ceiling_height_m": 3.0, "outside_wall_m2": 110, "window_share": 0.25, "roof_m2": 100,
+      "people": 4, "other_electricity_kwh_month": 600,
+      "basis": "assumption: two floors in the middle of a row, front and back walls 7 m wide plus part of the sides, its own roof"
+    },
+    "villa_4br": {
+      "label": {"en": "Four-bedroom villa, 350 m²", "ar": "فيلا بأربع غرف نوم، 350 م²"},
+      "floor_area_m2": 350, "ceiling_height_m": 3.0, "outside_wall_m2": 320, "window_share": 0.2, "roof_m2": 175,
+      "people": 5, "other_electricity_kwh_month": 1000,
+      "basis": "assumption: a detached house of two floors, about 13 m by 13.5 m, all four walls and the roof outside"
+    }
+  },
+  "envelopes": {
+    "current_rules": {
+      "label": {"en": "Built to the current rules: insulated, double glazing", "ar": "مبني وفق القواعد الحالية: معزول وزجاج مزدوج"},
+      "wall_u": 0.57, "roof_u": 0.30, "window_u": 2.1, "window_g": 0.35,
+      "basis": "najini2020 Table 1, column Al Sa'fat: wall 0.57, roof 0.3, glazing 2.1 W/m²K with shading coefficient 0.40; g (solar heat gain coefficient) = 0.40 x 0.87"
+    },
+    "earlier_insulated": {
+      "label": {"en": "Insulated, older glazing (about 2003 to 2013)", "ar": "معزول بزجاج أقدم (نحو 2003 إلى 2013)"},
+      "wall_u": 0.57, "roof_u": 0.44, "window_u": 3.28, "window_g": 0.35,
+      "basis": "najini2020 Table 1, reference building: wall 0.57, roof 0.44, glazing 3.28 W/m²K with shading coefficient 0.40. Reading these as the practice before the green building rules is ours"
+    },
+    "uninsulated": {
+      "label": {"en": "Not insulated, single glazing (older buildings)", "ar": "غير معزول وزجاج مفرد (مبانٍ أقدم)"},
+      "wall_u": 2.0, "roof_u": 1.0, "window_u": 5.7, "window_g": 0.6,
+      "basis": "assumption: plastered hollow concrete block, concrete roof with screed, single clear or lightly tinted glass. Textbook values, not from a Dubai regulation"
+    }
+  },
+  "scenarios": {
+    "low": {
+      "label": {"en": "Careful home", "ar": "منزل مقتصد"},
+      "cop": 3.5, "air_changes_per_hour": 0.3, "window_shading": 0.5, "other_electricity_factor": 0.85,
+      "outdoor_offset_c": 0.0, "open_window_margin_c": 1.0, "fuel_surcharge_per_rth": 0.047
+    },
+    "central": {
+      "label": {"en": "Typical", "ar": "نموذجي"},
+      "cop": 2.8, "air_changes_per_hour": 0.5, "window_shading": 0.7, "other_electricity_factor": 1.0,
+      "outdoor_offset_c": 0.0, "open_window_margin_c": 2.0, "fuel_surcharge_per_rth": 0.065
+    },
+    "high": {
+      "label": {"en": "Leaky, hot home", "ar": "منزل حار كثير التسرّب"},
+      "cop": 2.1, "air_changes_per_hour": 0.8, "window_shading": 0.9, "other_electricity_factor": 1.15,
+      "outdoor_offset_c": 1.0, "open_window_margin_c": 4.0, "fuel_surcharge_per_rth": 0.083
+    }
+  },
+  "scenario_basis": {
+    "cop": "kWh of heat removed per kWh of electricity over the season, fans included. 2.1 is the 'traditional cooling' figure of empower_prospectus (1.6 to 1.8 kW of electricity per ton of cooling = 3.517 / 1.7); 2.8 and 3.5 are assumptions for an ordinary split unit and a good inverter unit in Dubai's heat",
+    "air_changes_per_hour": "outside air leaking or let into the home, in home volumes per hour. 0.5 is the infiltration rate of najini2020 Table 1; 0.3 and 0.8 are assumptions for a tight and a leaky home",
+    "window_shading": "share of the sun on the glass that is not stopped by curtains, balconies and neighbouring buildings before the glass's own g-value applies: assumption",
+    "other_electricity_factor": "multiplies the home's electricity for everything except cooling: assumption",
+    "outdoor_offset_c": "added to every outdoor temperature. ERA5 at the coastal point reads 1.4 °C below the airport station by day and 0.35 °C by night (dubai-climate, checks/station_bias_summary.csv); the high case adds 1 °C",
+    "open_window_margin_c": "the air conditioner is counted only in hours when the outdoor air is warmer than the thermostat setting minus this margin; in cooler hours the home is assumed to be aired through open windows: assumption",
+    "fuel_surcharge_per_rth": "district cooling only: AED per ton-hour, the ends and the middle of the range in empower_prospectus (0.047 to 0.083 since 2011)"
+  },
+  "constants": {
+    "indoor_relative_humidity": 0.5,
+    "wall_solar_absorptance": 0.6,
+    "outside_surface_resistance_m2k_w": 0.04,
+    "share_of_other_electricity_released_indoors": 0.8,
+    "person_heat_w": 75,
+    "person_presence": 0.6,
+    "air_heat_capacity_wh_m3k": 0.335,
+    "latent_kwh_per_m3_gkg": 0.000817,
+    "design_outdoor_c": 46.0,
+    "design_solar_factor": 2.0,
+    "capacity_margin": 1.15,
+    "kwh_per_ton_hour": 3.517
+  },
+  "constants_basis": {
+    "indoor_relative_humidity": "assumption: the air conditioner holds 50% relative humidity at the thermostat temperature",
+    "wall_solar_absorptance": "assumption: light-coloured render or paint that has weathered",
+    "outside_surface_resistance_m2k_w": "standard value for an outside surface (ISO 6946)",
+    "share_of_other_electricity_released_indoors": "assumption: most appliance and lighting electricity ends as heat in the rooms; part of the water heater's leaves with the drain water",
+    "person_heat_w": "sensible heat of a seated adult, textbook value; presence 0.6 = at home 14 to 15 hours a day: assumption",
+    "air_heat_capacity_wh_m3k": "1.2 kg/m³ x 1005 J/kgK / 3600",
+    "latent_kwh_per_m3_gkg": "1.2 kg/m³ x 2450 kJ/kg / 3 600 000: energy to condense one gram of water out of each kilogram of one cubic metre of air",
+    "design_outdoor_c": "assumption: the outdoor design temperature commonly used by engineers for Dubai; only used for the rough size of the cooling capacity",
+    "design_solar_factor": "assumption: peak solar gain into the rooms taken as twice the July 24-hour mean",
+    "capacity_margin": "assumption: 15% safety margin on the peak load",
+    "kwh_per_ton_hour": "1 refrigeration ton = 12 000 Btu/h = 3.517 kW"
+  }
+}
