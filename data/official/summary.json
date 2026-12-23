@@ -1,0 +1,55 @@
+{
+ "residential": {
+  "year": 2025,
+  "customers": 1003334,
+  "gwh": 19252,
+  "kwh_per_customer": 19188,
+  "kwh_per_customer_per_month": 1599,
+  "first_year": 2008,
+  "first_year_kwh_per_customer": 24853,
+  "lowest": [
+   17862,
+   2021
+  ]
+ },
+ "generation": {
+  "years_used": [
+   2015,
+   2016,
+   2017,
+   2019
+  ],
+  "years_left_out": [
+   2018,
+   2020,
+   2021,
+   2023
+  ],
+  "august_gwh_per_day": 162.4,
+  "january_gwh_per_day": 81.3,
+  "august_to_january": 2.0,
+  "fits": {
+   "cdd18": {
+    "gwh_per_day_per_degree_day": 5.634,
+    "r_squared": 0.978,
+    "share_of_generation_following_temperature": 0.489
+   },
+   "cdd24": {
+    "gwh_per_day_per_degree_day": 6.807,
+    "r_squared": 0.978,
+    "share_of_generation_following_temperature": 0.297
+   }
+  }
+ },
+ "chiller_plant": {
+  "months": 81,
+  "first": "2019-01",
+  "last": "2025-01",
+  "kwh_per_ton_hour_mean": 0.713,
+  "kwh_per_ton_hour_lowest_month": 0.628,
+  "kwh_per_ton_hour_highest_month": 0.846,
+  "cop_mean": 4.93,
+  "r_squared_cooling_against_cdd18": 0.947,
+  "august_to_january_cooling": 4.17
+ }
+}
