@@ -1,0 +1,179 @@
+{
+ "reference": {
+  "home": "flat_1br",
+  "envelope": "current_rules",
+  "thermostat_c": 24,
+  "cooling_kwh_year": 4410,
+  "cooling_kwh_year_low": 2544,
+  "cooling_kwh_year_high": 8621,
+  "cooling_cost_year_aed": 1343,
+  "cooling_cost_year_aed_low": 775,
+  "cooling_cost_year_aed_high": 2625,
+  "bill_august_aed": 279,
+  "bill_january_aed": 105,
+  "cooling_august_aed": 193,
+  "cooling_august_aed_low": 113,
+  "cooling_august_aed_high": 364,
+  "cooling_january_aed": 20,
+  "cooling_share_of_kwh": 0.568,
+  "share_of_cooling_june_to_september": 0.546,
+  "latent_share_of_heat": 0.307
+ },
+ "thermostat_cost_year_aed": {
+  "20": 1803,
+  "21": 1693,
+  "22": 1579,
+  "23": 1461,
+  "24": 1343,
+  "25": 1226,
+  "26": 1114,
+  "27": 1008
+ },
+ "one_degree_warmer_saves_share": 0.087,
+ "homes_current_rules_24c": {
+  "flat_1br": {
+   "low": {
+    "cooling_kwh_year": 2544,
+    "cooling_cost_year_aed": 775,
+    "total_kwh_year": 5400,
+    "august_bill_aed": 185,
+    "january_bill_aed": 81
+   },
+   "central": {
+    "cooling_kwh_year": 4410,
+    "cooling_cost_year_aed": 1343,
+    "total_kwh_year": 7770,
+    "august_bill_aed": 279,
+    "january_bill_aed": 105
+   },
+   "high": {
+    "cooling_kwh_year": 8621,
+    "cooling_cost_year_aed": 2625,
+    "total_kwh_year": 12485,
+    "august_bill_aed": 462,
+    "january_bill_aed": 165
+   }
+  },
+  "flat_2br": {
+   "low": {
+    "cooling_kwh_year": 4203,
+    "cooling_cost_year_aed": 1280,
+    "total_kwh_year": 8283,
+    "august_bill_aed": 292,
+    "january_bill_aed": 117
+   },
+   "central": {
+    "cooling_kwh_year": 7307,
+    "cooling_cost_year_aed": 2225,
+    "total_kwh_year": 12107,
+    "august_bill_aed": 446,
+    "january_bill_aed": 153
+   },
+   "high": {
+    "cooling_kwh_year": 14328,
+    "cooling_cost_year_aed": 4440,
+    "total_kwh_year": 19848,
+    "august_bill_aed": 778,
+    "january_bill_aed": 245
+   }
+  },
+  "studio": {
+   "low": {
+    "cooling_kwh_year": 1569,
+    "cooling_cost_year_aed": 478,
+    "total_kwh_year": 3609,
+    "august_bill_aed": 120,
+    "january_bill_aed": 58
+   },
+   "central": {
+    "cooling_kwh_year": 2692,
+    "cooling_cost_year_aed": 820,
+    "total_kwh_year": 5092,
+    "august_bill_aed": 177,
+    "january_bill_aed": 74
+   },
+   "high": {
+    "cooling_kwh_year": 5219,
+    "cooling_cost_year_aed": 1589,
+    "total_kwh_year": 7979,
+    "august_bill_aed": 286,
+    "january_bill_aed": 114
+   }
+  },
+  "townhouse_3br": {
+   "low": {
+    "cooling_kwh_year": 7765,
+    "cooling_cost_year_aed": 2364,
+    "total_kwh_year": 13885,
+    "august_bill_aed": 511,
+    "january_bill_aed": 178
+   },
+   "central": {
+    "cooling_kwh_year": 13114,
+    "cooling_cost_year_aed": 4087,
+    "total_kwh_year": 20314,
+    "august_bill_aed": 808,
+    "january_bill_aed": 232
+   },
+   "high": {
+    "cooling_kwh_year": 25297,
+    "cooling_cost_year_aed": 8344,
+    "total_kwh_year": 33577,
+    "august_bill_aed": 1458,
+    "january_bill_aed": 371
+   }
+  },
+  "villa_4br": {
+   "low": {
+    "cooling_kwh_year": 15631,
+    "cooling_cost_year_aed": 5043,
+    "total_kwh_year": 25831,
+    "august_bill_aed": 1042,
+    "january_bill_aed": 304
+   },
+   "central": {
+    "cooling_kwh_year": 25840,
+    "cooling_cost_year_aed": 8782,
+    "total_kwh_year": 37840,
+    "august_bill_aed": 1663,
+    "january_bill_aed": 401
+   },
+   "high": {
+    "cooling_kwh_year": 49021,
+    "cooling_cost_year_aed": 18272,
+    "total_kwh_year": 62821,
+    "august_bill_aed": 3131,
+    "january_bill_aed": 674
+   }
+  }
+ },
+ "villa_uninsulated_vs_current": {
+  "uninsulated_cost_aed": 16921,
+  "current_cost_aed": 8782,
+  "ratio": 1.93
+ },
+ "climate_1980s_vs_now": {
+  "cooling_kwh_1980_1989": 3811,
+  "cooling_kwh_2016_2025": 4410,
+  "more_kwh_share": 0.157,
+  "cost_1980_1989_at_todays_tariff_aed": 1161,
+  "cost_2016_2025_aed": 1343
+ },
+ "district_cooling_reference": {
+  "capacity_tons": 1.13,
+  "consumption_aed_year": 2334,
+  "capacity_aed_year": 889,
+  "total_aed_year": 3222,
+  "total_aed_year_low": 2294,
+  "total_aed_year_high": 4721,
+  "own_air_conditioners_aed_year": 1343,
+  "ton_hours_year": 3511
+ },
+ "price_of_one_ton_hour_aed": {
+  "own_unit_cop_3_5": 0.306,
+  "own_unit_cop_2_8": 0.382,
+  "own_unit_cop_2_1": 0.51,
+  "district_consumption_and_surcharge_low": 0.646,
+  "district_consumption_and_surcharge_high": 0.684
+ }
+}
