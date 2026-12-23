@@ -1,0 +1,5116 @@
+{
+"estimates": [
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 15572.099056,
+"sensible_heat_kwh": 10692.505382,
+"latent_heat_kwh": 4879.593674,
+"cooling_kwh": 5561.463949,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1693.465772,
+"bill_aed": 2716.585772,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.62338,
+"cooling_share_of_kwh": 0.62338
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2014.378005,
+"sensible_heat_kwh": 1266.624453,
+"latent_heat_kwh": 747.753552,
+"hours_cooling": 744.0,
+"balance_temperature_c": 9.346396,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 719.420716,
+"bill_aed": 304.323608,
+"cooling_cost_aed": 219.063608
+},
+"capacity_tons": 1.233023
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 22136.93246,
+"sensible_heat_kwh": 14201.080589,
+"latent_heat_kwh": 7935.851871,
+"cooling_kwh": 10541.396409,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 3209.855207,
+"bill_aed": 4386.443207,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.731767,
+"cooling_share_of_kwh": 0.731767
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2846.840476,
+"sensible_heat_kwh": 1650.434792,
+"latent_heat_kwh": 1196.405684,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.359184,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1355.638322,
+"bill_aed": 510.840869,
+"cooling_cost_aed": 412.791869
+},
+"capacity_tons": 1.674744
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 11364.174225,
+"sensible_heat_kwh": 8471.419372,
+"latent_heat_kwh": 2892.754853,
+"cooling_kwh": 3246.906921,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 988.683158,
+"bill_aed": 1858.335158,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.532026,
+"cooling_share_of_kwh": 0.532026
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1465.660737,
+"sensible_heat_kwh": 1017.008605,
+"latent_heat_kwh": 448.652131,
+"hours_cooling": 744.0,
+"balance_temperature_c": 9.169895,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 418.760211,
+"bill_aed": 199.983484,
+"cooling_cost_aed": 127.512484
+},
+"capacity_tons": 0.911991
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 12348.57337,
+"sensible_heat_kwh": 8554.042929,
+"latent_heat_kwh": 3794.530442,
+"cooling_kwh": 4410.204775,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1342.907354,
+"bill_aed": 2366.027354,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.567579,
+"cooling_share_of_kwh": 0.567579
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1777.01444,
+"sensible_heat_kwh": 1121.834613,
+"latent_heat_kwh": 655.179827,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.346396,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 634.648014,
+"bill_aed": 278.51032,
+"cooling_cost_aed": 193.25032
+},
+"capacity_tons": 1.128425
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 18103.886728,
+"sensible_heat_kwh": 11824.97504,
+"latent_heat_kwh": 6278.911688,
+"cooling_kwh": 8620.898442,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 2625.063576,
+"bill_aed": 3801.651576,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.690506,
+"cooling_share_of_kwh": 0.690506
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2509.966739,
+"sensible_heat_kwh": 1461.679016,
+"latent_heat_kwh": 1048.287723,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.359184,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1195.222257,
+"bill_aed": 461.994177,
+"cooling_cost_aed": 363.945177
+},
+"capacity_tons": 1.526244
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 8904.800098,
+"sensible_heat_kwh": 6667.914107,
+"latent_heat_kwh": 2236.885991,
+"cooling_kwh": 2544.228599,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 774.717609,
+"bill_aed": 1644.369609,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.471133,
+"cooling_share_of_kwh": 0.471133
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1294.637285,
+"sensible_heat_kwh": 901.529389,
+"latent_heat_kwh": 393.107896,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.169895,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 369.896367,
+"bill_aed": 185.104444,
+"cooling_cost_aed": 112.633444
+},
+"capacity_tons": 0.83666
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 9752.368296,
+"sensible_heat_kwh": 6817.201137,
+"latent_heat_kwh": 2935.167159,
+"cooling_kwh": 3482.988677,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1060.570052,
+"bill_aed": 2083.690052,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.508986,
+"cooling_share_of_kwh": 0.508986
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1567.460578,
+"sensible_heat_kwh": 1001.176413,
+"latent_heat_kwh": 566.284165,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.846396,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 559.807349,
+"bill_aed": 255.721338,
+"cooling_cost_aed": 170.461338
+},
+"capacity_tons": 1.035763
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 14599.352454,
+"sensible_heat_kwh": 9721.393805,
+"latent_heat_kwh": 4877.958649,
+"cooling_kwh": 6952.072597,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 2116.906106,
+"bill_aed": 3293.494106,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.642754,
+"cooling_share_of_kwh": 0.642754
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2210.4372,
+"sensible_heat_kwh": 1304.382536,
+"latent_heat_kwh": 906.054664,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.859184,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1052.589143,
+"bill_aed": 418.562394,
+"cooling_cost_aed": 320.513394
+},
+"capacity_tons": 1.393699
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 7014.811222,
+"sensible_heat_kwh": 5285.684493,
+"latent_heat_kwh": 1729.126729,
+"cooling_kwh": 2004.231778,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 610.288576,
+"bill_aed": 1479.940576,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.412374,
+"cooling_share_of_kwh": 0.412374
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1145.067208,
+"sensible_heat_kwh": 805.296709,
+"latent_heat_kwh": 339.770499,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.669895,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 327.162059,
+"bill_aed": 172.091847,
+"cooling_cost_aed": 99.620847
+},
+"capacity_tons": 0.770586
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 16550.944456,
+"sensible_heat_kwh": 11671.350782,
+"latent_heat_kwh": 4879.593674,
+"cooling_kwh": 5911.051591,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1799.91521,
+"bill_aed": 2823.03521,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.637582,
+"cooling_share_of_kwh": 0.637582
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2168.089053,
+"sensible_heat_kwh": 1420.335501,
+"latent_heat_kwh": 747.753552,
+"hours_cooling": 744.0,
+"balance_temperature_c": 11.434401,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 774.317519,
+"bill_aed": 321.039685,
+"cooling_cost_aed": 235.779685
+},
+"capacity_tons": 1.348775
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 23220.635492,
+"sensible_heat_kwh": 15284.783621,
+"latent_heat_kwh": 7935.851871,
+"cooling_kwh": 11057.445472,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 3366.992146,
+"bill_aed": 4543.580146,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.741044,
+"cooling_share_of_kwh": 0.741044
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3011.086564,
+"sensible_heat_kwh": 1814.68088,
+"latent_heat_kwh": 1196.405684,
+"hours_cooling": 744.0,
+"balance_temperature_c": 11.885336,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1433.850745,
+"bill_aed": 534.656552,
+"cooling_cost_aed": 436.607552
+},
+"capacity_tons": 1.790496
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 12348.693537,
+"sensible_heat_kwh": 9455.938684,
+"latent_heat_kwh": 2892.754853,
+"cooling_kwh": 3528.198153,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 1074.336338,
+"bill_aed": 1943.988338,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.552645,
+"cooling_share_of_kwh": 0.552645
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1619.371785,
+"sensible_heat_kwh": 1170.719653,
+"latent_heat_kwh": 448.652131,
+"hours_cooling": 744.0,
+"balance_temperature_c": 11.711919,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 462.677653,
+"bill_aed": 213.356345,
+"cooling_cost_aed": 140.885345
+},
+"capacity_tons": 1.027743
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 13024.49389,
+"sensible_heat_kwh": 9229.963449,
+"latent_heat_kwh": 3794.530442,
+"cooling_kwh": 4651.604961,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1416.413711,
+"bill_aed": 2439.533711,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.580608,
+"cooling_share_of_kwh": 0.580608
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1899.120368,
+"sensible_heat_kwh": 1243.940541,
+"latent_heat_kwh": 655.179827,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.434401,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 678.257274,
+"bill_aed": 291.78934,
+"cooling_cost_aed": 206.52934
+},
+"capacity_tons": 1.230287
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 18848.112256,
+"sensible_heat_kwh": 12569.200568,
+"latent_heat_kwh": 6278.911688,
+"cooling_kwh": 8975.291551,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 2732.976277,
+"bill_aed": 3909.564277,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.699049,
+"cooling_share_of_kwh": 0.699049
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2642.607707,
+"sensible_heat_kwh": 1594.319984,
+"latent_heat_kwh": 1048.287723,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.885336,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1258.384622,
+"bill_aed": 481.227118,
+"cooling_cost_aed": 383.178118
+},
+"capacity_tons": 1.628106
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 9589.802842,
+"sensible_heat_kwh": 7352.916851,
+"latent_heat_kwh": 2236.885991,
+"cooling_kwh": 2739.943669,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 834.312847,
+"bill_aed": 1703.964847,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.48963,
+"cooling_share_of_kwh": 0.48963
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1416.743213,
+"sensible_heat_kwh": 1023.635317,
+"latent_heat_kwh": 393.107896,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.711919,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 404.783775,
+"bill_aed": 195.72766,
+"cooling_cost_aed": 123.25666
+},
+"capacity_tons": 0.938522
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 10222.19922,
+"sensible_heat_kwh": 7287.032061,
+"latent_heat_kwh": 2935.167159,
+"cooling_kwh": 3650.785436,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1111.664165,
+"bill_aed": 2134.784165,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.520738,
+"cooling_share_of_kwh": 0.520738
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1663.228906,
+"sensible_heat_kwh": 1096.944741,
+"latent_heat_kwh": 566.284165,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.934401,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 594.010323,
+"bill_aed": 266.136143,
+"cooling_cost_aed": 180.876143
+},
+"capacity_tons": 1.126049
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 15111.46797,
+"sensible_heat_kwh": 10233.509321,
+"latent_heat_kwh": 4877.958649,
+"cooling_kwh": 7195.937128,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 2191.162856,
+"bill_aed": 3367.750856,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.650631,
+"cooling_share_of_kwh": 0.650631
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2316.740568,
+"sensible_heat_kwh": 1410.685904,
+"latent_heat_kwh": 906.054664,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.385336,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1103.209794,
+"bill_aed": 433.976382,
+"cooling_cost_aed": 335.927382
+},
+"capacity_tons": 1.483986
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 7493.138146,
+"sensible_heat_kwh": 5764.011417,
+"latent_heat_kwh": 1729.126729,
+"cooling_kwh": 2140.896613,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 651.903019,
+"bill_aed": 1521.555019,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.428445,
+"cooling_share_of_kwh": 0.428445
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1240.835536,
+"sensible_heat_kwh": 901.065037,
+"latent_heat_kwh": 339.770499,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.211919,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 354.524439,
+"bill_aed": 180.423692,
+"cooling_cost_aed": 107.952692
+},
+"capacity_tons": 0.860873
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 22110.583659,
+"sensible_heat_kwh": 17230.989985,
+"latent_heat_kwh": 4879.593674,
+"cooling_kwh": 7896.637021,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 2404.525973,
+"bill_aed": 3427.645973,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.701509,
+"cooling_share_of_kwh": 0.701509
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2889.282407,
+"sensible_heat_kwh": 2141.528854,
+"latent_heat_kwh": 747.753552,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.605557,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 1031.886574,
+"bill_aed": 399.469462,
+"cooling_cost_aed": 314.209462
+},
+"capacity_tons": 1.92048
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 29819.067612,
+"sensible_heat_kwh": 21883.215742,
+"latent_heat_kwh": 7935.851871,
+"cooling_kwh": 14199.556006,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 4339.449208,
+"bill_aed": 5516.037208,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.786697,
+"cooling_share_of_kwh": 0.786089
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3819.127038,
+"sensible_heat_kwh": 2622.721354,
+"latent_heat_kwh": 1196.405684,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.266909,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1818.631923,
+"bill_aed": 659.205596,
+"cooling_cost_aed": 561.156596
+},
+"capacity_tons": 2.40855
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 17306.858973,
+"sensible_heat_kwh": 14414.10412,
+"latent_heat_kwh": 2892.754853,
+"cooling_kwh": 4944.816849,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 1505.696731,
+"bill_aed": 2375.348731,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.633884,
+"cooling_share_of_kwh": 0.633884
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2288.090818,
+"sensible_heat_kwh": 1839.438687,
+"latent_heat_kwh": 448.652131,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.535078,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 653.740234,
+"bill_aed": 271.534901,
+"cooling_cost_aed": 199.063901
+},
+"capacity_tons": 1.553098
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 17322.908426,
+"sensible_heat_kwh": 13528.377984,
+"latent_heat_kwh": 3794.530442,
+"cooling_kwh": 6186.753009,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1883.866291,
+"bill_aed": 2906.986291,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.648048,
+"cooling_share_of_kwh": 0.648048
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2517.195321,
+"sensible_heat_kwh": 1862.015494,
+"latent_heat_kwh": 655.179827,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.605557,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 898.998329,
+"bill_aed": 359.004991,
+"cooling_cost_aed": 273.744991
+},
+"capacity_tons": 1.756672
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 24207.405552,
+"sensible_heat_kwh": 17928.493865,
+"latent_heat_kwh": 6278.911688,
+"cooling_kwh": 11527.335977,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 3510.073805,
+"bill_aed": 4686.661805,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.74895,
+"cooling_share_of_kwh": 0.74895
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3347.52978,
+"sensible_heat_kwh": 2299.242058,
+"latent_heat_kwh": 1048.287723,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.266909,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1594.0618,
+"bill_aed": 583.440818,
+"cooling_cost_aed": 485.391818
+},
+"capacity_tons": 2.200841
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 13329.048672,
+"sensible_heat_kwh": 11092.16268,
+"latent_heat_kwh": 2236.885991,
+"cooling_kwh": 3808.29962,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 1159.627234,
+"bill_aed": 2029.279234,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.571448,
+"cooling_share_of_kwh": 0.571448
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1982.343847,
+"sensible_heat_kwh": 1589.235951,
+"latent_heat_kwh": 393.107896,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.535078,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 566.383956,
+"bill_aed": 244.934915,
+"cooling_cost_aed": 172.463915
+},
+"capacity_tons": 1.418557
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 13557.173382,
+"sensible_heat_kwh": 10622.006224,
+"latent_heat_kwh": 2935.167159,
+"cooling_kwh": 4841.847637,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1474.342605,
+"bill_aed": 2497.462605,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.590336,
+"cooling_share_of_kwh": 0.590336
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2195.371859,
+"sensible_heat_kwh": 1629.087694,
+"latent_heat_kwh": 566.284165,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.105557,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 784.061378,
+"bill_aed": 324.00669,
+"cooling_cost_aed": 238.74669
+},
+"capacity_tons": 1.614668
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 19441.18731,
+"sensible_heat_kwh": 14563.228661,
+"latent_heat_kwh": 4877.958649,
+"cooling_kwh": 9257.708243,
+"other_kwh": 3864.0,
+"cooling_cost_aed": 2818.97216,
+"bill_aed": 3995.56016,
+"bill_without_cooling_aed": 1176.588,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.705526,
+"cooling_share_of_kwh": 0.705526
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2935.730641,
+"sensible_heat_kwh": 2029.675978,
+"latent_heat_kwh": 906.054664,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.766909,
+"other_kwh": 322.0,
+"bill_without_cooling_aed": 98.049,
+"cooling_kwh": 1397.966972,
+"bill_aed": 523.729943,
+"cooling_cost_aed": 425.680943
+},
+"capacity_tons": 2.018954
+},
+{
+"input": {
+"home": "flat_1br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 10341.514431,
+"sensible_heat_kwh": 8612.387702,
+"latent_heat_kwh": 1729.126729,
+"cooling_kwh": 2954.718409,
+"other_kwh": 2856.0,
+"cooling_cost_aed": 899.711756,
+"bill_aed": 1769.363756,
+"bill_without_cooling_aed": 869.652,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.508495,
+"cooling_share_of_kwh": 0.508495
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1720.504169,
+"sensible_heat_kwh": 1380.733671,
+"latent_heat_kwh": 339.770499,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.035078,
+"other_kwh": 238.0,
+"bill_without_cooling_aed": 72.471,
+"cooling_kwh": 491.57262,
+"bill_aed": 222.154863,
+"cooling_cost_aed": 149.683863
+},
+"capacity_tons": 1.303141
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 25907.555151,
+"sensible_heat_kwh": 17542.537423,
+"latent_heat_kwh": 8365.017727,
+"cooling_kwh": 9252.698268,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 2817.446623,
+"bill_aed": 4279.046623,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.658429,
+"cooling_share_of_kwh": 0.658429
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3391.510586,
+"sensible_heat_kwh": 2109.647354,
+"latent_heat_kwh": 1281.863233,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.47767,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 1211.253781,
+"bill_aed": 490.626776,
+"cooling_cost_aed": 368.826776
+},
+"capacity_tons": 2.091605
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 36992.973078,
+"sensible_heat_kwh": 23388.655585,
+"latent_heat_kwh": 13604.317492,
+"cooling_kwh": 17615.701465,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 5515.37459,
+"bill_aed": 7196.21459,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.766427,
+"cooling_share_of_kwh": 0.761408
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4808.291169,
+"sensible_heat_kwh": 2757.309997,
+"latent_heat_kwh": 2050.981172,
+"hours_cooling": 744.0,
+"balance_temperature_c": 11.324237,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 2289.662462,
+"bill_aed": 876.629499,
+"cooling_cost_aed": 736.559499
+},
+"capacity_tons": 2.842883
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 18850.590869,
+"sensible_heat_kwh": 13891.58255,
+"latent_heat_kwh": 4959.008319,
+"cooling_kwh": 5385.883105,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 1640.001406,
+"bill_aed": 2882.361406,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.568978,
+"cooling_share_of_kwh": 0.568978
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2462.420199,
+"sensible_heat_kwh": 1693.302259,
+"latent_heat_kwh": 769.11794,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.414226,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 703.548628,
+"bill_aed": 317.760557,
+"cooling_cost_aed": 214.230557
+},
+"capacity_tons": 1.547221
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 20458.825388,
+"sensible_heat_kwh": 13953.916059,
+"latent_heat_kwh": 6504.909329,
+"cooling_kwh": 7306.723353,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 2224.897261,
+"bill_aed": 3686.497261,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.603526,
+"cooling_share_of_kwh": 0.603526
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2980.792071,
+"sensible_heat_kwh": 1857.626654,
+"latent_heat_kwh": 1123.165417,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.47767,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 1064.568597,
+"bill_aed": 445.961138,
+"cooling_cost_aed": 324.161138
+},
+"capacity_tons": 1.91062
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 30089.486867,
+"sensible_heat_kwh": 19325.638259,
+"latent_heat_kwh": 10763.848608,
+"cooling_kwh": 14328.327079,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 4439.698874,
+"bill_aed": 6120.538874,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.725377,
+"cooling_share_of_kwh": 0.721891
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4226.983788,
+"sensible_heat_kwh": 2429.919121,
+"latent_heat_kwh": 1797.064667,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.324237,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 2012.849423,
+"bill_aed": 777.807244,
+"cooling_cost_aed": 637.737244
+},
+"capacity_tons": 2.586638
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 14711.428108,
+"sensible_heat_kwh": 10876.766408,
+"latent_heat_kwh": 3834.661699,
+"cooling_kwh": 4203.265174,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 1279.894245,
+"bill_aed": 2522.254245,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.507441,
+"cooling_share_of_kwh": 0.507441
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2165.427593,
+"sensible_heat_kwh": 1491.528343,
+"latent_heat_kwh": 673.89925,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.414226,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 618.693598,
+"bill_aed": 291.922201,
+"cooling_cost_aed": 188.392201
+},
+"capacity_tons": 1.416409
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 16102.581244,
+"sensible_heat_kwh": 11070.866115,
+"latent_heat_kwh": 5031.715129,
+"cooling_kwh": 5750.921873,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 1751.15571,
+"bill_aed": 3212.75571,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.545063,
+"cooling_share_of_kwh": 0.545063
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2618.382257,
+"sensible_heat_kwh": 1647.609404,
+"latent_heat_kwh": 970.772854,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.97767,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 935.13652,
+"bill_aed": 406.54907,
+"cooling_cost_aed": 284.74907
+},
+"capacity_tons": 1.750375
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 24158.584319,
+"sensible_heat_kwh": 15796.369492,
+"latent_heat_kwh": 8362.214826,
+"cooling_kwh": 11504.087771,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 3528.907442,
+"bill_aed": 5209.747442,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.677366,
+"cooling_share_of_kwh": 0.675754
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3710.329957,
+"sensible_heat_kwh": 2157.093391,
+"latent_heat_kwh": 1553.236566,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.824237,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 1766.823789,
+"bill_aed": 689.976093,
+"cooling_cost_aed": 549.906093
+},
+"capacity_tons": 2.358022
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 11545.540509,
+"sensible_heat_kwh": 8581.32326,
+"latent_heat_kwh": 2964.21725,
+"cooling_kwh": 3298.72586,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 1004.462024,
+"bill_aed": 2246.822024,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.447059,
+"cooling_share_of_kwh": 0.447059
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1905.847125,
+"sensible_heat_kwh": 1323.383413,
+"latent_heat_kwh": 582.463712,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.914226,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 544.52775,
+"bill_aed": 269.3387,
+"cooling_cost_aed": 165.8087
+},
+"capacity_tons": 1.301743
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 27559.356763,
+"sensible_heat_kwh": 19194.339036,
+"latent_heat_kwh": 8365.017727,
+"cooling_kwh": 9842.627415,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 2997.080048,
+"bill_aed": 4458.680048,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.67219,
+"cooling_share_of_kwh": 0.67219
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3650.89798,
+"sensible_heat_kwh": 2369.034747,
+"latent_heat_kwh": 1281.863233,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.315516,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 1303.892136,
+"bill_aed": 518.835155,
+"cooling_cost_aed": 397.035155
+},
+"capacity_tons": 2.286937
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 38821.721944,
+"sensible_heat_kwh": 25217.404452,
+"latent_heat_kwh": 13604.317492,
+"cooling_kwh": 18486.534259,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 5816.104312,
+"bill_aed": 7496.944312,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.775797,
+"cooling_share_of_kwh": 0.770063
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 5085.456443,
+"sensible_heat_kwh": 3034.47527,
+"latent_heat_kwh": 2050.981172,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.679662,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 2421.645925,
+"bill_aed": 923.747595,
+"cooling_cost_aed": 783.677595
+},
+"capacity_tons": 3.038214
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 20511.967208,
+"sensible_heat_kwh": 15552.958889,
+"latent_heat_kwh": 4959.008319,
+"cooling_kwh": 5860.562059,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 1784.541147,
+"bill_aed": 3026.901147,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.58956,
+"cooling_share_of_kwh": 0.58956
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2721.807592,
+"sensible_heat_kwh": 1952.689652,
+"latent_heat_kwh": 769.11794,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.627323,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 777.659312,
+"bill_aed": 340.327261,
+"cooling_cost_aed": 236.797261
+},
+"capacity_tons": 1.742553
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 21599.441265,
+"sensible_heat_kwh": 15094.531936,
+"latent_heat_kwh": 6504.909329,
+"cooling_kwh": 7714.086166,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 2348.939238,
+"bill_aed": 3810.539238,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.616432,
+"cooling_share_of_kwh": 0.616432
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3186.845824,
+"sensible_heat_kwh": 2063.680407,
+"latent_heat_kwh": 1123.165417,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.315516,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 1138.159223,
+"bill_aed": 468.369483,
+"cooling_cost_aed": 346.569483
+},
+"capacity_tons": 2.082512
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 31345.367445,
+"sensible_heat_kwh": 20581.518837,
+"latent_heat_kwh": 10763.848608,
+"cooling_kwh": 14926.36545,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 4642.411653,
+"bill_aed": 6323.251653,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.734181,
+"cooling_share_of_kwh": 0.730025
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4450.815422,
+"sensible_heat_kwh": 2653.750754,
+"latent_heat_kwh": 1797.064667,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.679662,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 2119.435915,
+"bill_aed": 815.858622,
+"cooling_cost_aed": 675.788622
+},
+"capacity_tons": 2.75853
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 15867.370238,
+"sensible_heat_kwh": 12032.708539,
+"latent_heat_kwh": 3834.661699,
+"cooling_kwh": 4533.534354,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 1380.461211,
+"bill_aed": 2622.821211,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.526327,
+"cooling_share_of_kwh": 0.526327
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2371.481347,
+"sensible_heat_kwh": 1697.582096,
+"latent_heat_kwh": 673.89925,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.627323,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 677.566099,
+"bill_aed": 309.848877,
+"cooling_cost_aed": 206.318877
+},
+"capacity_tons": 1.5883
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 16895.420928,
+"sensible_heat_kwh": 11863.705799,
+"latent_heat_kwh": 5031.715129,
+"cooling_kwh": 6034.078903,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 1837.377026,
+"bill_aed": 3298.977026,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.556954,
+"cooling_share_of_kwh": 0.556954
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2779.991311,
+"sensible_heat_kwh": 1809.218457,
+"latent_heat_kwh": 970.772854,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.815516,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 992.85404,
+"bill_aed": 424.124055,
+"cooling_cost_aed": 302.324055
+},
+"capacity_tons": 1.902733
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 25022.779252,
+"sensible_heat_kwh": 16660.564426,
+"latent_heat_kwh": 8362.214826,
+"cooling_kwh": 11915.609168,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 3670.453017,
+"bill_aed": 5351.293017,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.6859,
+"cooling_share_of_kwh": 0.683407
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3889.716891,
+"sensible_heat_kwh": 2336.480324,
+"latent_heat_kwh": 1553.236566,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.179662,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 1852.246138,
+"bill_aed": 720.471871,
+"cooling_cost_aed": 580.401871
+},
+"capacity_tons": 2.510381
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 12352.717194,
+"sensible_heat_kwh": 9388.499944,
+"latent_heat_kwh": 2964.21725,
+"cooling_kwh": 3529.34777,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 1074.686396,
+"bill_aed": 2317.046396,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.463817,
+"cooling_share_of_kwh": 0.463817
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2067.456179,
+"sensible_heat_kwh": 1484.992466,
+"latent_heat_kwh": 582.463712,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.127323,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 590.701765,
+"bill_aed": 283.398688,
+"cooling_cost_aed": 179.868688
+},
+"capacity_tons": 1.454102
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 37531.553283,
+"sensible_heat_kwh": 29166.535555,
+"latent_heat_kwh": 8365.017727,
+"cooling_kwh": 13404.126172,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 4100.069877,
+"bill_aed": 5561.669877,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.737201,
+"cooling_share_of_kwh": 0.736324
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4951.272509,
+"sensible_heat_kwh": 3669.409276,
+"latent_heat_kwh": 1281.863233,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.294389,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 1768.31161,
+"bill_aed": 669.087245,
+"cooling_cost_aed": 547.287245
+},
+"capacity_tons": 3.316223
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 50601.061361,
+"sensible_heat_kwh": 36996.743869,
+"latent_heat_kwh": 13604.317492,
+"cooling_kwh": 24095.743505,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 7734.060742,
+"bill_aed": 9414.900742,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.82147,
+"cooling_share_of_kwh": 0.813613
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 6537.173127,
+"sensible_heat_kwh": 4486.191955,
+"latent_heat_kwh": 2050.981172,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.941569,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 3112.939584,
+"bill_aed": 1170.539432,
+"cooling_cost_aed": 1030.469432
+},
+"capacity_tons": 4.145715
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 29467.325636,
+"sensible_heat_kwh": 24508.317317,
+"latent_heat_kwh": 4959.008319,
+"cooling_kwh": 8419.235896,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 2563.65733,
+"bill_aed": 3806.01733,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.67358,
+"cooling_share_of_kwh": 0.67358
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3933.631706,
+"sensible_heat_kwh": 3164.513766,
+"latent_heat_kwh": 769.11794,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.18367,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 1123.894773,
+"bill_aed": 445.755958,
+"cooling_cost_aed": 342.225958
+},
+"capacity_tons": 2.693623
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 29288.879962,
+"sensible_heat_kwh": 22783.970633,
+"latent_heat_kwh": 6504.909329,
+"cooling_kwh": 10460.314272,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 3185.165696,
+"bill_aed": 4646.765696,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.685459,
+"cooling_share_of_kwh": 0.685459
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4298.845133,
+"sensible_heat_kwh": 3175.679716,
+"latent_heat_kwh": 1123.165417,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.294389,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 1535.301833,
+"bill_aed": 589.299408,
+"cooling_cost_aed": 467.499408
+},
+"capacity_tons": 3.029008
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 40872.857445,
+"sensible_heat_kwh": 30109.008837,
+"latent_heat_kwh": 10763.848608,
+"cooling_kwh": 19463.26545,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 6188.353673,
+"bill_aed": 7869.193673,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.786403,
+"cooling_share_of_kwh": 0.779052
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 5714.156886,
+"sensible_heat_kwh": 3917.092218,
+"latent_heat_kwh": 1797.064667,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.941569,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 2721.027088,
+"bill_aed": 1030.626671,
+"cooling_cost_aed": 890.556671
+},
+"capacity_tons": 3.783241
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 22610.163401,
+"sensible_heat_kwh": 18775.501701,
+"latent_heat_kwh": 3834.661699,
+"cooling_kwh": 6460.046686,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 1967.084216,
+"bill_aed": 3209.444216,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.612905,
+"cooling_share_of_kwh": 0.612905
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3394.930241,
+"sensible_heat_kwh": 2721.030991,
+"latent_heat_kwh": 673.89925,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.18367,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 969.980069,
+"bill_aed": 398.888931,
+"cooling_cost_aed": 295.358931
+},
+"capacity_tons": 2.456581
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 22847.502867,
+"sensible_heat_kwh": 17815.787737,
+"latent_heat_kwh": 5031.715129,
+"cooling_kwh": 8159.822452,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 2484.665937,
+"bill_aed": 3946.265937,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.629625,
+"cooling_share_of_kwh": 0.629625
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3735.01127,
+"sensible_heat_kwh": 2764.238416,
+"latent_heat_kwh": 970.772854,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.794389,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 1333.932596,
+"bill_aed": 527.982476,
+"cooling_cost_aed": 406.182476
+},
+"capacity_tons": 2.780238
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 32693.868501,
+"sensible_heat_kwh": 24331.653675,
+"latent_heat_kwh": 8362.214826,
+"cooling_kwh": 15568.50881,
+"other_kwh": 5520.0,
+"cooling_cost_aed": 4896.310685,
+"bill_aed": 6577.150685,
+"bill_without_cooling_aed": 1680.84,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.744443,
+"cooling_share_of_kwh": 0.738246
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4996.079005,
+"sensible_heat_kwh": 3442.842439,
+"latent_heat_kwh": 1553.236566,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.441569,
+"other_kwh": 460.0,
+"bill_without_cooling_aed": 140.07,
+"cooling_kwh": 2379.08524,
+"bill_aed": 908.553431,
+"cooling_cost_aed": 768.483431
+},
+"capacity_tons": 3.466101
+},
+{
+"input": {
+"home": "flat_2br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 17480.751596,
+"sensible_heat_kwh": 14516.534346,
+"latent_heat_kwh": 2964.21725,
+"cooling_kwh": 4994.500456,
+"other_kwh": 4080.0,
+"cooling_cost_aed": 1520.825389,
+"bill_aed": 2763.185389,
+"bill_without_cooling_aed": 1242.36,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.550388,
+"cooling_share_of_kwh": 0.550388
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2933.925723,
+"sensible_heat_kwh": 2351.462011,
+"latent_heat_kwh": 582.463712,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.68367,
+"other_kwh": 340.0,
+"bill_without_cooling_aed": 103.53,
+"cooling_kwh": 838.264492,
+"bill_aed": 358.781538,
+"cooling_cost_aed": 255.251538
+},
+"capacity_tons": 2.253391
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 9455.337742,
+"sensible_heat_kwh": 6666.9985,
+"latent_heat_kwh": 2788.339242,
+"cooling_kwh": 3376.906336,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 1028.267979,
+"bill_aed": 1759.067979,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.584553,
+"cooling_share_of_kwh": 0.584553
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1202.402729,
+"sensible_heat_kwh": 775.114984,
+"latent_heat_kwh": 427.287744,
+"hours_cooling": 744.0,
+"balance_temperature_c": 7.771466,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 429.429546,
+"bill_aed": 191.661297,
+"cooling_cost_aed": 130.761297
+},
+"capacity_tons": 0.729876
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 13302.602048,
+"sensible_heat_kwh": 8767.829551,
+"latent_heat_kwh": 4534.772497,
+"cooling_kwh": 6334.572404,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 1928.877297,
+"bill_aed": 2769.297297,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.696522,
+"cooling_share_of_kwh": 0.696522
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1684.053924,
+"sensible_heat_kwh": 1000.393533,
+"latent_heat_kwh": 683.660391,
+"hours_cooling": 744.0,
+"balance_temperature_c": 8.983695,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 801.93044,
+"bill_aed": 314.222819,
+"cooling_cost_aed": 244.187819
+},
+"capacity_tons": 0.98517
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 6971.616842,
+"sensible_heat_kwh": 5318.614069,
+"latent_heat_kwh": 1653.002773,
+"cooling_kwh": 1991.890526,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 606.530665,
+"bill_aed": 1227.710665,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.494034,
+"cooling_share_of_kwh": 0.494034
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 883.175432,
+"sensible_heat_kwh": 626.802785,
+"latent_heat_kwh": 256.372647,
+"hours_cooling": 744.0,
+"balance_temperature_c": 7.457255,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 252.335838,
+"bill_aed": 128.601263,
+"cooling_cost_aed": 76.836263
+},
+"capacity_tons": 0.543547
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 7538.751342,
+"sensible_heat_kwh": 5370.448233,
+"latent_heat_kwh": 2168.30311,
+"cooling_kwh": 2692.411194,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 819.839208,
+"bill_aed": 1550.639208,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.52871,
+"cooling_share_of_kwh": 0.52871
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1065.915057,
+"sensible_heat_kwh": 691.526584,
+"latent_heat_kwh": 374.388472,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.771466,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 380.683949,
+"bill_aed": 176.818262,
+"cooling_cost_aed": 115.918262
+},
+"capacity_tons": 0.669732
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 10959.574015,
+"sensible_heat_kwh": 7371.624479,
+"latent_heat_kwh": 3587.949536,
+"cooling_kwh": 5218.844769,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 1589.138232,
+"bill_aed": 2429.558232,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.654085,
+"cooling_share_of_kwh": 0.654085
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1490.703297,
+"sensible_heat_kwh": 891.681741,
+"latent_heat_kwh": 599.021556,
+"hours_cooling": 744.0,
+"balance_temperature_c": 11.983695,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 709.858713,
+"bill_aed": 286.186978,
+"cooling_cost_aed": 216.151978
+},
+"capacity_tons": 0.899939
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 5490.516916,
+"sensible_heat_kwh": 4212.296349,
+"latent_heat_kwh": 1278.220566,
+"cooling_kwh": 1568.719119,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 477.674972,
+"bill_aed": 1098.854972,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.434702,
+"cooling_share_of_kwh": 0.434702
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 784.596397,
+"sensible_heat_kwh": 559.963313,
+"latent_heat_kwh": 224.633083,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.457255,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 224.170399,
+"bill_aed": 120.024887,
+"cooling_cost_aed": 68.259887
+},
+"capacity_tons": 0.500127
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 5980.012296,
+"sensible_heat_kwh": 4302.773919,
+"latent_heat_kwh": 1677.238376,
+"cooling_kwh": 2135.718677,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 650.326337,
+"bill_aed": 1381.126337,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.470867,
+"cooling_share_of_kwh": 0.470867
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 945.460536,
+"sensible_heat_kwh": 621.869584,
+"latent_heat_kwh": 323.590951,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.271466,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 337.664477,
+"bill_aed": 163.718833,
+"cooling_cost_aed": 102.818833
+},
+"capacity_tons": 0.61647
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 8890.758275,
+"sensible_heat_kwh": 6103.353333,
+"latent_heat_kwh": 2787.404942,
+"cooling_kwh": 4233.694417,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 1289.15995,
+"bill_aed": 2129.57995,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.605359,
+"cooling_share_of_kwh": 0.605359
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1318.834103,
+"sensible_heat_kwh": 801.088581,
+"latent_heat_kwh": 517.745522,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.483695,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 628.01624,
+"bill_aed": 261.265945,
+"cooling_cost_aed": 191.230945
+},
+"capacity_tons": 0.823887
+},
+{
+"input": {
+"home": "studio",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 4345.565017,
+"sensible_heat_kwh": 3357.4926,
+"latent_heat_kwh": 988.072417,
+"cooling_kwh": 1241.590005,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 378.064156,
+"bill_aed": 999.244156,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.37835,
+"cooling_share_of_kwh": 0.37835
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 698.418324,
+"sensible_heat_kwh": 504.263753,
+"latent_heat_kwh": 194.154571,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.957255,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 199.548093,
+"bill_aed": 112.527394,
+"cooling_cost_aed": 60.762394
+},
+"capacity_tons": 0.462058
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 10026.330892,
+"sensible_heat_kwh": 7237.99165,
+"latent_heat_kwh": 2788.339242,
+"cooling_kwh": 3580.832461,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 1090.363485,
+"bill_aed": 1821.163485,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.598718,
+"cooling_share_of_kwh": 0.598718
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1292.067507,
+"sensible_heat_kwh": 864.779762,
+"latent_heat_kwh": 427.287744,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.161921,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 461.452681,
+"bill_aed": 201.412341,
+"cooling_cost_aed": 140.512341
+},
+"capacity_tons": 0.797398
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 13934.76215,
+"sensible_heat_kwh": 9399.989653,
+"latent_heat_kwh": 4534.772497,
+"cooling_kwh": 6635.601024,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 2020.540512,
+"bill_aed": 2860.960512,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.706246,
+"cooling_share_of_kwh": 0.706246
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1779.864142,
+"sensible_heat_kwh": 1096.203751,
+"latent_heat_kwh": 683.660391,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.726044,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 847.554353,
+"bill_aed": 328.115301,
+"cooling_cost_aed": 258.080301
+},
+"capacity_tons": 1.052692
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 7545.919774,
+"sensible_heat_kwh": 5892.917001,
+"latent_heat_kwh": 1653.002773,
+"cooling_kwh": 2155.977078,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 656.49502,
+"bill_aed": 1277.67502,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.51382,
+"cooling_share_of_kwh": 0.51382
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 972.84021,
+"sensible_heat_kwh": 716.467563,
+"latent_heat_kwh": 256.372647,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.385148,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 277.954346,
+"bill_aed": 136.402098,
+"cooling_cost_aed": 84.637098
+},
+"capacity_tons": 0.611069
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 7933.038312,
+"sensible_heat_kwh": 5764.735203,
+"latent_heat_kwh": 2168.30311,
+"cooling_kwh": 2833.227969,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 862.717916,
+"bill_aed": 1593.517916,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.541392,
+"cooling_share_of_kwh": 0.541392
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1137.143515,
+"sensible_heat_kwh": 762.755042,
+"latent_heat_kwh": 374.388472,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.161921,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 406.122684,
+"bill_aed": 184.564357,
+"cooling_cost_aed": 123.664357
+},
+"capacity_tons": 0.729151
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 11393.705573,
+"sensible_heat_kwh": 7805.756037,
+"latent_heat_kwh": 3587.949536,
+"cooling_kwh": 5425.574082,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 1652.087308,
+"bill_aed": 2492.507308,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.662821,
+"cooling_share_of_kwh": 0.662821
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1568.077195,
+"sensible_heat_kwh": 969.055639,
+"latent_heat_kwh": 599.021556,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.726044,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 746.703426,
+"bill_aed": 297.406193,
+"cooling_cost_aed": 227.371193
+},
+"capacity_tons": 0.959359
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 5890.10185,
+"sensible_heat_kwh": 4611.881283,
+"latent_heat_kwh": 1278.220566,
+"cooling_kwh": 1682.886243,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 512.438861,
+"bill_aed": 1133.618861,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.452038,
+"cooling_share_of_kwh": 0.452038
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 855.824855,
+"sensible_heat_kwh": 631.191771,
+"latent_heat_kwh": 224.633083,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.385148,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 244.521387,
+"bill_aed": 126.221762,
+"cooling_cost_aed": 74.456762
+},
+"capacity_tons": 0.559546
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 6254.080335,
+"sensible_heat_kwh": 4576.841958,
+"latent_heat_kwh": 1677.238376,
+"cooling_kwh": 2233.60012,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 680.131236,
+"bill_aed": 1410.931236,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.482044,
+"cooling_share_of_kwh": 0.482044
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1001.325394,
+"sensible_heat_kwh": 677.734442,
+"latent_heat_kwh": 323.590951,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.661921,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 357.616212,
+"bill_aed": 169.794137,
+"cooling_cost_aed": 108.894137
+},
+"capacity_tons": 0.669137
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 9189.492326,
+"sensible_heat_kwh": 6402.087384,
+"latent_heat_kwh": 2787.404942,
+"cooling_kwh": 4375.948727,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 1332.476387,
+"bill_aed": 2172.896387,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.613226,
+"cooling_share_of_kwh": 0.613226
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1380.844401,
+"sensible_heat_kwh": 863.098879,
+"latent_heat_kwh": 517.745522,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.226044,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 657.544953,
+"bill_aed": 270.257438,
+"cooling_cost_aed": 200.222438
+},
+"capacity_tons": 0.876554
+},
+{
+"input": {
+"home": "studio",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 4624.589056,
+"sensible_heat_kwh": 3636.516639,
+"latent_heat_kwh": 988.072417,
+"cooling_kwh": 1321.311159,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 402.339248,
+"bill_aed": 1023.519248,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.393094,
+"cooling_share_of_kwh": 0.393094
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 754.283182,
+"sensible_heat_kwh": 560.128611,
+"latent_heat_kwh": 194.154571,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.885148,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 215.509481,
+"bill_aed": 117.387637,
+"cooling_cost_aed": 65.622637
+},
+"capacity_tons": 0.514726
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 13269.453761,
+"sensible_heat_kwh": 10481.114518,
+"latent_heat_kwh": 2788.339242,
+"cooling_kwh": 4739.090629,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 1443.053096,
+"bill_aed": 2173.853096,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.663823,
+"cooling_share_of_kwh": 0.663823
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1712.763629,
+"sensible_heat_kwh": 1285.475885,
+"latent_heat_kwh": 427.287744,
+"hours_cooling": 744.0,
+"balance_temperature_c": 11.811346,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 611.701296,
+"bill_aed": 247.163045,
+"cooling_cost_aed": 186.263045
+},
+"capacity_tons": 1.130893
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 17783.847554,
+"sensible_heat_kwh": 13249.075056,
+"latent_heat_kwh": 4534.772497,
+"cooling_kwh": 8468.498835,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 2578.657895,
+"bill_aed": 3419.077895,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.754197,
+"cooling_share_of_kwh": 0.754197
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2251.221085,
+"sensible_heat_kwh": 1567.560694,
+"latent_heat_kwh": 683.660391,
+"hours_cooling": 744.0,
+"balance_temperature_c": 11.482773,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 1072.01004,
+"bill_aed": 396.462057,
+"cooling_cost_aed": 326.427057
+},
+"capacity_tons": 1.413224
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 10438.182945,
+"sensible_heat_kwh": 8785.180172,
+"latent_heat_kwh": 1653.002773,
+"cooling_kwh": 2982.337984,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 908.121916,
+"bill_aed": 1529.301916,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.593815,
+"cooling_share_of_kwh": 0.593815
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1362.926313,
+"sensible_heat_kwh": 1106.553666,
+"latent_heat_kwh": 256.372647,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.763652,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 389.407518,
+"bill_aed": 170.339589,
+"cooling_cost_aed": 118.574589
+},
+"capacity_tons": 0.917526
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 10440.446791,
+"sensible_heat_kwh": 8272.143682,
+"latent_heat_kwh": 2168.30311,
+"cooling_kwh": 3728.730997,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 1135.398589,
+"bill_aed": 1866.198589,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.608402,
+"cooling_share_of_kwh": 0.608402
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1497.687238,
+"sensible_heat_kwh": 1123.298765,
+"latent_heat_kwh": 374.388472,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.811346,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 534.888299,
+"bill_aed": 223.773487,
+"cooling_cost_aed": 162.873487
+},
+"capacity_tons": 1.036209
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 14519.959995,
+"sensible_heat_kwh": 10932.01046,
+"latent_heat_kwh": 3587.949536,
+"cooling_kwh": 6914.266665,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 2105.394199,
+"bill_aed": 2945.814199,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.714707,
+"cooling_share_of_kwh": 0.714707
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1979.281738,
+"sensible_heat_kwh": 1380.260182,
+"latent_heat_kwh": 599.021556,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.482773,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 942.515113,
+"bill_aed": 357.030852,
+"cooling_cost_aed": 286.995852
+},
+"capacity_tons": 1.293454
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 8071.328584,
+"sensible_heat_kwh": 6793.108017,
+"latent_heat_kwh": 1278.220566,
+"cooling_kwh": 2306.093881,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 702.205587,
+"bill_aed": 1323.385587,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.530613,
+"cooling_share_of_kwh": 0.530613
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1185.758557,
+"sensible_heat_kwh": 961.125474,
+"latent_heat_kwh": 224.633083,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.763652,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 338.788159,
+"bill_aed": 154.925994,
+"cooling_cost_aed": 103.160994
+},
+"capacity_tons": 0.839567
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 8199.48193,
+"sensible_heat_kwh": 6522.243553,
+"latent_heat_kwh": 1677.238376,
+"cooling_kwh": 2928.386403,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 891.69366,
+"bill_aed": 1622.49366,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.549582,
+"cooling_share_of_kwh": 0.549582
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1311.742116,
+"sensible_heat_kwh": 988.151165,
+"latent_heat_kwh": 323.590951,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.311346,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 468.479327,
+"bill_aed": 203.551955,
+"cooling_cost_aed": 142.651955
+},
+"capacity_tons": 0.954165
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 11715.161941,
+"sensible_heat_kwh": 8927.756999,
+"latent_heat_kwh": 2787.404942,
+"cooling_kwh": 5578.648543,
+"other_kwh": 2760.0,
+"cooling_cost_aed": 1698.698481,
+"bill_aed": 2539.118481,
+"bill_without_cooling_aed": 840.42,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.669011,
+"cooling_share_of_kwh": 0.669011
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1741.921944,
+"sensible_heat_kwh": 1224.176422,
+"latent_heat_kwh": 517.745522,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.982773,
+"other_kwh": 230.0,
+"bill_without_cooling_aed": 70.035,
+"cooling_kwh": 829.48664,
+"bill_aed": 322.613682,
+"cooling_cost_aed": 252.578682
+},
+"capacity_tons": 1.188619
+},
+{
+"input": {
+"home": "studio",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 6286.141889,
+"sensible_heat_kwh": 5298.069473,
+"latent_heat_kwh": 988.072417,
+"cooling_kwh": 1796.04054,
+"other_kwh": 2040.0,
+"cooling_cost_aed": 546.894344,
+"bill_aed": 1168.074344,
+"bill_without_cooling_aed": 621.18,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.468202,
+"cooling_share_of_kwh": 0.468202
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1034.089885,
+"sensible_heat_kwh": 839.935314,
+"latent_heat_kwh": 194.154571,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.263652,
+"other_kwh": 170.0,
+"bill_without_cooling_aed": 51.765,
+"cooling_kwh": 295.454253,
+"bill_aed": 141.73082,
+"cooling_cost_aed": 89.96582
+},
+"capacity_tons": 0.772716
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 46939.631028,
+"sensible_heat_kwh": 32002.099372,
+"latent_heat_kwh": 14937.531656,
+"cooling_kwh": 16764.153938,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 5286.539312,
+"bill_aed": 7478.939312,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.706857,
+"cooling_share_of_kwh": 0.699551
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 6286.469499,
+"sensible_heat_kwh": 3997.428012,
+"latent_heat_kwh": 2289.041487,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.753831,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 2245.167678,
+"bill_aed": 910.724861,
+"cooling_cost_aed": 728.024861
+},
+"capacity_tons": 3.954109
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 66133.243505,
+"sensible_heat_kwh": 41839.819412,
+"latent_heat_kwh": 24293.424093,
+"cooling_kwh": 31492.020717,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 10552.345785,
+"bill_aed": 13073.605785,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.807149,
+"cooling_share_of_kwh": 0.791813
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 8774.731892,
+"sensible_heat_kwh": 5112.265512,
+"latent_heat_kwh": 3662.466379,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.343144,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 4178.443758,
+"bill_aed": 1669.509059,
+"cooling_cost_aed": 1459.404059
+},
+"capacity_tons": 5.242816
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 35116.297451,
+"sensible_heat_kwh": 26260.925453,
+"latent_heat_kwh": 8855.371998,
+"cooling_kwh": 10033.227843,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 3055.117878,
+"bill_aed": 4918.657878,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.621128,
+"cooling_share_of_kwh": 0.621128
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4694.114735,
+"sensible_heat_kwh": 3320.689842,
+"latent_heat_kwh": 1373.424892,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.710576,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 1341.175638,
+"bill_aed": 563.682982,
+"cooling_cost_aed": 408.387982
+},
+"capacity_tons": 3.034855
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 36718.470378,
+"sensible_heat_kwh": 25102.560862,
+"latent_heat_kwh": 11615.909516,
+"cooling_kwh": 13113.739421,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 4087.34852,
+"bill_aed": 6279.74852,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.650878,
+"cooling_share_of_kwh": 0.64556
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 5477.946743,
+"sensible_heat_kwh": 3472.294212,
+"latent_heat_kwh": 2005.65253,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.753831,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 1956.409551,
+"bill_aed": 807.63821,
+"cooling_cost_aed": 624.93821
+},
+"capacity_tons": 3.597916
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 53123.416385,
+"sensible_heat_kwh": 33902.258157,
+"latent_heat_kwh": 19221.158228,
+"cooling_kwh": 25296.864945,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 8343.89863,
+"bill_aed": 10865.15863,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.76795,
+"cooling_share_of_kwh": 0.753402
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 7661.586161,
+"sensible_heat_kwh": 4452.542112,
+"latent_heat_kwh": 3209.044049,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.343144,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 3648.374362,
+"bill_aed": 1458.011371,
+"cooling_cost_aed": 1247.906371
+},
+"capacity_tons": 4.752232
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 27177.01962,
+"sensible_heat_kwh": 20329.409442,
+"latent_heat_kwh": 6847.610178,
+"cooling_kwh": 7764.862748,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 2364.400707,
+"bill_aed": 4227.940707,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.559232,
+"cooling_share_of_kwh": 0.559232
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4088.673961,
+"sensible_heat_kwh": 2885.282442,
+"latent_heat_kwh": 1203.391518,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.710576,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 1168.19256,
+"bill_aed": 511.009635,
+"cooling_cost_aed": 355.714635
+},
+"capacity_tons": 2.768256
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 28685.564456,
+"sensible_heat_kwh": 19700.358868,
+"latent_heat_kwh": 8985.205588,
+"cooling_kwh": 10244.844448,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 3161.415981,
+"bill_aed": 5353.815981,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.590498,
+"cooling_share_of_kwh": 0.587271
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4768.205666,
+"sensible_heat_kwh": 3034.682712,
+"latent_heat_kwh": 1733.522953,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.253831,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 1702.930595,
+"bill_aed": 717.146222,
+"cooling_cost_aed": 534.446222
+},
+"capacity_tons": 3.28426
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 42234.407496,
+"sensible_heat_kwh": 27301.88102,
+"latent_heat_kwh": 14932.526476,
+"cooling_kwh": 20111.622617,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 6557.438944,
+"bill_aed": 9078.698944,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.722288,
+"cooling_share_of_kwh": 0.708365
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 6676.409338,
+"sensible_heat_kwh": 3902.772612,
+"latent_heat_kwh": 2773.636725,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.843144,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 3179.242542,
+"bill_aed": 1276.319587,
+"cooling_cost_aed": 1066.214587
+},
+"capacity_tons": 4.316485
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 21170.592418,
+"sensible_heat_kwh": 15877.347329,
+"latent_heat_kwh": 5293.245089,
+"cooling_kwh": 6048.740691,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 1841.84154,
+"bill_aed": 3705.38154,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.497072,
+"cooling_share_of_kwh": 0.497072
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3562.556714,
+"sensible_heat_kwh": 2522.442942,
+"latent_heat_kwh": 1040.113772,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.210576,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 1017.873347,
+"bill_aed": 465.237434,
+"cooling_cost_aed": 309.942434
+},
+"capacity_tons": 2.535993
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 50802.793038,
+"sensible_heat_kwh": 35865.261382,
+"latent_heat_kwh": 14937.531656,
+"cooling_kwh": 18143.854656,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 5762.03486,
+"bill_aed": 7954.43486,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.72438,
+"cooling_share_of_kwh": 0.715907
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 6856.768956,
+"sensible_heat_kwh": 4567.727469,
+"latent_heat_kwh": 2289.041487,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.798218,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 2448.846056,
+"bill_aed": 983.438042,
+"cooling_cost_aed": 800.738042
+},
+"capacity_tons": 4.393388
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 70365.054159,
+"sensible_heat_kwh": 46071.630065,
+"latent_heat_kwh": 24293.424093,
+"cooling_kwh": 33507.168647,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 11314.092882,
+"bill_aed": 13835.352882,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.817767,
+"cooling_share_of_kwh": 0.801853
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 9379.590148,
+"sensible_heat_kwh": 5717.123769,
+"latent_heat_kwh": 3662.466379,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.123368,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 4466.471499,
+"bill_aed": 1784.432128,
+"cooling_cost_aed": 1574.327128
+},
+"capacity_tons": 5.682095
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 38981.122479,
+"sensible_heat_kwh": 30125.750481,
+"latent_heat_kwh": 8855.371998,
+"cooling_kwh": 11137.463566,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 3393.617045,
+"bill_aed": 5257.157045,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.645523,
+"cooling_share_of_kwh": 0.645371
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 5264.414191,
+"sensible_heat_kwh": 3890.989299,
+"latent_heat_kwh": 1373.424892,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.937111,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 1504.11834,
+"bill_aed": 614.040247,
+"cooling_cost_aed": 458.745247
+},
+"capacity_tons": 3.474133
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 39523.034205,
+"sensible_heat_kwh": 27907.124689,
+"latent_heat_kwh": 11615.909516,
+"cooling_kwh": 14115.369359,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 4433.990359,
+"bill_aed": 6626.390359,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.669141,
+"cooling_share_of_kwh": 0.662216
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 5944.569799,
+"sensible_heat_kwh": 3938.917269,
+"latent_heat_kwh": 2005.65253,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.798218,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 2123.060643,
+"bill_aed": 867.132649,
+"cooling_cost_aed": 684.432649
+},
+"capacity_tons": 3.99163
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 56216.939055,
+"sensible_heat_kwh": 36995.780827,
+"latent_heat_kwh": 19221.158228,
+"cooling_kwh": 26769.970979,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 8895.22795,
+"bill_aed": 11416.48795,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.779156,
+"cooling_share_of_kwh": 0.763766
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 8162.768017,
+"sensible_heat_kwh": 4953.723969,
+"latent_heat_kwh": 3209.044049,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.123368,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 3887.032389,
+"bill_aed": 1553.235923,
+"cooling_cost_aed": 1343.130923
+},
+"capacity_tons": 5.145945
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 29983.078086,
+"sensible_heat_kwh": 23135.467909,
+"latent_heat_kwh": 6847.610178,
+"cooling_kwh": 8566.593739,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 2608.527793,
+"bill_aed": 4472.067793,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.583293,
+"cooling_share_of_kwh": 0.583293
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 4555.297017,
+"sensible_heat_kwh": 3351.905499,
+"latent_heat_kwh": 1203.391518,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.937111,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 1301.513433,
+"bill_aed": 551.60584,
+"cooling_cost_aed": 396.31084
+},
+"capacity_tons": 3.16197
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 30742.877729,
+"sensible_heat_kwh": 21757.672141,
+"latent_heat_kwh": 8985.205588,
+"cooling_kwh": 10979.599189,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 3411.256556,
+"bill_aed": 5603.656556,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.608755,
+"cooling_share_of_kwh": 0.603952
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 5148.431722,
+"sensible_heat_kwh": 3414.908769,
+"latent_heat_kwh": 1733.522953,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.298218,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 1838.725615,
+"bill_aed": 765.625045,
+"cooling_cost_aed": 582.925045
+},
+"capacity_tons": 3.640003
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 44514.392828,
+"sensible_heat_kwh": 29581.866352,
+"latent_heat_kwh": 14932.526476,
+"cooling_kwh": 21197.329918,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 6946.363538,
+"bill_aed": 9467.623538,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.733697,
+"cooling_share_of_kwh": 0.719106
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 7091.194194,
+"sensible_heat_kwh": 4317.557469,
+"latent_heat_kwh": 2773.636725,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.623368,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 3376.75914,
+"bill_aed": 1349.636897,
+"cooling_cost_aed": 1139.531897
+},
+"capacity_tons": 4.672228
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 23228.095609,
+"sensible_heat_kwh": 17934.85052,
+"latent_heat_kwh": 5293.245089,
+"cooling_kwh": 6636.598745,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 2020.844318,
+"bill_aed": 3884.384318,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.520248,
+"cooling_share_of_kwh": 0.520248
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 3942.782771,
+"sensible_heat_kwh": 2902.668999,
+"latent_heat_kwh": 1040.113772,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.437111,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 1126.509363,
+"bill_aed": 498.317101,
+"cooling_cost_aed": 343.022101
+},
+"capacity_tons": 2.891736
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 77238.374757,
+"sensible_heat_kwh": 62300.843101,
+"latent_heat_kwh": 14937.531656,
+"cooling_kwh": 27585.133842,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 9073.307719,
+"bill_aed": 11265.707719,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.805392,
+"cooling_share_of_kwh": 0.793015
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 10400.537164,
+"sensible_heat_kwh": 8111.495677,
+"latent_heat_kwh": 2289.041487,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.714348,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 3714.477559,
+"bill_aed": 1448.476546,
+"cooling_cost_aed": 1265.776546
+},
+"capacity_tons": 7.188347
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 100356.800761,
+"sensible_heat_kwh": 76063.376668,
+"latent_heat_kwh": 24293.424093,
+"cooling_kwh": 47788.952743,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 16975.015447,
+"bill_aed": 19496.275447,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.87068,
+"cooling_share_of_kwh": 0.852325
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 13222.562606,
+"sensible_heat_kwh": 9560.096227,
+"latent_heat_kwh": 3662.466379,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.532965,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 6296.458384,
+"bill_aed": 2576.743773,
+"cooling_cost_aed": 2366.638773
+},
+"capacity_tons": 8.583272
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 63970.343357,
+"sensible_heat_kwh": 55114.971359,
+"latent_heat_kwh": 8855.371998,
+"cooling_kwh": 18277.240959,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 5786.120357,
+"bill_aed": 7649.660357,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.756389,
+"cooling_share_of_kwh": 0.749152
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 8687.928749,
+"sensible_heat_kwh": 7314.503857,
+"latent_heat_kwh": 1373.424892,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.195638,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 2482.265357,
+"bill_aed": 963.238732,
+"cooling_cost_aed": 807.943732
+},
+"capacity_tons": 6.162874
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 59723.113447,
+"sensible_heat_kwh": 48107.203931,
+"latent_heat_kwh": 11615.909516,
+"cooling_kwh": 21329.683374,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 6928.611028,
+"bill_aed": 9121.011028,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.759632,
+"cooling_share_of_kwh": 0.747631
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 8951.486207,
+"sensible_heat_kwh": 6945.833677,
+"latent_heat_kwh": 2005.65253,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.714348,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 3196.95936,
+"bill_aed": 1250.514491,
+"cooling_cost_aed": 1067.814491
+},
+"capacity_tons": 6.550646
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 79962.351958,
+"sensible_heat_kwh": 60741.19373,
+"latent_heat_kwh": 19221.158228,
+"cooling_kwh": 38077.310456,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 13200.079414,
+"bill_aed": 15721.339414,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.839628,
+"cooling_share_of_kwh": 0.821387
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 11468.888676,
+"sensible_heat_kwh": 8259.844627,
+"latent_heat_kwh": 3209.044049,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.532965,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 5461.37556,
+"bill_aed": 2190.935509,
+"cooling_cost_aed": 1980.830509
+},
+"capacity_tons": 7.81118
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 48787.196358,
+"sensible_heat_kwh": 41939.58618,
+"latent_heat_kwh": 6847.610178,
+"cooling_kwh": 13939.198959,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 4355.21862,
+"bill_aed": 6218.75862,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.700336,
+"cooling_share_of_kwh": 0.694903
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 7441.959775,
+"sensible_heat_kwh": 6238.568257,
+"latent_heat_kwh": 1203.391518,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.195638,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 2126.274222,
+"bill_aed": 836.149897,
+"cooling_cost_aed": 680.854897
+},
+"capacity_tons": 5.614767
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 46271.822511,
+"sensible_heat_kwh": 37286.616923,
+"latent_heat_kwh": 8985.205588,
+"cooling_kwh": 16525.650897,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 5322.067213,
+"bill_aed": 7514.467213,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.708243,
+"cooling_share_of_kwh": 0.696531
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 7707.97163,
+"sensible_heat_kwh": 5974.448677,
+"latent_heat_kwh": 1733.522953,
+"hours_cooling": 744.0,
+"balance_temperature_c": 20.214348,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 2752.847011,
+"bill_aed": 1091.966383,
+"cooling_cost_aed": 909.266383
+},
+"capacity_tons": 6.002399
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 63319.511519,
+"sensible_heat_kwh": 48386.985043,
+"latent_heat_kwh": 14932.526476,
+"cooling_kwh": 30152.148342,
+"other_kwh": 8280.0,
+"cooling_cost_aed": 10277.353117,
+"bill_aed": 12798.613117,
+"bill_without_cooling_aed": 2521.26,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.803005,
+"cooling_share_of_kwh": 0.784555
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 9949.938352,
+"sensible_heat_kwh": 7176.301627,
+"latent_heat_kwh": 2773.636725,
+"hours_cooling": 744.0,
+"balance_temperature_c": 20.032965,
+"other_kwh": 690.0,
+"bill_without_cooling_aed": 210.105,
+"cooling_kwh": 4738.065882,
+"bill_aed": 1892.798287,
+"cooling_cost_aed": 1682.693287
+},
+"capacity_tons": 7.140843
+},
+{
+"input": {
+"home": "townhouse_3br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 37529.189019,
+"sensible_heat_kwh": 32235.94393,
+"latent_heat_kwh": 5293.245089,
+"cooling_kwh": 10722.625434,
+"other_kwh": 6120.0,
+"cooling_cost_aed": 3310.368393,
+"bill_aed": 5173.908393,
+"bill_without_cooling_aed": 1863.54,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.63982,
+"cooling_share_of_kwh": 0.636636
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 6382.069029,
+"sensible_heat_kwh": 5341.955257,
+"latent_heat_kwh": 1040.113772,
+"hours_cooling": 744.0,
+"balance_temperature_c": 20.695638,
+"other_kwh": 510.0,
+"bill_without_cooling_aed": 155.295,
+"cooling_kwh": 1823.448294,
+"bill_aed": 728.041041,
+"cooling_cost_aed": 572.746041
+},
+"capacity_tons": 5.147914
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 92750.070627,
+"sensible_heat_kwh": 66609.390229,
+"latent_heat_kwh": 26140.680398,
+"cooling_kwh": 33125.025224,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 11429.342404,
+"bill_aed": 15083.342404,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.757746,
+"cooling_share_of_kwh": 0.734072
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 12420.635835,
+"sensible_heat_kwh": 8414.813232,
+"latent_heat_kwh": 4005.822602,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.356637,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 4435.94137,
+"bill_aed": 1895.940606,
+"cooling_cost_aed": 1591.440606
+},
+"capacity_tons": 8.083737
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 128248.902023,
+"sensible_heat_kwh": 85735.40986,
+"latent_heat_kwh": 42513.492163,
+"cooling_kwh": 61070.905725,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 23313.647765,
+"bill_aed": 27515.747765,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.847284,
+"cooling_share_of_kwh": 0.815683
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 16938.422865,
+"sensible_heat_kwh": 10529.106701,
+"latent_heat_kwh": 6409.316164,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.549812,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 8065.91565,
+"bill_aed": 3606.75303,
+"cooling_cost_aed": 3256.57803
+},
+"capacity_tons": 10.42218
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 71033.570413,
+"sensible_heat_kwh": 55536.669417,
+"latent_heat_kwh": 15496.900996,
+"cooling_kwh": 20295.305832,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 6606.247083,
+"bill_aed": 9712.147083,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.680205,
+"cooling_share_of_kwh": 0.665522
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 9542.828183,
+"sensible_heat_kwh": 7139.334621,
+"latent_heat_kwh": 2403.493561,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.699299,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 2726.522338,
+"bill_aed": 1171.818475,
+"cooling_cost_aed": 912.993475
+},
+"capacity_tons": 6.391835
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 72350.67733,
+"sensible_heat_kwh": 52022.835677,
+"latent_heat_kwh": 20327.841653,
+"cooling_kwh": 25839.527618,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 8782.221625,
+"bill_aed": 12436.221625,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.706181,
+"cooling_share_of_kwh": 0.682871
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 10789.297921,
+"sensible_heat_kwh": 7279.405992,
+"latent_heat_kwh": 3509.891928,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.356637,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 3853.320686,
+"bill_aed": 1663.474954,
+"cooling_cost_aed": 1358.974954
+},
+"capacity_tons": 7.365283
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 102943.78868,
+"sensible_heat_kwh": 69306.76178,
+"latent_heat_kwh": 33637.0269,
+"cooling_kwh": 49020.851752,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 18271.669932,
+"bill_aed": 22473.769932,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.813022,
+"cooling_share_of_kwh": 0.780328
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 14773.994746,
+"sensible_heat_kwh": 9158.167661,
+"latent_heat_kwh": 5615.827085,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.549812,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 7035.235593,
+"bill_aed": 3130.578844,
+"cooling_cost_aed": 2780.403844
+},
+"capacity_tons": 9.468542
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 54708.725726,
+"sensible_heat_kwh": 42725.407915,
+"latent_heat_kwh": 11983.317811,
+"cooling_kwh": 15631.064493,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 5042.882739,
+"bill_aed": 8148.782739,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.618851,
+"cooling_share_of_kwh": 0.605127
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 8266.883738,
+"sensible_heat_kwh": 6160.948581,
+"latent_heat_kwh": 2105.935157,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.699299,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 2361.966782,
+"bill_aed": 1041.672141,
+"cooling_cost_aed": 782.847141
+},
+"capacity_tons": 5.83017
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 56412.042623,
+"sensible_heat_kwh": 40687.932844,
+"latent_heat_kwh": 15724.109779,
+"cooling_kwh": 20147.15808,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 6751.682038,
+"bill_aed": 10405.682038,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.648846,
+"cooling_share_of_kwh": 0.626717
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 9366.898461,
+"sensible_heat_kwh": 6333.233292,
+"latent_heat_kwh": 3033.665168,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.856637,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 3345.320879,
+"bill_aed": 1460.783031,
+"cooling_cost_aed": 1156.283031
+},
+"capacity_tons": 6.73712
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 81855.686751,
+"sensible_heat_kwh": 55723.765418,
+"latent_heat_kwh": 26131.921333,
+"cooling_kwh": 38978.898453,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 14235.161707,
+"bill_aed": 18437.261707,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.772087,
+"cooling_share_of_kwh": 0.738532
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 12869.58273,
+"sensible_heat_kwh": 8015.718461,
+"latent_heat_kwh": 4853.864269,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.049812,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 6128.372729,
+"bill_aed": 2711.608201,
+"cooling_cost_aed": 2361.433201
+},
+"capacity_tons": 8.626722
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "current_rules",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 42438.78889,
+"sensible_heat_kwh": 33175.609984,
+"latent_heat_kwh": 9263.178906,
+"cooling_kwh": 12125.368254,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 3874.529786,
+"bill_aed": 6980.429786,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.555056,
+"cooling_share_of_kwh": 0.543121
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 7165.825982,
+"sensible_heat_kwh": 5345.626881,
+"latent_heat_kwh": 1820.199101,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.199299,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 2047.378852,
+"bill_aed": 929.36425,
+"cooling_cost_aed": 670.53925
+},
+"capacity_tons": 5.344446
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 100805.535038,
+"sensible_heat_kwh": 74664.85464,
+"latent_heat_kwh": 26140.680398,
+"cooling_kwh": 36001.976799,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 12547.423345,
+"bill_aed": 16201.423345,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.774464,
+"cooling_share_of_kwh": 0.75001
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 13622.00679,
+"sensible_heat_kwh": 9616.184188,
+"latent_heat_kwh": 4005.822602,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.357238,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 4865.002425,
+"bill_aed": 2067.135968,
+"cooling_cost_aed": 1762.635968
+},
+"capacity_tons": 9.005605
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 137088.219469,
+"sensible_heat_kwh": 94574.727306,
+"latent_heat_kwh": 42513.492163,
+"cooling_kwh": 65280.104509,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 25182.247855,
+"bill_aed": 29384.347855,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.856995,
+"cooling_share_of_kwh": 0.825493
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 18214.2087,
+"sensible_heat_kwh": 11804.892537,
+"latent_heat_kwh": 6409.316164,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.375528,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 8673.432714,
+"bill_aed": 3887.425914,
+"cooling_cost_aed": 3537.250914
+},
+"capacity_tons": 11.344049
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 79099.451219,
+"sensible_heat_kwh": 63602.550223,
+"latent_heat_kwh": 15496.900996,
+"cooling_kwh": 22599.843205,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 7416.909874,
+"bill_aed": 10522.809874,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.704841,
+"cooling_share_of_kwh": 0.689023
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 10744.199138,
+"sensible_heat_kwh": 8340.705577,
+"latent_heat_kwh": 2403.493561,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.76699,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 3069.771182,
+"bill_aed": 1294.358312,
+"cooling_cost_aed": 1035.533312
+},
+"capacity_tons": 7.313703
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 78152.850548,
+"sensible_heat_kwh": 57825.008895,
+"latent_heat_kwh": 20327.841653,
+"cooling_kwh": 27911.732339,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 9573.90805,
+"bill_aed": 13227.90805,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.723766,
+"cooling_share_of_kwh": 0.699337
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 11767.424236,
+"sensible_heat_kwh": 8257.532308,
+"latent_heat_kwh": 3509.891928,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.357238,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 4202.651513,
+"bill_aed": 1802.857954,
+"cooling_cost_aed": 1498.357954
+},
+"capacity_tons": 8.189036
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 109342.001707,
+"sensible_heat_kwh": 75704.974807,
+"latent_heat_kwh": 33637.0269,
+"cooling_kwh": 52067.619861,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 19640.718139,
+"bill_aed": 23842.818139,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.823758,
+"cooling_share_of_kwh": 0.790489
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 15826.535942,
+"sensible_heat_kwh": 10210.708857,
+"latent_heat_kwh": 5615.827085,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.375528,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 7536.445687,
+"bill_aed": 3362.137907,
+"cooling_cost_aed": 3011.962907
+},
+"capacity_tons": 10.292295
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 60525.529588,
+"sensible_heat_kwh": 48542.211778,
+"latent_heat_kwh": 11983.317811,
+"cooling_kwh": 17293.008454,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 5623.760822,
+"bill_aed": 8729.660822,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.644213,
+"cooling_share_of_kwh": 0.628997
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 9245.010054,
+"sensible_heat_kwh": 7139.074897,
+"latent_heat_kwh": 2105.935157,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.76699,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 2641.431444,
+"bill_aed": 1141.441026,
+"cooling_cost_aed": 882.616026
+},
+"capacity_tons": 6.653924
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 60633.888012,
+"sensible_heat_kwh": 44909.778232,
+"latent_heat_kwh": 15724.109779,
+"cooling_kwh": 21654.960004,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 7324.4075,
+"bill_aed": 10978.4075,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.667165,
+"cooling_share_of_kwh": 0.64344
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 10158.987576,
+"sensible_heat_kwh": 7125.322408,
+"latent_heat_kwh": 3033.665168,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.857238,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 3628.209849,
+"bill_aed": 1573.65573,
+"cooling_cost_aed": 1269.15573
+},
+"capacity_tons": 7.479112
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 86523.147233,
+"sensible_heat_kwh": 60391.225901,
+"latent_heat_kwh": 26131.921333,
+"cooling_kwh": 41201.498683,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 15209.49755,
+"bill_aed": 19411.59755,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.783526,
+"cooling_share_of_kwh": 0.749098
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 13736.086726,
+"sensible_heat_kwh": 8882.222457,
+"latent_heat_kwh": 4853.864269,
+"hours_cooling": 744.0,
+"balance_temperature_c": 19.875528,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 6540.993679,
+"bill_aed": 2902.23908,
+"cooling_cost_aed": 2552.06408
+},
+"capacity_tons": 9.368713
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "earlier_insulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 46672.206133,
+"sensible_heat_kwh": 37409.027227,
+"latent_heat_kwh": 9263.178906,
+"cooling_kwh": 13334.916038,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 4299.471909,
+"bill_aed": 7405.371909,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.580588,
+"cooling_share_of_kwh": 0.566601
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 7957.915098,
+"sensible_heat_kwh": 6137.715997,
+"latent_heat_kwh": 1820.199101,
+"hours_cooling": 744.0,
+"balance_temperature_c": 20.26699,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 2273.690028,
+"bill_aed": 1010.15734,
+"cooling_cost_aed": 751.33234
+},
+"capacity_tons": 6.086438
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 166983.128769,
+"sensible_heat_kwh": 140842.448371,
+"latent_heat_kwh": 26140.680398,
+"cooling_kwh": 59636.831703,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 22585.557516,
+"bill_aed": 26239.557516,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.860745,
+"cooling_share_of_kwh": 0.832488
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 22551.411279,
+"sensible_heat_kwh": 18545.588677,
+"latent_heat_kwh": 4005.822602,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.286332,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 8054.075457,
+"bill_aed": 3531.982861,
+"cooling_cost_aed": 3227.482861
+},
+"capacity_tons": 16.026238
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 212016.165018,
+"sensible_heat_kwh": 169502.672855,
+"latent_heat_kwh": 42513.492163,
+"cooling_kwh": 100960.07858,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 41220.296086,
+"bill_aed": 45422.396086,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 8692.2,
+"cooling_share_of_cost": 0.907488,
+"cooling_share_of_kwh": 0.879749
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 27883.982469,
+"sensible_heat_kwh": 21474.666306,
+"latent_heat_kwh": 6409.316164,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.940443,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 13278.08689,
+"bill_aed": 6014.776143,
+"cooling_cost_aed": 5664.601143
+},
+"capacity_tons": 18.611881
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 21,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 141910.826306,
+"sensible_heat_kwh": 126413.92531,
+"latent_heat_kwh": 15496.900996,
+"cooling_kwh": 40545.950373,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 14253.950591,
+"bill_aed": 17359.850591,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 8009.6,
+"cooling_share_of_cost": 0.821087,
+"cooling_share_of_kwh": 0.798999
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 19393.740588,
+"sensible_heat_kwh": 16990.247026,
+"latent_heat_kwh": 2403.493561,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.858443,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 5541.068739,
+"bill_aed": 2301.673758,
+"cooling_cost_aed": 2042.848758
+},
+"capacity_tons": 14.087137
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 128463.654366,
+"sensible_heat_kwh": 108135.812713,
+"latent_heat_kwh": 20327.841653,
+"cooling_kwh": 45879.876559,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 16920.851172,
+"bill_aed": 20574.851172,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.822405,
+"cooling_share_of_kwh": 0.792674
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 19315.310005,
+"sensible_heat_kwh": 15805.418077,
+"latent_heat_kwh": 3509.891928,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.286332,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 6898.325002,
+"bill_aed": 2998.026151,
+"cooling_cost_aed": 2693.526151
+},
+"capacity_tons": 14.602501
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 168278.062782,
+"sensible_heat_kwh": 134641.035882,
+"latent_heat_kwh": 33637.0269,
+"cooling_kwh": 80132.410849,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 32087.089771,
+"bill_aed": 36289.189771,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.884205,
+"cooling_share_of_kwh": 0.853086
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 24114.790991,
+"sensible_heat_kwh": 18498.963906,
+"latent_heat_kwh": 5615.827085,
+"hours_cooling": 744.0,
+"balance_temperature_c": 17.940443,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 11483.233805,
+"bill_aed": 5185.554018,
+"cooling_cost_aed": 4835.379018
+},
+"capacity_tons": 16.952959
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 24,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 107588.806145,
+"sensible_heat_kwh": 95605.488335,
+"latent_heat_kwh": 11983.317811,
+"cooling_kwh": 30739.658899,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 10595.971993,
+"bill_aed": 13701.871993,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 6811.0,
+"cooling_share_of_cost": 0.773323,
+"cooling_share_of_kwh": 0.750853
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 16513.032783,
+"sensible_heat_kwh": 14407.097626,
+"latent_heat_kwh": 2105.935157,
+"hours_cooling": 744.0,
+"balance_temperature_c": 18.858443,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 4718.009367,
+"bill_aed": 1948.635737,
+"cooling_cost_aed": 1689.810737
+},
+"capacity_tons": 12.820189
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "central"
+},
+"year": {
+"cooling_heat_kwh": 99122.095061,
+"sensible_heat_kwh": 83397.985282,
+"latent_heat_kwh": 15724.109779,
+"cooling_kwh": 35400.748236,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 12761.507694,
+"bill_aed": 16415.507694,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 6161.3,
+"cooling_share_of_cost": 0.777406,
+"cooling_share_of_kwh": 0.746839
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 16555.607745,
+"sensible_heat_kwh": 13521.942577,
+"latent_heat_kwh": 3033.665168,
+"hours_cooling": 744.0,
+"balance_temperature_c": 20.786332,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 5912.717052,
+"bill_aed": 2542.675278,
+"cooling_cost_aed": 2238.175278
+},
+"capacity_tons": 13.386603
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 132919.710128,
+"sensible_heat_kwh": 106787.788795,
+"latent_heat_kwh": 26131.921333,
+"cooling_kwh": 63295.100061,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 24921.093901,
+"bill_aed": 29123.193901,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 7449.45,
+"cooling_share_of_cost": 0.855713,
+"cooling_share_of_kwh": 0.821
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 20873.076175,
+"sensible_heat_kwh": 16019.211906,
+"latent_heat_kwh": 4853.864269,
+"hours_cooling": 744.0,
+"balance_temperature_c": 20.440443,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"cooling_kwh": 9939.560083,
+"bill_aed": 4472.376758,
+"cooling_cost_aed": 4122.201758
+},
+"capacity_tons": 15.523404
+},
+{
+"input": {
+"home": "villa_4br",
+"envelope": "uninsulated",
+"thermostat_c": 26.5,
+"scenario": "low"
+},
+"year": {
+"cooling_heat_kwh": 82305.949493,
+"sensible_heat_kwh": 73042.770587,
+"latent_heat_kwh": 9263.178906,
+"cooling_kwh": 23515.985569,
+"other_kwh": 10200.0,
+"cooling_cost_aed": 7972.374076,
+"bill_aed": 11078.274076,
+"bill_without_cooling_aed": 3105.9,
+"hours_cooling": 5755.75,
+"cooling_share_of_cost": 0.71964,
+"cooling_share_of_kwh": 0.697473
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 14074.672227,
+"sensible_heat_kwh": 12254.473126,
+"latent_heat_kwh": 1820.199101,
+"hours_cooling": 744.0,
+"balance_temperature_c": 21.358443,
+"other_kwh": 850.0,
+"bill_without_cooling_aed": 258.825,
+"cooling_kwh": 4021.334922,
+"bill_aed": 1670.662634,
+"cooling_cost_aed": 1411.837634
+},
+"capacity_tons": 11.746729
+},
+{
+"input": {
+"home": "flat_1br",
+"point": "inland"
+},
+"year": {
+"cooling_heat_kwh": 11212.125003,
+"sensible_heat_kwh": 8775.265849,
+"latent_heat_kwh": 2436.859154,
+"cooling_kwh": 4004.330358,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 1219.318594,
+"bill_aed": 2242.438594,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 6942.3,
+"cooling_share_of_cost": 0.543747,
+"cooling_share_of_kwh": 0.543747
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1628.562467,
+"sensible_heat_kwh": 1181.709623,
+"latent_heat_kwh": 446.852844,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.346396,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"cooling_kwh": 581.629452,
+"bill_aed": 262.366168,
+"cooling_cost_aed": 177.106168
+},
+"capacity_tons": 1.038889
+},
+{
+"input": {
+"home": "flat_2br",
+"point": "suburbs",
+"orientation": "west"
+},
+"year": {
+"cooling_heat_kwh": 19587.33322,
+"sensible_heat_kwh": 14722.934369,
+"latent_heat_kwh": 4864.398851,
+"cooling_kwh": 6995.47615,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 2130.122488,
+"bill_aed": 3591.722488,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 7024.6,
+"cooling_share_of_cost": 0.593064,
+"cooling_share_of_kwh": 0.593064
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2885.447512,
+"sensible_heat_kwh": 2019.620859,
+"latent_heat_kwh": 865.826653,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.663305,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"cooling_kwh": 1030.516968,
+"bill_aed": 435.592417,
+"cooling_cost_aed": 313.792417
+},
+"capacity_tons": 1.855906
+},
+{
+"input": {
+"home": "villa_4br",
+"point": "coast_west",
+"period": "1980-1989"
+},
+"year": {
+"cooling_heat_kwh": 62071.857395,
+"sensible_heat_kwh": 43259.255984,
+"latent_heat_kwh": 18812.60141,
+"cooling_kwh": 22168.520498,
+"other_kwh": 12000.0,
+"cooling_cost_aed": 7483.741968,
+"bill_aed": 11137.741968,
+"bill_without_cooling_aed": 3654.0,
+"hours_cooling": 6406.4,
+"cooling_share_of_cost": 0.671926,
+"cooling_share_of_kwh": 0.6488
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 10093.81144,
+"sensible_heat_kwh": 6619.526838,
+"latent_heat_kwh": 3474.284602,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.356637,
+"other_kwh": 1000.0,
+"bill_without_cooling_aed": 304.5,
+"cooling_kwh": 3604.932657,
+"bill_aed": 1564.36813,
+"cooling_cost_aed": 1259.86813
+},
+"capacity_tons": 7.311987
+},
+{
+"input": {
+"home": "studio",
+"orientation": "north"
+},
+"year": {
+"cooling_heat_kwh": 7111.841309,
+"sensible_heat_kwh": 4943.538199,
+"latent_heat_kwh": 2168.30311,
+"cooling_kwh": 2539.943325,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 773.412742,
+"bill_aed": 1504.212742,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.514164,
+"cooling_share_of_kwh": 0.514164
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1032.706443,
+"sensible_heat_kwh": 658.31797,
+"latent_heat_kwh": 374.388472,
+"hours_cooling": 744.0,
+"balance_temperature_c": 11.963328,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 368.82373,
+"bill_aed": 173.206826,
+"cooling_cost_aed": 112.306826
+},
+"capacity_tons": 0.653124
+},
+{
+"input": {
+"home": "flat_1br",
+"system": "district"
+},
+"year": {
+"cooling_heat_kwh": 12348.57337,
+"sensible_heat_kwh": 8554.042929,
+"latent_heat_kwh": 3794.530442,
+"cooling_kwh": 0.0,
+"other_kwh": 3360.0,
+"cooling_cost_aed": 3222.294006,
+"bill_aed": 1023.12,
+"bill_without_cooling_aed": 1023.12,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.759006
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1777.01444,
+"sensible_heat_kwh": 1121.834613,
+"latent_heat_kwh": 655.179827,
+"hours_cooling": 744.0,
+"balance_temperature_c": 12.346396,
+"other_kwh": 280.0,
+"bill_without_cooling_aed": 85.26,
+"ton_hours": 505.264271,
+"consumption_charge_aed": 335.823897,
+"capacity_charge_aed": 74.052903,
+"cooling_kwh": 0.0,
+"bill_aed": 85.26,
+"cooling_cost_aed": 409.876801
+},
+"capacity_tons": 1.128425
+},
+{
+"input": {
+"home": "flat_2br",
+"system": "district",
+"contracted_tons": 3
+},
+"year": {
+"cooling_heat_kwh": 20458.825388,
+"sensible_heat_kwh": 13953.916059,
+"latent_heat_kwh": 6504.909329,
+"cooling_kwh": 0.0,
+"other_kwh": 4800.0,
+"cooling_cost_aed": 6228.851519,
+"bill_aed": 1461.6,
+"bill_without_cooling_aed": 1461.6,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.809946
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 2980.792071,
+"sensible_heat_kwh": 1857.626654,
+"latent_heat_kwh": 1123.165417,
+"hours_cooling": 744.0,
+"balance_temperature_c": 13.47767,
+"other_kwh": 400.0,
+"bill_without_cooling_aed": 121.8,
+"ton_hours": 847.538263,
+"consumption_charge_aed": 563.316306,
+"capacity_charge_aed": 196.875,
+"cooling_kwh": 0.0,
+"bill_aed": 121.8,
+"cooling_cost_aed": 760.191306
+},
+"capacity_tons": 1.91062
+},
+{
+"input": {
+"home": "villa_4br",
+"system": "district",
+"capacity_paid_by_resident": false,
+"scenario": "high"
+},
+"year": {
+"cooling_heat_kwh": 102943.78868,
+"sensible_heat_kwh": 69306.76178,
+"latent_heat_kwh": 33637.0269,
+"cooling_kwh": 0.0,
+"other_kwh": 13800.0,
+"cooling_cost_aed": 20007.741471,
+"bill_aed": 4202.1,
+"bill_without_cooling_aed": 4202.1,
+"hours_cooling": 8284.6,
+"cooling_share_of_cost": 0.82643
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 14773.994746,
+"sensible_heat_kwh": 9158.167661,
+"latent_heat_kwh": 5615.827085,
+"hours_cooling": 744.0,
+"balance_temperature_c": 16.549812,
+"other_kwh": 1150.0,
+"bill_without_cooling_aed": 350.175,
+"ton_hours": 4200.737773,
+"consumption_charge_aed": 2871.414304,
+"capacity_charge_aed": 0.0,
+"cooling_kwh": 0.0,
+"bill_aed": 350.175,
+"cooling_cost_aed": 2871.414304
+},
+"capacity_tons": 9.468542
+},
+{
+"input": {
+"home": "flat_1br",
+"overrides": {
+"cop": 4.2,
+"other_electricity_kwh_month": 150
+}
+},
+"year": {
+"cooling_heat_kwh": 11318.590137,
+"sensible_heat_kwh": 7524.059695,
+"latent_heat_kwh": 3794.530442,
+"cooling_kwh": 2694.902414,
+"other_kwh": 1800.0,
+"cooling_cost_aed": 820.597785,
+"bill_aed": 1368.697785,
+"bill_without_cooling_aed": 548.1,
+"hours_cooling": 7249.2,
+"cooling_share_of_cost": 0.599546,
+"cooling_share_of_kwh": 0.599546
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 1673.01444,
+"sensible_heat_kwh": 1017.834613,
+"latent_heat_kwh": 655.179827,
+"hours_cooling": 744.0,
+"balance_temperature_c": 14.501244,
+"other_kwh": 150.0,
+"bill_without_cooling_aed": 45.675,
+"cooling_kwh": 398.336771,
+"bill_aed": 166.968547,
+"cooling_cost_aed": 121.293547
+},
+"capacity_tons": 1.082718
+},
+{
+"input": {
+"home": "townhouse_3br",
+"thermostat_c": 19,
+"overrides": {
+"open_window_margin_c": 6,
+"outdoor_offset_c": 2
+}
+},
+"year": {
+"cooling_heat_kwh": 57820.75327,
+"sensible_heat_kwh": 40708.660435,
+"latent_heat_kwh": 17112.092835,
+"cooling_kwh": 20650.269025,
+"other_kwh": 7200.0,
+"cooling_cost_aed": 6571.62601,
+"bill_aed": 8764.02601,
+"bill_without_cooling_aed": 2192.4,
+"hours_cooling": 8767.2,
+"cooling_share_of_cost": 0.749841,
+"cooling_share_of_kwh": 0.741475
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 7151.691252,
+"sensible_heat_kwh": 4697.606412,
+"latent_heat_kwh": 2454.084839,
+"hours_cooling": 744.0,
+"balance_temperature_c": 10.753831,
+"other_kwh": 600.0,
+"bill_without_cooling_aed": 182.7,
+"cooling_kwh": 2554.175447,
+"bill_aed": 1021.040635,
+"cooling_cost_aed": 838.340635
+},
+"capacity_tons": 4.180736
+},
+{
+"input": {
+"home": "studio",
+"thermostat_c": 29,
+"period": "2000-2009"
+},
+"year": {
+"cooling_heat_kwh": 4272.24175,
+"sensible_heat_kwh": 3159.245851,
+"latent_heat_kwh": 1112.995899,
+"cooling_kwh": 1525.800625,
+"other_kwh": 2400.0,
+"cooling_cost_aed": 464.60629,
+"bill_aed": 1195.40629,
+"bill_without_cooling_aed": 730.8,
+"hours_cooling": 4965.1,
+"cooling_share_of_cost": 0.38866,
+"cooling_share_of_kwh": 0.38866
+},
+"august": {
+"month": 8,
+"cooling_heat_kwh": 781.677684,
+"sensible_heat_kwh": 535.468689,
+"latent_heat_kwh": 246.208994,
+"hours_cooling": 744.0,
+"balance_temperature_c": 15.771466,
+"other_kwh": 200.0,
+"bill_without_cooling_aed": 60.9,
+"cooling_kwh": 279.170601,
+"bill_aed": 145.907448,
+"cooling_cost_aed": 85.007448
+},
+"capacity_tons": 0.550686
+}
+],
+"bills": [
+{
+"kwh": 0,
+"aed": 0.0
+},
+{
+"kwh": 1,
+"aed": 0.3045
+},
+{
+"kwh": 500,
+"aed": 152.25
+},
+{
+"kwh": 2000,
+"aed": 609.0
+},
+{
+"kwh": 2000.5,
+"aed": 609.1785
+},
+{
+"kwh": 2500,
+"aed": 787.5
+},
+{
+"kwh": 4000,
+"aed": 1323.0
+},
+{
+"kwh": 6000,
+"aed": 2121.0
+},
+{
+"kwh": 9000,
+"aed": 3507.0
+}
+]
+}
