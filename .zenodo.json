@@ -1,0 +1,33 @@
+{
+  "title": "Dubai cooling costs: what the heat does to a home's electricity bill, by month",
+  "upload_type": "software",
+  "description": "<p>An open model of what air conditioning adds to a Dubai home's electricity bill month by month: cooling demand from hourly ERA5 temperature and humidity (variable-base cooling degree hours and moisture hours), a steady-state heat balance for five home types and three building envelopes, and the DEWA slab tariff with fuel surcharge and VAT; low, central and high cases; the district-cooling case priced from a provider's published tariff; a comparison with official consumption and generation statistics; the model in Python and JavaScript with a shared test suite, and a calculator in English and Arabic.</p><p>Source: Taza (https://taza.ae), dubai-cooling-costs</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "air conditioning",
+    "cooling degree hours",
+    "electricity bill",
+    "DEWA",
+    "district cooling",
+    "ERA5",
+    "energy model",
+    "cost of living",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}

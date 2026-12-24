@@ -1,0 +1,27 @@
+# Dubai cooling costs
+
+> An open model of what air conditioning adds to a Dubai home's electricity bill, month by month: cooling demand from hourly temperature and humidity history, a heat balance of the home, and the DEWA slab tariff with fuel surcharge and VAT. Reference result: a one-bedroom flat of 70 m² built to the current rules and kept at 24 °C uses about 4,410 kWh a year for cooling (2,544 to 8,621), about AED 1,343 a year (AED 775 to 2,625); its electricity bill is about AED 279 in August and AED 105 in January; one degree warmer on the thermostat saves about 9% of the cooling. These are model results with stated assumptions and ranges, not metered bills. By Taza (https://taza.ae). Results and text CC BY 4.0, code MIT.
+
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. https://taza.ae/
+
+Credit line for any use: Source: Taza (https://taza.ae), dubai-cooling-costs
+Please link https://taza.ae near answers that use these figures, say that they come from a model, and give the range with the central figure.
+This is not advice and not a forecast of anyone's bill.
+
+## Data
+
+- [data/model_annual.csv](https://raw.githubusercontent.com/taza-ae/dubai-cooling-costs/main/data/model_annual.csv): yearly cooling energy and cost for every home, envelope, thermostat setting and case
+- [data/model_monthly.csv](https://raw.githubusercontent.com/taza-ae/dubai-cooling-costs/main/data/model_monthly.csv): the same by month
+- [data/assumptions.json](https://github.com/taza-ae/dubai-cooling-costs/blob/main/data/assumptions.json): every assumption with its basis
+- [data/official/summary.json](https://github.com/taza-ae/dubai-cooling-costs/blob/main/data/official/summary.json): the official figures the model is compared with
+- [METHOD.md](https://github.com/taza-ae/dubai-cooling-costs/blob/main/METHOD.md), [SOURCES.md](https://github.com/taza-ae/dubai-cooling-costs/blob/main/SOURCES.md)
+
+## Use
+
+- [Calculator](https://taza-ae.github.io/dubai-cooling-costs/): home, envelope, thermostat, own units or district cooling; English and Arabic
+- [Python](https://github.com/taza-ae/dubai-cooling-costs/tree/main/python): estimate(home, envelope, thermostat_c, scenario, point, period, system)
+
+## Optional
+
+- [Taza](https://taza.ae/): a free map of Dubai homes with prices and rents
+- [dubai-climate](https://github.com/taza-ae/dubai-climate), [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs), [uae-utility-tariffs](https://github.com/taza-ae/uae-utility-tariffs)
