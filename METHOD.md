@@ -109,4 +109,4 @@ The five homes are weighted with the flats and houses of Dubai's 2019 housing st
 ([`data/official/housing_units_2019.csv`](data/official/housing_units_2019.csv): apartments 81%, villas and Arabic houses
 19% of their sum) and set beside the 19,188 kWh of the average residential account of 2025. The mix of sizes inside
 each kind is not published, so `data/facts.json` holds the smallest, a middle and the largest mix for every case. The
-typical case is 36% below in the middle mix. No assumption was changed to close that gap.
+typical case is 35% below in the middle mix. No assumption was changed to close that gap.

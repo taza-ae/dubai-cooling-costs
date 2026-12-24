@@ -4,7 +4,7 @@
 
 - **Beside DEWA's average the model is low, and the README now says so first.** Release 1.0.0 set its range of homes
   beside the average of 19,188 kWh and called it agreement. Weighted with the city's flats and houses the typical case is
-  36% below. The gap, its known causes and their direction are in the README; no assumption was raised to close it.
+  35% below. The gap, its known causes and their direction are in the README; no assumption was raised to close it.
 - **District cooling is priced from the tariff in force**, read on the provider's page on 24 December 2026, with the
   meter charge and the regulator's caps. Release 1.0.0 used the 2022 prospectus, left the meter out, and its high case had a
   surcharge of AED 0.083, above the cap of 0.075.

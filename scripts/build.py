@@ -90,7 +90,7 @@ def model_tables():
     return monthly, annual
 
 
-def against_dewa(m, homes):
+def against_dewa(m):
     """The model's homes, weighted with the city's flats and houses, beside DEWA's average residential account.
 
     How many flats have one bedroom and how many two is not published, so three mixes are given: every home the
@@ -101,19 +101,26 @@ def against_dewa(m, homes):
     share = flats / (flats + houses)
     with open(os.path.join(D, "official", "summary.json"), encoding="utf-8") as f:
         dewa = json.load(f)["residential"]
+    average = dewa["kwh_per_customer"]
+
+    def beside(kwh):                         # the percentage comes from the unrounded kWh, not from the rounded ratio
+        return {"kwh": round(kwh), "against_dewa": round(kwh / average - 1, 4),
+                "against_dewa_percent": round(100 * (kwh / average - 1))}
+
+    def total(home, **kw):
+        y = m.estimate(home=home, **kw)["year"]
+        return y["cooling_kwh"] + y["other_kwh"]
+
     out = {"dewa_kwh_per_account": dewa["kwh_per_customer"], "year": dewa["year"], "flats_share": round(share, 3)}
     for case in ("low", "central", "high"):
-        k = {h: homes[h][case]["total_kwh_year"] for h in homes}
+        k = {h: total(h, scenario=case) for h in m.A["homes"]}
         mixes = {"smallest": (k["studio"], k["townhouse_3br"]),
                  "middle": (k["flat_1br"], (k["townhouse_3br"] + k["villa_4br"]) / 2),
                  "largest": (k["flat_2br"], k["villa_4br"])}
-        out[case] = {name: {"kwh": round(share * a + (1 - share) * b),
-                            "against_dewa": round((share * a + (1 - share) * b) / dewa["kwh_per_customer"] - 1, 3)}
-                     for name, (a, b) in mixes.items()}
-    old = {h: (lambda y: y["cooling_kwh"] + y["other_kwh"])(m.estimate(home=h, envelope="uninsulated")["year"])
-           for h in ("flat_1br", "townhouse_3br", "villa_4br")}
+        out[case] = {name: beside(share * a + (1 - share) * b) for name, (a, b) in mixes.items()}
+    old = {h: total(h, envelope="uninsulated") for h in ("flat_1br", "townhouse_3br", "villa_4br")}
     kwh = share * old["flat_1br"] + (1 - share) * (old["townhouse_3br"] + old["villa_4br"]) / 2
-    out["central_uninsulated"] = {"middle": {"kwh": round(kwh), "against_dewa": round(kwh / dewa["kwh_per_customer"] - 1, 3)}}
+    out["central_uninsulated"] = {"middle": beside(kwh)}
     return out
 
 
@@ -195,7 +202,7 @@ def facts():
         "own_unit_cop_3_5": per_rth(3.5), "own_unit_cop_2_8": per_rth(2.8), "own_unit_cop_2_1": per_rth(2.1),
         "district_consumption_and_surcharge_low": round((e + sur[0]) * 1.05, 3),
         "district_consumption_and_surcharge_high": round((e + sur[1]) * 1.05, 3)}
-    f["against_dewa_average"] = against_dewa(m, homes)
+    f["against_dewa_average"] = against_dewa(m)
     f["hourly_check"] = {r["home"]: float(r["ratio_to_monthly"]) for r in rows("hourly_check.csv") if r["method"] == "mass"}
     return f
 
@@ -216,7 +223,7 @@ def pages(version, tariffs, facts):
         assert tariffs["district_cooling"]["checked"][:7] == "2026-12", "write the month of the new reading here"
         day = "%d %s 2026" % (int(tariffs["district_cooling"]["checked"][-2:]), months[lang])
         t["dcday"] = day
-        t["low"] = t["low"].replace("{p}", "%.0f" % (-100 * facts["against_dewa_average"]["central"]["middle"]["against_dewa"]))
+        t["low"] = t["low"].replace("{p}", str(-facts["against_dewa_average"]["central"]["middle"]["against_dewa_percent"]))
         url = BASE + (folder + "/" if folder else "")
         card = {"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"], "url": url,
                 "description": t["description"], "inLanguage": lang, "applicationCategory": "FinanceApplication",

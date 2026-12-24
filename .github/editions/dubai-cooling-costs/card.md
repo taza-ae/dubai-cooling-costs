@@ -11,7 +11,7 @@ and VAT. Five home types, three ways of building, thermostat from 20 to 27 °C, 
 
 **A one-bedroom flat kept at 24 °C spends about AED 1,456 a year on cooling
 (AED 853 to 2,729); its electricity bill is about AED 287 in August and AED 115 in January.** Model
-results, not metered bills. Weighted with the city's flats and houses the typical case is 36% below DEWA's average residential account, so read it as a low estimate.
+results, not metered bills. Weighted with the city's flats and houses the typical case is 35% below DEWA's average residential account, so read it as a low estimate.
 
 **[Map of Dubai homes](https://taza.ae/)** ·
 [GitHub]({{GITHUB_URL}}) (the model in Python and JavaScript, the calculator, the method) ·

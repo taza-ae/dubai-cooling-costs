@@ -132,6 +132,11 @@ def test_against_dewa_is_a_weighted_average():
     a, k = f["against_dewa_average"], f["homes_current_rules_24c"]
     kwh = lambda h: k[h]["central"]["total_kwh_year"]
     flats, houses = 542604, 120545 + 5979
+    # the text said 36: a ratio already rounded to -0.355 was rounded again; 12,378 of 19,188 is 35.49% below
+    assert a["central"]["middle"]["against_dewa_percent"] == round(100 * (12378 / 19188 - 1)) == -35
+    for case in (a["low"], a["central"], a["high"], a["central_uninsulated"]):
+        for name, x in case.items():
+            assert x["against_dewa_percent"] == round(100 * (x["kwh"] / 19188 - 1)), name
     middle = (flats * kwh("flat_1br") + houses * (kwh("townhouse_3br") + kwh("villa_4br")) / 2) / (flats + houses)
     assert abs(a["central"]["middle"]["kwh"] - middle) <= 1
     assert abs(a["central"]["middle"]["against_dewa"] - (middle / 19188 - 1)) < 1e-3
@@ -142,17 +147,30 @@ def test_texts_quote_the_built_figures():
     f = json.load(open(os.path.join(ROOT, "data", "facts.json"), encoding="utf-8"))
     n = lambda x: "{:,}".format(x)
     r, d, w = f["reference"], f["district_cooling_reference"], f["against_dewa_average"]
-    gap = "%.0f%% below" % (-100 * w["central"]["middle"]["against_dewa"])
+    gap = "%d%% below" % -w["central"]["middle"]["against_dewa_percent"]
+    words = lambda x: "%d%% %s" % (abs(x), "below" if x < 0 else "above")
     main = ["AED " + n(r["cooling_cost_year_aed"]), n(r["cooling_cost_year_aed_low"]) + " to " + n(r["cooling_cost_year_aed_high"]),
             "AED %d in August" % r["bill_august_aed"], "AED %d in January" % r["bill_january_aed"], gap]
     district = ["AED " + n(d["total_aed_year"]), n(d["total_aed_year_low"]) + " to " + n(d["total_aed_year_high"])]
     table = [n(v["central"]["cooling_kwh_year"]) + " (" + n(v["low"]["cooling_kwh_year"]) for v in f["homes_current_rules_24c"].values()]
+    for mix in ("smallest", "middle", "largest"):
+        c, h = w["central"][mix], w["high"][mix]
+        bold = "**" if mix == "middle" else ""
+        table.append("| %s | %s%s%s | %s | %s |" % (n(c["kwh"]), bold, words(c["against_dewa_percent"]), bold,
+                                                   n(h["kwh"]), words(h["against_dewa_percent"])))
+    table += ["%s kWh, %s" % (n(w["central_uninsulated"]["middle"]["kwh"]), words(w["central_uninsulated"]["middle"]["against_dewa_percent"])),
+              "is %.2f tons" % m.estimate(system="district")["capacity_tons"],
+              "%.2f, and the high case" % m.estimate(system="district", scenario="low")["contracted_tons"]]
     table += [n(v) for v in f["thermostat_cost_year_aed"].values()] + [n(v) for v in d["by_contracted_tons"].values()]
     for path, wanted in (("README.md", main + district + table), ("llms.txt", main + district),
                          (os.path.join(".github", "editions", "dubai-cooling-costs", "card.md"), main)):
         text = " ".join(open(os.path.join(ROOT, path), encoding="utf-8").read().replace("\n>", "\n").split())
         for x in wanted:
             assert x in text, (path, x)
+    for path in ("README.md", "METHOD.md", "CHANGELOG.md", "llms.txt", "docs/index.html", "docs/ar/index.html",
+                 ".github/editions/dubai-cooling-costs/card.md"):
+        text = open(os.path.join(ROOT, path), encoding="utf-8").read()
+        assert "35%" in text and "36%" not in text, path
     for old in ("3,222", "4,410", "1,343"):
         assert old not in open(os.path.join(ROOT, "README.md"), encoding="utf-8").read(), old
 

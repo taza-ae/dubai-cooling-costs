@@ -17,7 +17,7 @@ case around every figure, and **district cooling (chiller charges)** priced from
 > in the contract decide most of it.** A model, not metered bills; climate of 2016 to 2025, tariffs of December 2026.
 >
 > **Read it as a low estimate.** Weighted with the city's flats and houses, the typical case comes out
-> 36% below the average DEWA residential account (19,188 kWh in 2025). The model's homes are insulated and
+> 35% below the average DEWA residential account (19,188 kWh in 2025). The model's homes are insulated and
 > of ordinary size; [what is missing, and in which direction](#compared-with-official-figures).
 
 Written by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data
@@ -86,9 +86,9 @@ statistics of 2019). How many flats have one bedroom and how many two is not pub
 
 | Every home is | Typical case, kWh a year | Against DEWA's average | High case, kWh a year | Against DEWA's average |
 |---|---:|---:|---:|---:|
-| the smallest of its kind: studio, townhouse | 8,363 | 56% below | 13,171 | 31% below |
-| in the middle: one-bedroom flat, between townhouse and villa | 12,378 | **36% below** | 19,736 | 3% above |
-| the largest: two-bedroom flat, villa | 17,821 | 7% below | 28,691 | 50% above |
+| the smallest of its kind: studio, townhouse | 8,362 | 56% below | 13,171 | 31% below |
+| in the middle: one-bedroom flat, between townhouse and villa | 12,378 | **35% below** | 19,736 | 3% above |
+| the largest: two-bedroom flat, villa | 17,820 | 7% below | 28,691 | 50% above |
 
 Even the largest homes do not bring the typical case up to the average. What we know about the gap:
 
@@ -140,8 +140,8 @@ For the one-bedroom flat of 70 m², 3,807 ton-hours a year, the contracted tons 
 - **Look for the tons in your cooling agreement.** The model's own estimate of what this flat needs at the hottest hour
   is 1.14 tons. Contracts are larger: UAE bill calculators give 3 to 5 tons for one bedroom, while one of them also
   quotes 400 to 500 square feet per ton, which would be 1.5 to 1.9. The typical case here takes 3 tons, the low case
-  the model's own figure and the high case 5: **AED 5,255 a year (AED 2,682 to 7,928)**, against AED 1,456 for the
-  flat's own units on the DEWA meter.
+  the model's own peak for a careful home, 0.85, and the high case 5: **AED 5,255 a year (AED 2,682 to 7,928)**, against
+  AED 1,456 for the flat's own units on the DEWA meter.
 - A ton-hour of cooling costs AED 0.306 to 0.51 in electricity from a split unit, depending on its efficiency, and AED 0.646 to
   0.675 from the district network. The district price also pays for the plant, its upkeep and its replacement, which
   the owner of split units pays separately and this model does not count.

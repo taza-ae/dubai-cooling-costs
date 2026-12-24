@@ -193,49 +193,59 @@
   "low": {
    "smallest": {
     "kwh": 5826,
-    "against_dewa": -0.696
+    "against_dewa": -0.6964,
+    "against_dewa_percent": -70
    },
    "middle": {
-    "kwh": 8537,
-    "against_dewa": -0.555
+    "kwh": 8538,
+    "against_dewa": -0.5551,
+    "against_dewa_percent": -56
    },
    "largest": {
     "kwh": 12191,
-    "against_dewa": -0.365
+    "against_dewa": -0.3647,
+    "against_dewa_percent": -36
    }
   },
   "central": {
    "smallest": {
-    "kwh": 8363,
-    "against_dewa": -0.564
+    "kwh": 8362,
+    "against_dewa": -0.5642,
+    "against_dewa_percent": -56
    },
    "middle": {
     "kwh": 12378,
-    "against_dewa": -0.355
+    "against_dewa": -0.3549,
+    "against_dewa_percent": -35
    },
    "largest": {
-    "kwh": 17821,
-    "against_dewa": -0.071
+    "kwh": 17820,
+    "against_dewa": -0.0713,
+    "against_dewa_percent": -7
    }
   },
   "high": {
    "smallest": {
     "kwh": 13171,
-    "against_dewa": -0.314
+    "against_dewa": -0.3136,
+    "against_dewa_percent": -31
    },
    "middle": {
     "kwh": 19736,
-    "against_dewa": 0.029
+    "against_dewa": 0.0285,
+    "against_dewa_percent": 3
    },
    "largest": {
     "kwh": 28691,
-    "against_dewa": 0.495
+    "against_dewa": 0.4953,
+    "against_dewa_percent": 50
    }
   },
   "central_uninsulated": {
    "middle": {
     "kwh": 16860,
-    "against_dewa": -0.121
+    "against_dewa": -0.1213,
+    "against_dewa_percent": -12
    }
   }
  },
