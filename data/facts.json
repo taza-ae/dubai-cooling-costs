@@ -3,177 +3,247 @@
   "home": "flat_1br",
   "envelope": "current_rules",
   "thermostat_c": 24,
-  "cooling_kwh_year": 4410,
-  "cooling_kwh_year_low": 2544,
-  "cooling_kwh_year_high": 8621,
-  "cooling_cost_year_aed": 1343,
-  "cooling_cost_year_aed_low": 775,
-  "cooling_cost_year_aed_high": 2625,
-  "bill_august_aed": 279,
-  "bill_january_aed": 105,
-  "cooling_august_aed": 193,
-  "cooling_august_aed_low": 113,
-  "cooling_august_aed_high": 364,
-  "cooling_january_aed": 20,
-  "cooling_share_of_kwh": 0.568,
-  "share_of_cooling_june_to_september": 0.546,
-  "latent_share_of_heat": 0.307
+  "cooling_kwh_year": 4782,
+  "cooling_kwh_year_low": 2802,
+  "cooling_kwh_year_high": 8961,
+  "cooling_cost_year_aed": 1456,
+  "cooling_cost_year_aed_low": 853,
+  "cooling_cost_year_aed_high": 2729,
+  "bill_august_aed": 287,
+  "bill_january_aed": 115,
+  "cooling_august_aed": 202,
+  "cooling_august_aed_low": 119,
+  "cooling_august_aed_high": 372,
+  "cooling_january_aed": 29,
+  "cooling_share_of_kwh": 0.587,
+  "share_of_cooling_june_to_september": 0.527,
+  "latent_share_of_heat": 0.318
  },
  "thermostat_cost_year_aed": {
-  "20": 1803,
-  "21": 1693,
-  "22": 1579,
-  "23": 1461,
-  "24": 1343,
-  "25": 1226,
-  "26": 1114,
-  "27": 1008
+  "20": 1910,
+  "21": 1804,
+  "22": 1692,
+  "23": 1576,
+  "24": 1456,
+  "25": 1337,
+  "26": 1219,
+  "27": 1106
  },
- "one_degree_warmer_saves_share": 0.087,
+ "one_degree_warmer_saves_share": 0.082,
  "homes_current_rules_24c": {
   "flat_1br": {
    "low": {
-    "cooling_kwh_year": 2544,
-    "cooling_cost_year_aed": 775,
-    "total_kwh_year": 5400,
-    "august_bill_aed": 185,
-    "january_bill_aed": 81
+    "cooling_kwh_year": 2802,
+    "cooling_cost_year_aed": 853,
+    "total_kwh_year": 5658,
+    "august_bill_aed": 191,
+    "january_bill_aed": 87
    },
    "central": {
-    "cooling_kwh_year": 4410,
-    "cooling_cost_year_aed": 1343,
-    "total_kwh_year": 7770,
-    "august_bill_aed": 279,
-    "january_bill_aed": 105
+    "cooling_kwh_year": 4782,
+    "cooling_cost_year_aed": 1456,
+    "total_kwh_year": 8142,
+    "august_bill_aed": 287,
+    "january_bill_aed": 115
    },
    "high": {
-    "cooling_kwh_year": 8621,
-    "cooling_cost_year_aed": 2625,
-    "total_kwh_year": 12485,
-    "august_bill_aed": 462,
-    "january_bill_aed": 165
+    "cooling_kwh_year": 8961,
+    "cooling_cost_year_aed": 2729,
+    "total_kwh_year": 12825,
+    "august_bill_aed": 471,
+    "january_bill_aed": 174
    }
   },
   "flat_2br": {
    "low": {
-    "cooling_kwh_year": 4203,
-    "cooling_cost_year_aed": 1280,
-    "total_kwh_year": 8283,
-    "august_bill_aed": 292,
-    "january_bill_aed": 117
+    "cooling_kwh_year": 4617,
+    "cooling_cost_year_aed": 1406,
+    "total_kwh_year": 8697,
+    "august_bill_aed": 302,
+    "january_bill_aed": 126
    },
    "central": {
-    "cooling_kwh_year": 7307,
-    "cooling_cost_year_aed": 2225,
-    "total_kwh_year": 12107,
-    "august_bill_aed": 446,
-    "january_bill_aed": 153
+    "cooling_kwh_year": 7906,
+    "cooling_cost_year_aed": 2407,
+    "total_kwh_year": 12706,
+    "august_bill_aed": 460,
+    "january_bill_aed": 168
    },
    "high": {
-    "cooling_kwh_year": 14328,
-    "cooling_cost_year_aed": 4440,
-    "total_kwh_year": 19848,
-    "august_bill_aed": 778,
-    "january_bill_aed": 245
+    "cooling_kwh_year": 14868,
+    "cooling_cost_year_aed": 4613,
+    "total_kwh_year": 20388,
+    "august_bill_aed": 794,
+    "january_bill_aed": 259
    }
   },
   "studio": {
    "low": {
-    "cooling_kwh_year": 1569,
-    "cooling_cost_year_aed": 478,
-    "total_kwh_year": 3609,
-    "august_bill_aed": 120,
-    "january_bill_aed": 58
+    "cooling_kwh_year": 1741,
+    "cooling_cost_year_aed": 530,
+    "total_kwh_year": 3781,
+    "august_bill_aed": 124,
+    "january_bill_aed": 61
    },
    "central": {
-    "cooling_kwh_year": 2692,
-    "cooling_cost_year_aed": 820,
-    "total_kwh_year": 5092,
-    "august_bill_aed": 177,
-    "january_bill_aed": 74
+    "cooling_kwh_year": 2937,
+    "cooling_cost_year_aed": 894,
+    "total_kwh_year": 5337,
+    "august_bill_aed": 182,
+    "january_bill_aed": 80
    },
    "high": {
-    "cooling_kwh_year": 5219,
-    "cooling_cost_year_aed": 1589,
-    "total_kwh_year": 7979,
-    "august_bill_aed": 286,
-    "january_bill_aed": 114
+    "cooling_kwh_year": 5450,
+    "cooling_cost_year_aed": 1660,
+    "total_kwh_year": 8210,
+    "august_bill_aed": 292,
+    "january_bill_aed": 120
    }
   },
   "townhouse_3br": {
    "low": {
-    "cooling_kwh_year": 7765,
-    "cooling_cost_year_aed": 2364,
-    "total_kwh_year": 13885,
-    "august_bill_aed": 511,
-    "january_bill_aed": 178
+    "cooling_kwh_year": 8477,
+    "cooling_cost_year_aed": 2581,
+    "total_kwh_year": 14597,
+    "august_bill_aed": 528,
+    "january_bill_aed": 192
    },
    "central": {
-    "cooling_kwh_year": 13114,
-    "cooling_cost_year_aed": 4087,
-    "total_kwh_year": 20314,
-    "august_bill_aed": 808,
-    "january_bill_aed": 232
+    "cooling_kwh_year": 14138,
+    "cooling_cost_year_aed": 4422,
+    "total_kwh_year": 21338,
+    "august_bill_aed": 836,
+    "january_bill_aed": 256
    },
    "high": {
-    "cooling_kwh_year": 25297,
-    "cooling_cost_year_aed": 8344,
-    "total_kwh_year": 33577,
-    "august_bill_aed": 1458,
-    "january_bill_aed": 371
+    "cooling_kwh_year": 26166,
+    "cooling_cost_year_aed": 8645,
+    "total_kwh_year": 34446,
+    "august_bill_aed": 1487,
+    "january_bill_aed": 393
    }
   },
   "villa_4br": {
    "low": {
-    "cooling_kwh_year": 15631,
-    "cooling_cost_year_aed": 5043,
-    "total_kwh_year": 25831,
-    "august_bill_aed": 1042,
-    "january_bill_aed": 304
+    "cooling_kwh_year": 16974,
+    "cooling_cost_year_aed": 5488,
+    "total_kwh_year": 27174,
+    "august_bill_aed": 1080,
+    "january_bill_aed": 329
    },
    "central": {
-    "cooling_kwh_year": 25840,
-    "cooling_cost_year_aed": 8782,
-    "total_kwh_year": 37840,
-    "august_bill_aed": 1663,
-    "january_bill_aed": 401
+    "cooling_kwh_year": 27755,
+    "cooling_cost_year_aed": 9465,
+    "total_kwh_year": 39755,
+    "august_bill_aed": 1723,
+    "january_bill_aed": 446
    },
    "high": {
-    "cooling_kwh_year": 49021,
-    "cooling_cost_year_aed": 18272,
-    "total_kwh_year": 62821,
-    "august_bill_aed": 3131,
-    "january_bill_aed": 674
+    "cooling_kwh_year": 50498,
+    "cooling_cost_year_aed": 18886,
+    "total_kwh_year": 64298,
+    "august_bill_aed": 3187,
+    "january_bill_aed": 718
    }
   }
  },
  "villa_uninsulated_vs_current": {
-  "uninsulated_cost_aed": 16921,
-  "current_cost_aed": 8782,
-  "ratio": 1.93
+  "uninsulated_cost_aed": 18426,
+  "current_cost_aed": 9465,
+  "ratio": 1.95
  },
  "climate_1980s_vs_now": {
-  "cooling_kwh_1980_1989": 3811,
-  "cooling_kwh_2016_2025": 4410,
-  "more_kwh_share": 0.157,
-  "cost_1980_1989_at_todays_tariff_aed": 1161,
-  "cost_2016_2025_aed": 1343
+  "cooling_kwh_1980_1989": 4159,
+  "cooling_kwh_2016_2025": 4782,
+  "more_kwh_share": 0.15,
+  "cost_1980_1989_at_todays_tariff_aed": 1266,
+  "cost_2016_2025_aed": 1456
  },
  "district_cooling_reference": {
-  "capacity_tons": 1.13,
-  "consumption_aed_year": 2334,
-  "capacity_aed_year": 889,
-  "total_aed_year": 3222,
-  "total_aed_year_low": 2294,
-  "total_aed_year_high": 4721,
-  "own_air_conditioners_aed_year": 1343,
-  "ton_hours_year": 3511
+  "contracted_tons": 3,
+  "consumption_aed_year": 2514,
+  "capacity_aed_year": 2362,
+  "meter_aed_year": 378,
+  "total_aed_year": 5255,
+  "ton_hours_year": 3807,
+  "model_peak_tons": 1.14,
+  "own_air_conditioners_aed_year": 1456,
+  "total_aed_year_low": 2682,
+  "total_aed_year_high": 7928,
+  "by_contracted_tons": {
+   "1.5": 4074,
+   "2": 4467,
+   "3": 5255,
+   "4": 6042,
+   "5": 6830
+  },
+  "when_the_owner_pays_the_capacity": 2892
  },
  "price_of_one_ton_hour_aed": {
   "own_unit_cop_3_5": 0.306,
   "own_unit_cop_2_8": 0.382,
   "own_unit_cop_2_1": 0.51,
   "district_consumption_and_surcharge_low": 0.646,
-  "district_consumption_and_surcharge_high": 0.684
+  "district_consumption_and_surcharge_high": 0.675
+ },
+ "against_dewa_average": {
+  "dewa_kwh_per_account": 19188,
+  "year": 2025,
+  "flats_share": 0.811,
+  "low": {
+   "smallest": {
+    "kwh": 5826,
+    "against_dewa": -0.696
+   },
+   "middle": {
+    "kwh": 8537,
+    "against_dewa": -0.555
+   },
+   "largest": {
+    "kwh": 12191,
+    "against_dewa": -0.365
+   }
+  },
+  "central": {
+   "smallest": {
+    "kwh": 8363,
+    "against_dewa": -0.564
+   },
+   "middle": {
+    "kwh": 12378,
+    "against_dewa": -0.355
+   },
+   "largest": {
+    "kwh": 17821,
+    "against_dewa": -0.071
+   }
+  },
+  "high": {
+   "smallest": {
+    "kwh": 13171,
+    "against_dewa": -0.314
+   },
+   "middle": {
+    "kwh": 19736,
+    "against_dewa": 0.029
+   },
+   "largest": {
+    "kwh": 28691,
+    "against_dewa": 0.495
+   }
+  },
+  "central_uninsulated": {
+   "middle": {
+    "kwh": 16860,
+    "against_dewa": -0.121
+   }
+  }
+ },
+ "hourly_check": {
+  "flat_1br": 1.0126,
+  "flat_2br": 1.013,
+  "studio": 1.0119,
+  "townhouse_3br": 1.0126,
+  "villa_4br": 1.015
  }
 }

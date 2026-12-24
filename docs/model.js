@@ -69,6 +69,8 @@
     var loss = e.wall_u * wall + e.window_u * glass + e.roof_u * h.roof_m2 + air;
     var otherKwh = h.other_electricity_kwh_month * s.other_electricity_factor;
     var peopleW = h.people * c.person_heat_w * c.person_presence;
+    var peopleMoistureW = h.people * c.person_moisture_w * c.person_presence;
+    var outdoorOffset = s.outdoor_offset_c + A.points[point].station_offset_c;
     var indoorW = humidityRatio(t, c.indoor_relative_humidity);
     var solar = DATA.solar;
     function sunOnWall(m) {
@@ -89,11 +91,11 @@
       var g = gains(m);
       var balance = t - g / loss;
       var base = Math.max(t - s.open_window_margin_c, balance);
-      var d = degreeHours(point, period, m + 1, base - s.outdoor_offset_c);
+      var d = degreeHours(point, period, m + 1, base - outdoorOffset);
       var sensible = (loss * d[0] + (loss * (base - t) + g) * d[1]) / 1000;
       var hours = DATA.climate[point][period].hours[m];
       var latent = c.latent_kwh_per_m3_gkg * s.air_changes_per_hour * volume *
-        moistureHours(point, period, m + 1, indoorW) * d[1] / hours;
+        moistureHours(point, period, m + 1, indoorW) * d[1] / hours + peopleMoistureW * d[1] / 1000;
       var heat = Math.max(0, sensible) + latent;
       var row = {month: m + 1, cooling_heat_kwh: heat, sensible_heat_kwh: Math.max(0, sensible),
         latent_heat_kwh: latent, hours_cooling: d[1], balance_temperature_c: balance, other_kwh: otherKwh,
@@ -108,19 +110,23 @@
     var july = 6;
     var peakW = loss * (c.design_outdoor_c - t) + gains(july, c.design_solar_factor) +
       c.latent_kwh_per_m3_gkg * 1000 * s.air_changes_per_hour * volume *
-      Math.max(0, DATA.climate[point][period].humidity_ratio[july] - indoorW);
+      Math.max(0, DATA.climate[point][period].humidity_ratio[july] - indoorW) + peopleMoistureW;
     var tons = c.capacity_margin * peakW / (c.kwh_per_ton_hour * 1000);
+    var billed = null;
     if (system === "district") {
-      var dc = T.district_cooling.empower, vat = 1 + T.district_cooling.vat;
-      var billed = o.contracted_tons == null ? tons : o.contracted_tons;
+      var dc = T.district_cooling.published_tariff, vat = 1 + T.district_cooling.vat, usual = h.contracted_tons_range;
+      billed = o.contracted_tons != null ? o.contracted_tons
+        : (s.contracted_tons === "model_peak" || !usual) ? tons
+        : usual[s.contracted_tons === "range_high" ? 1 : 0];
       months.forEach(function (row) {
         var th = row.cooling_heat_kwh / c.kwh_per_ton_hour;
         row.ton_hours = th;
         row.consumption_charge_aed = th * (dc.consumption_aed_per_ton_hour + s.fuel_surcharge_per_rth) * vat;
         row.capacity_charge_aed = paid ? dc.capacity_aed_per_ton_year * billed / 12 * vat : 0;
+        row.meter_charge_aed = s.meter_charge_aed_per_month * vat;
         row.cooling_kwh = 0;
         row.bill_aed = row.bill_without_cooling_aed;
-        row.cooling_cost_aed = row.consumption_charge_aed + row.capacity_charge_aed;
+        row.cooling_cost_aed = row.consumption_charge_aed + row.capacity_charge_aed + row.meter_charge_aed;
       });
     } else if (system !== "own") throw new Error("system must be 'own' or 'district'");
     var year = {};
@@ -131,7 +137,7 @@
     var spend = year.bill_without_cooling_aed + year.cooling_cost_aed;
     year.cooling_share_of_cost = spend ? year.cooling_cost_aed / spend : 0;
     if (system === "own") year.cooling_share_of_kwh = year.cooling_kwh / (year.cooling_kwh + year.other_kwh);
-    return {months: months, year: year, heat_loss_w_per_k: loss, peak_load_kw: peakW / 1000, capacity_tons: tons,
+    return {months: months, year: year, heat_loss_w_per_k: loss, peak_load_kw: peakW / 1000, capacity_tons: tons, contracted_tons: billed,
       inputs: {home: h, envelope: e, scenario: s, thermostat_c: t, point: point, period: period,
         orientation: orientation, system: system}};
   }

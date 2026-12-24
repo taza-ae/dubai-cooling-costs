@@ -8,7 +8,8 @@ Writes:
     docs/data.js                           the same bundle for the calculator page
     data/model_monthly.csv                 the model run for every home, building shell, thermostat setting and case
     data/model_annual.csv                  the same, summed over the year
-    data/facts.json                        the headline figures quoted in README.md and FACTS.md
+    data/facts.json                        the headline figures quoted in README.md
+    docs/index.html, docs/ar/index.html    the calculator page in English and in Arabic, from scripts/page/
 
 Only the Python standard library is needed.
 """
@@ -74,7 +75,7 @@ def model_tables():
     monthly, annual = [], []
     for home in m.A["homes"]:
         for env in m.A["envelopes"]:
-            for t in (20, 22, 24, 26):
+            for t in range(20, 28):
                 for case in ("low", "central", "high"):
                     r = m.estimate(home=home, envelope=env, thermostat_c=t, scenario=case)
                     for x in r["months"]:
@@ -87,6 +88,33 @@ def model_tables():
                                    round(y["cooling_share_of_kwh"], 3), round(y["cooling_share_of_cost"], 3),
                                    round(r["capacity_tons"], 2)])
     return monthly, annual
+
+
+def against_dewa(m, homes):
+    """The model's homes, weighted with the city's flats and houses, beside DEWA's average residential account.
+
+    How many flats have one bedroom and how many two is not published, so three mixes are given: every home the
+    smallest of its kind, a one-bedroom flat with a house between townhouse and villa, every home the largest."""
+    units = {r["kind"]: int(r["units"]) for r in rows("official/housing_units_2019.csv")}
+    flats = units["apartments"]
+    houses = units["villas"] + units["arabic_houses"]
+    share = flats / (flats + houses)
+    with open(os.path.join(D, "official", "summary.json"), encoding="utf-8") as f:
+        dewa = json.load(f)["residential"]
+    out = {"dewa_kwh_per_account": dewa["kwh_per_customer"], "year": dewa["year"], "flats_share": round(share, 3)}
+    for case in ("low", "central", "high"):
+        k = {h: homes[h][case]["total_kwh_year"] for h in homes}
+        mixes = {"smallest": (k["studio"], k["townhouse_3br"]),
+                 "middle": (k["flat_1br"], (k["townhouse_3br"] + k["villa_4br"]) / 2),
+                 "largest": (k["flat_2br"], k["villa_4br"])}
+        out[case] = {name: {"kwh": round(share * a + (1 - share) * b),
+                            "against_dewa": round((share * a + (1 - share) * b) / dewa["kwh_per_customer"] - 1, 3)}
+                     for name, (a, b) in mixes.items()}
+    old = {h: (lambda y: y["cooling_kwh"] + y["other_kwh"])(m.estimate(home=h, envelope="uninsulated")["year"])
+           for h in ("flat_1br", "townhouse_3br", "villa_4br")}
+    kwh = share * old["flat_1br"] + (1 - share) * (old["townhouse_3br"] + old["villa_4br"]) / 2
+    out["central_uninsulated"] = {"middle": {"kwh": round(kwh), "against_dewa": round(kwh / dewa["kwh_per_customer"] - 1, 3)}}
+    return out
 
 
 def facts():
@@ -143,33 +171,81 @@ def facts():
         "more_kwh_share": round(ref["year"]["cooling_kwh"] / then["year"]["cooling_kwh"] - 1, 3),
         "cost_1980_1989_at_todays_tariff_aed": round(then["year"]["cooling_cost_aed"]),
         "cost_2016_2025_aed": round(ref["year"]["cooling_cost_aed"])}
-    dc = m.estimate(system="district")
-    dc_lo, dc_hi = m.estimate(system="district", scenario="low"), m.estimate(system="district", scenario="high")
-    f["district_cooling_reference"] = {
-        "capacity_tons": round(dc["capacity_tons"], 2),
-        "consumption_aed_year": round(sum(x["consumption_charge_aed"] for x in dc["months"])),
-        "capacity_aed_year": round(sum(x["capacity_charge_aed"] for x in dc["months"])),
-        "total_aed_year": round(dc["year"]["cooling_cost_aed"]),
-        "total_aed_year_low": round(dc_lo["year"]["cooling_cost_aed"]),
-        "total_aed_year_high": round(dc_hi["year"]["cooling_cost_aed"]),
-        "own_air_conditioners_aed_year": round(ref["year"]["cooling_cost_aed"]),
-        "ton_hours_year": round(sum(x["ton_hours"] for x in dc["months"]))}
-    c = m.A["constants"]
-    d = m.T["dewa"]
+    def district(**kw):
+        r = m.estimate(system="district", **kw)
+        total = lambda k: round(sum(x[k] for x in r["months"]))
+        return {"contracted_tons": round(r["contracted_tons"], 2), "consumption_aed_year": total("consumption_charge_aed"),
+                "capacity_aed_year": total("capacity_charge_aed"), "meter_aed_year": total("meter_charge_aed"),
+                "total_aed_year": round(r["year"]["cooling_cost_aed"]), "ton_hours_year": total("ton_hours")}
+    f["district_cooling_reference"] = dict(
+        district(), model_peak_tons=round(ref["capacity_tons"], 2),
+        own_air_conditioners_aed_year=round(ref["year"]["cooling_cost_aed"]),
+        total_aed_year_low=district(scenario="low")["total_aed_year"],
+        total_aed_year_high=district(scenario="high")["total_aed_year"],
+        by_contracted_tons={str(t): district(contracted_tons=t)["total_aed_year"] for t in (1.5, 2, 3, 4, 5)},
+        when_the_owner_pays_the_capacity=round(m.estimate(system="district", capacity_paid_by_resident=False)
+                                               ["year"]["cooling_cost_aed"]))
+    c, d = m.A["constants"], m.T["dewa"]
     first = d["electricity_slabs"]["value"][0]["aed_per_kwh"]
     per_rth = lambda cop: round(c["kwh_per_ton_hour"] / cop * (first + d["fuel_surcharge_aed_per_kwh"]["value"])
                                 * 1.05, 3)
-    e = m.T["district_cooling"]["empower"]
+    e = m.T["district_cooling"]["published_tariff"]["consumption_aed_per_ton_hour"]
+    sur = [m.A["scenarios"][k]["fuel_surcharge_per_rth"] for k in ("low", "high")]
     f["price_of_one_ton_hour_aed"] = {
         "own_unit_cop_3_5": per_rth(3.5), "own_unit_cop_2_8": per_rth(2.8), "own_unit_cop_2_1": per_rth(2.1),
-        "district_consumption_and_surcharge_low": round((e["consumption_aed_per_ton_hour"] + 0.047) * 1.05, 3),
-        "district_consumption_and_surcharge_high": round((e["consumption_aed_per_ton_hour"] + 0.083) * 1.05, 3)}
+        "district_consumption_and_surcharge_low": round((e + sur[0]) * 1.05, 3),
+        "district_consumption_and_surcharge_high": round((e + sur[1]) * 1.05, 3)}
+    f["against_dewa_average"] = against_dewa(m, homes)
+    f["hourly_check"] = {r["home"]: float(r["ratio_to_monthly"]) for r in rows("hourly_check.csv") if r["method"] == "mass"}
     return f
+
+
+BASE = "https://taza-ae.github.io/dubai-cooling-costs/"
+
+
+def pages(version, tariffs, facts):
+    """docs/index.html in English and docs/ar/index.html in Arabic, from scripts/page/."""
+    with open(os.path.join(HERE, "page", "text.json"), encoding="utf-8") as f:
+        texts = json.load(f)
+    with open(os.path.join(HERE, "page", "page.html"), encoding="utf-8") as f:
+        template = f.read()
+    months = {"en": "December", "ar": "ديسمبر"}
+    out = {}
+    for lang, folder, up, other in (("en", "", "", "ar"), ("ar", "ar", "../", "en")):
+        t = dict(texts[lang])
+        assert tariffs["district_cooling"]["checked"][:7] == "2026-12", "write the month of the new reading here"
+        day = "%d %s 2026" % (int(tariffs["district_cooling"]["checked"][-2:]), months[lang])
+        t["dcday"] = day
+        t["low"] = t["low"].replace("{p}", "%.0f" % (-100 * facts["against_dewa_average"]["central"]["middle"]["against_dewa"]))
+        url = BASE + (folder + "/" if folder else "")
+        card = {"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"], "url": url,
+                "description": t["description"], "inLanguage": lang, "applicationCategory": "FinanceApplication",
+                "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True,
+                "softwareVersion": version, "image": BASE + "social.jpg",
+                "isBasedOn": "https://github.com/taza-ae/dubai-cooling-costs",
+                "license": "https://creativecommons.org/licenses/by/4.0/",
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"},
+                "creator": {"@type": "Organization", "name": "Taza", "url": "https://taza.ae/"}}
+        safe = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        used = {k for k in t if "{{%s}}" % k in template}
+        values = dict({k: v for k, v in t.items() if isinstance(v, str)},
+                      lang=lang, dir="rtl" if lang == "ar" else "ltr", locale="ar_AE" if lang == "ar" else "en_AE",
+                      base=BASE, self=url, up=up, other_lang=other, other_name="العربية" if other == "ar" else "English",
+                      other_href="ar/" if lang == "en" else "../", foot=t["foot"].replace("{checked}", day),
+                      jsonld=safe(card), text=safe({k: v for k, v in t.items() if k not in used}))
+        html = template
+        for k, v in values.items():
+            html = html.replace("{{%s}}" % k, v)
+        assert "{{" not in html, html[html.index("{{"):][:60]
+        out[os.path.join(ROOT, "docs", folder, "index.html")] = html
+    return out
 
 
 def main():
     check = "--check" in sys.argv
-    b = dump(bundle())
+    import dubai_cooling_costs as m
+    whole = bundle()
+    b = dump(whole)
     targets = {
         os.path.join(ROOT, "python", "dubai_cooling_costs", "data.json"): b + "\n",
         os.path.join(ROOT, "docs", "data.js"): "// Built by scripts/build.py from data/. Do not edit.\nwindow.COOLING_DATA=" + b + ";\n",
@@ -201,7 +277,15 @@ def main():
                 sys.exit("stale: data/" + name)
             with open(path, "w", encoding="utf-8") as f:
                 f.write(text)
-    text = json.dumps(facts(), indent=1, ensure_ascii=False) + "\n"
+    found = facts()
+    for path, text in pages(m.__version__, whole["tariffs"], found).items():
+        old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+        if old != text:
+            if check:
+                sys.exit("stale: " + os.path.relpath(path, ROOT))
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+    text = json.dumps(found, indent=1, ensure_ascii=False) + "\n"
     path = os.path.join(D, "facts.json")
     old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
     if old != text:

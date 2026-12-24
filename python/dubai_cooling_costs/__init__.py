@@ -10,7 +10,7 @@ estimate(). The method is written out in METHOD.md. It is a model, not a meter: 
 import json
 import os
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(_HERE, "data.json"), encoding="utf-8") as _f:
@@ -85,9 +85,11 @@ def estimate(home="flat_1br", envelope="current_rules", thermostat_c=24.0, scena
     home, envelope, scenario: keys of data/assumptions.json, or a dict with the same fields.
     orientation: "mixed" (mean of the four walls) or "north", "east", "south", "west" for the glazed side.
     system: "own" (air conditioners on the home's DEWA meter) or "district" (chilled water from a district
-    cooling company, priced with Empower's published tariff).
+    cooling company, priced with the tariff in data/tariffs.json).
+    contracted_tons: capacity in the cooling agreement. Without it the low case takes the model's own peak load, the
+    central case the lower end and the high case the upper end of the range common for a home of this size.
     overrides: any scenario field (cop, air_changes_per_hour, window_shading, other_electricity_factor,
-    outdoor_offset_c, open_window_margin_c, fuel_surcharge_per_rth) or other_electricity_kwh_month.
+    outdoor_offset_c, open_window_margin_c, fuel_surcharge_per_rth, meter_charge_aed_per_month) or other_electricity_kwh_month.
     """
     h = dict(A["homes"][home]) if isinstance(home, str) else dict(home)
     e = dict(A["envelopes"][envelope]) if isinstance(envelope, str) else dict(envelope)
@@ -108,6 +110,8 @@ def estimate(home="flat_1br", envelope="current_rules", thermostat_c=24.0, scena
     loss = e["wall_u"] * wall + e["window_u"] * glass + e["roof_u"] * h["roof_m2"] + air          # W/K
     other_kwh = h["other_electricity_kwh_month"] * s["other_electricity_factor"]
     people_w = h["people"] * c["person_heat_w"] * c["person_presence"]
+    people_moisture_w = h["people"] * c["person_moisture_w"] * c["person_presence"]
+    outdoor_offset = s["outdoor_offset_c"] + A["points"][point]["station_offset_c"]
     indoor_w = humidity_ratio_g_per_kg(thermostat_c, c["indoor_relative_humidity"])
     solar = DATA["solar"]
 
@@ -128,11 +132,12 @@ def estimate(home="flat_1br", envelope="current_rules", thermostat_c=24.0, scena
         g = gains(m)
         balance = thermostat_c - g / loss
         base = max(thermostat_c - s["open_window_margin_c"], balance)
-        dh, hours_on = degree_hours(point, period, m + 1, base - s["outdoor_offset_c"])
+        dh, hours_on = degree_hours(point, period, m + 1, base - outdoor_offset)
         sensible = (loss * dh + (loss * (base - thermostat_c) + g) * hours_on) / 1000.0            # kWh of heat
         hours = DATA["climate"][point][period]["hours"][m]
         latent = (c["latent_kwh_per_m3_gkg"] * s["air_changes_per_hour"] * volume
-                  * moisture_hours(point, period, m + 1, indoor_w) * hours_on / hours)
+                  * moisture_hours(point, period, m + 1, indoor_w) * hours_on / hours
+                  + people_moisture_w * hours_on / 1000.0)
         heat = max(0.0, sensible) + latent
         row = {"month": m + 1, "cooling_heat_kwh": heat, "sensible_heat_kwh": max(0.0, sensible),
                "latent_heat_kwh": latent, "hours_cooling": hours_on, "balance_temperature_c": balance,
@@ -146,13 +151,19 @@ def estimate(home="flat_1br", envelope="current_rules", thermostat_c=24.0, scena
     july = 6
     peak_w = (loss * (c["design_outdoor_c"] - thermostat_c) + gains(july, c["design_solar_factor"])
               + c["latent_kwh_per_m3_gkg"] * 1000.0 * s["air_changes_per_hour"] * volume
-              * max(0.0, DATA["climate"][point][period]["humidity_ratio"][july] - indoor_w))
+              * max(0.0, DATA["climate"][point][period]["humidity_ratio"][july] - indoor_w) + people_moisture_w)
     tons = c["capacity_margin"] * peak_w / (c["kwh_per_ton_hour"] * 1000.0)
 
     if system == "district":
-        d = T["district_cooling"]["empower"]
+        d = T["district_cooling"]["published_tariff"]
         vat = 1 + T["district_cooling"]["vat"]
-        tons_billed = tons if contracted_tons is None else contracted_tons
+        usual = h.get("contracted_tons_range")
+        if contracted_tons is not None:
+            tons_billed = contracted_tons
+        elif s.get("contracted_tons") == "model_peak" or not usual:
+            tons_billed = tons
+        else:
+            tons_billed = usual[1 if s["contracted_tons"] == "range_high" else 0]
         for row in months:
             ton_hours = row["cooling_heat_kwh"] / c["kwh_per_ton_hour"]
             row["ton_hours"] = ton_hours
@@ -160,9 +171,10 @@ def estimate(home="flat_1br", envelope="current_rules", thermostat_c=24.0, scena
                                                          + s["fuel_surcharge_per_rth"]) * vat
             row["capacity_charge_aed"] = (d["capacity_aed_per_ton_year"] * tons_billed / 12.0 * vat
                                           if capacity_paid_by_resident else 0.0)
+            row["meter_charge_aed"] = s["meter_charge_aed_per_month"] * vat
             row["cooling_kwh"] = 0.0
             row["bill_aed"] = row["bill_without_cooling_aed"]
-            row["cooling_cost_aed"] = row["consumption_charge_aed"] + row["capacity_charge_aed"]
+            row["cooling_cost_aed"] = row["consumption_charge_aed"] + row["capacity_charge_aed"] + row["meter_charge_aed"]
     elif system != "own":
         raise ValueError("system must be 'own' or 'district'")
 
@@ -173,7 +185,8 @@ def estimate(home="flat_1br", envelope="current_rules", thermostat_c=24.0, scena
     year["cooling_share_of_cost"] = year["cooling_cost_aed"] / total_spend if total_spend else 0.0
     if system == "own":
         year["cooling_share_of_kwh"] = year["cooling_kwh"] / (year["cooling_kwh"] + year["other_kwh"])
-    return {"months": months, "year": year, "heat_loss_w_per_k": loss, "peak_load_kw": peak_w / 1000.0,
-            "capacity_tons": tons, "inputs": {"home": h, "envelope": e, "scenario": s, "thermostat_c": thermostat_c,
+    return {"months": months, "year": year, "heat_loss_w_per_k": loss, "inside_gain_w": other_kwh * 1000.0 * 12 / 8766.0
+            * c["share_of_other_electricity_released_indoors"] + people_w, "people_moisture_w": people_moisture_w, "peak_load_kw": peak_w / 1000.0,
+            "capacity_tons": tons, "contracted_tons": tons_billed if system == "district" else None, "inputs": {"home": h, "envelope": e, "scenario": s, "thermostat_c": thermostat_c,
                                               "point": point, "period": period, "orientation": orientation,
                                               "system": system}}

@@ -1,33 +1,77 @@
 {
-  "about": "Tariffs the model prices cooling with. The DEWA figures are not collected here: they are the records of https://github.com/taza-ae/dubai-home-running-costs (rules/electricity.json), named by their id, with the date that repository last checked them. tests/test_model.py compares the two when both repositories are on disk.",
+  "about": "Tariffs the model prices cooling with. The DEWA figures are not collected here: they are the records of https://github.com/taza-ae/dubai-home-running-costs (rules/electricity.json), named by their id, with the date the figures were last seen on DEWA's own page. tests/test_model.py compares the two when both repositories are on disk.",
   "dewa": {
     "from": "dubai-home-running-costs",
-    "checked": "2026-12-13",
-    "electricity_slabs": {"rule": "dewa.electricity_slabs", "value": [
-      {"up_to_kwh": 2000, "aed_per_kwh": 0.23}, {"up_to_kwh": 4000, "aed_per_kwh": 0.28},
-      {"up_to_kwh": 6000, "aed_per_kwh": 0.32}, {"up_to_kwh": null, "aed_per_kwh": 0.38}]},
-    "fuel_surcharge_aed_per_kwh": {"rule": "dewa.electricity_fuel_surcharge", "value": 0.06, "month": "2026-12"},
-    "vat": {"rule": "dewa.vat", "value": 0.05}
+    "checked": "2026-12-24",
+    "electricity_slabs": {
+      "rule": "dewa.electricity_slabs",
+      "value": [
+        {
+          "up_to_kwh": 2000,
+          "aed_per_kwh": 0.23
+        },
+        {
+          "up_to_kwh": 4000,
+          "aed_per_kwh": 0.28
+        },
+        {
+          "up_to_kwh": 6000,
+          "aed_per_kwh": 0.32
+        },
+        {
+          "up_to_kwh": null,
+          "aed_per_kwh": 0.38
+        }
+      ]
+    },
+    "fuel_surcharge_aed_per_kwh": {
+      "rule": "dewa.electricity_fuel_surcharge",
+      "value": 0.06,
+      "month": "2026-12"
+    },
+    "vat": {
+      "rule": "dewa.vat",
+      "value": 0.05
+    }
   },
   "district_cooling": {
-    "empower": {
+    "checked": "2026-12-24",
+    "read_again_after_days": 180,
+    "published_tariff": {
       "provider": "Emirates Central Cooling Systems Corporation (Empower)",
+      "source": "empower_charges",
       "consumption_aed_per_ton_hour": 0.568,
       "capacity_aed_per_ton_year": 750,
-      "capacity_aed_per_ton_year_acquired_networks": 900,
-      "fuel_surcharge_aed_per_ton_hour_range": [0.047, 0.083],
-      "connection_aed_per_unit_once": 2000,
-      "source": "empower_prospectus",
-      "where": "pages 59 and 60, 'Tariff Structure' and the table of tariffs",
-      "as_of": "2022-10-24",
-      "note": "Consumption charge unchanged since 2011 and the AED 750 capacity ('demand') charge since 2003, according to the prospectus. Any change needs the approval of the Dubai Supreme Council of Energy."
+      "capacity_billing": "by the days of the billing period; the provider's own example is 6 tons at AED 4,500 a year",
+      "meter_aed": [
+        {
+          "aed": 50,
+          "months": 3
+        },
+        {
+          "aed": 30,
+          "months": 1
+        }
+      ],
+      "meter_basis": "by location",
+      "fuel_surcharge": "passed on as the power utility charges it; no figure on the page",
+      "fuel_surcharge_history_aed_per_ton_hour": [
+        0.047,
+        0.083
+      ],
+      "fuel_surcharge_history_source": "empower_prospectus, page 59, the range from 2011 to 2022"
     },
-    "emicool": {
-      "provider": "Emirates District Cooling (Emicool)",
-      "published": "structure only: a yearly capacity charge per ton of contracted capacity paid in twelve parts whether or not the home is cooled, a consumption charge per ton-hour, the DEWA fuel surcharge passed on, a monthly metering charge, a deposit of eight months of the capacity charge. No rates are on its website.",
-      "source": "emicool_faq"
+    "regulator_caps": {
+      "source": "rsb_rd10",
+      "version": "RD10 v1.4 of 6 February 2026",
+      "consumption_with_surcharge_aed_per_ton_hour": 0.643,
+      "fuel_surcharge_aed_per_ton_hour": 0.075,
+      "billing_services_aed_per_month": 30,
+      "deposit_months_of_capacity_charge": 8,
+      "single_building_system_without_capacity_charge_aed_per_ton_hour": 0.8,
+      "contracted_capacity": "a home's share of the capacity contracted for the whole building"
     },
     "vat": 0.05,
-    "vat_basis": "assumption: UAE VAT at the standard rate of 5% on the cooling bill, as on electricity"
+    "vat_basis": "empower_charges: 5% on each charge"
   }
 }

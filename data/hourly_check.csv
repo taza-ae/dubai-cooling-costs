@@ -1,0 +1,16 @@
+home,method,cooling_heat_kwh_year,ratio_to_monthly
+flat_1br,monthly,13444,1.0
+flat_1br,mass,13613,1.0126
+flat_1br,no_mass,13626,1.0135
+flat_2br,monthly,22226,1.0
+flat_2br,mass,22515,1.013
+flat_2br,no_mass,22537,1.014
+studio,monthly,8256,1.0
+studio,mass,8355,1.0119
+studio,no_mass,8362,1.0128
+townhouse_3br,monthly,39729,1.0
+townhouse_3br,mass,40232,1.0126
+townhouse_3br,no_mass,40276,1.0137
+villa_4br,monthly,77960,1.0
+villa_4br,mass,79134,1.015
+villa_4br,no_mass,79233,1.0163
