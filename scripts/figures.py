@@ -86,9 +86,9 @@ def thermostat(c):
              "Cooling cost over a year by thermostat setting, AED. Model for Dubai, home built to the current rules, typical case.")
     homes = [("studio", "Studio"), ("flat_1br", "1-bed flat"), ("flat_2br", "2-bed flat"), ("townhouse_3br", "3-bed townhouse"), ("villa_4br", "4-bed villa")]
     temps = [20 + 0.5 * i for i in range(15)]
-    x0, y0, pw, ph = 70, 84, 650, 280
+    x0, y0, pw, ph = 70, 84, 570, 280
     data = {k: [m.estimate(home=k, thermostat_c=t)["year"]["cooling_cost_aed"] for t in temps] for k, _ in homes}
-    top = 12000
+    top = 14000
     x = lambda t: x0 + (t - 20) / 7 * pw
     y = lambda v: y0 + ph - v / top * ph
     for v in range(0, top + 1, 2000):
@@ -96,13 +96,15 @@ def thermostat(c):
         s.append('<text x="%d" y="%.1f" font-size="11.5" text-anchor="end" fill="%s">%s</text>' % (x0 - 8, y(v) + 4, c["sub"], fmt(v)))
     for t in range(20, 28):
         s.append('<text x="%.1f" y="%d" font-size="11.5" text-anchor="middle" fill="%s">%d °C</text>' % (x(t), y0 + ph + 18, c["sub"], t))
+    label_y = None
     for i, (k, name) in enumerate(homes):
+        here = y(data[k][-1]) + 4
+        label_y = here if label_y is None else min(here, label_y - 16)      # smallest home first, labels stacked upwards
         pts = " ".join("%.1f,%.1f" % (x(t), y(v)) for t, v in zip(temps, data[k]))
         op = 0.45 + 0.55 * i / 4
         s.append('<polyline points="%s" fill="none" stroke="%s" stroke-width="2.4" opacity="%.2f"/>' % (pts, c["cool"], op))
         s.append('<text x="%.1f" y="%.1f" font-size="12.5" fill="%s">%s: %s to %s</text>'
-                 % (x(27) + 10, y(data[k][-1]) + 4 - (6 if k == "studio" else 0) + (7 if k == "flat_1br" else 0) - (4 if k == "flat_2br" else 0),
-                    c["ink"], name, fmt(data[k][0]), fmt(data[k][-1])))
+                 % (x(27) + 10, label_y, c["ink"], name, fmt(data[k][0]), fmt(data[k][-1])))
     ref = m.estimate()["year"]["cooling_cost_aed"]
     warmer = m.estimate(thermostat_c=25)["year"]["cooling_cost_aed"]
     return foot(s, w, h, c, "One-bedroom flat: 24 °C costs AED %s a year, 25 °C AED %s, %.0f%% less. Source: Taza (https://taza.ae), dubai-cooling-costs."
@@ -142,7 +144,7 @@ def city_load(c):
         s.append('<circle cx="%.1f" cy="%.1f" r="4.2" fill="%s" opacity="0.8"/>' % (x(float(r["cdd18"])), y(float(r["gwh_per_day"])), c["dot"]))
     s.append('<text x="%.1f" y="%.1f" font-size="12.5" fill="%s">each degree day adds about %.1f GWh a day</text>'
              % (x(300), y(grand + slope * (300 - gx)) + 34, c["ink"], slope))
-    return foot(s, w, h, c, "Generation: Dubai Electricity and Water Authority on data.dubai (Dubai Open Data Licence). Degree days: taza-ae/dubai-climate. Years %s." % ", ".join(years))
+    return foot(s, w, h, c, "Generation: DEWA, data.dubai (Dubai Open Data Licence), %s. Source: Taza (https://taza.ae), dubai-cooling-costs." % ", ".join(years))
 
 
 if __name__ == "__main__":

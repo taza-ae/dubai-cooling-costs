@@ -77,6 +77,6 @@
 <circle cx="320.1" cy="236.5" r="4.2" fill="#4fbfe6" opacity="0.8"/>
 <circle cx="235.2" cy="264.6" r="4.2" fill="#4fbfe6" opacity="0.8"/>
 <text x="420.8" y="248.1" font-size="12.5" fill="#e8eef4">each degree day adds about 0.2 GWh a day</text>
-<text x="24" y="436" font-size="11.5" fill="#a3b4c4">Generation: Dubai Electricity and Water Authority on data.dubai (Dubai Open Data Licence). Degree days: taza-ae/dubai-climate. Years 2015, 2016, 2017, 2019.</text>
+<text x="24" y="436" font-size="11.5" fill="#a3b4c4">Generation: DEWA, data.dubai (Dubai Open Data Licence), 2015, 2016, 2017, 2019. Source: Taza (https://taza.ae), dubai-cooling-costs.</text>
 <text x="856" y="436" font-size="11.5" font-weight="700" text-anchor="end" fill="#e8eef4">taza.ae</text>
 </svg>
