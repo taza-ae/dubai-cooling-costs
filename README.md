@@ -1,4 +1,4 @@
-<p align="center"><a href="https://taza.ae/">
+<p align="center"><a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-cooling-costs&utm_content=readme-cover">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/cover-dark.webp">
   <img src="img/cover-light.webp" alt="Dubai cooling costs: what the heat does to a home's electricity bill, month by month. By Taza." width="100%">
@@ -22,7 +22,7 @@ case around every figure, and **district cooling (chiller charges)** priced from
 > 35% below the average DEWA residential account (19,188 kWh in 2025). The model's homes are insulated and
 > of ordinary size; [what is missing, and in which direction](#compared-with-official-figures).
 
-Written by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data
+Written by [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-cooling-costs&utm_content=readme), a Dubai company that makes a free map of Dubai homes and publishes open data
 about the city. People choosing a home here ask what the summer will cost; we did not find that published by month, so we
 built the sum in the open, where every assumption can be changed.
 
@@ -255,4 +255,4 @@ data portal. See [LICENSE.md](LICENSE.md), [SOURCES.md](SOURCES.md) and [CITATIO
   sewerage fees, Salik and parking as data, with Python and JavaScript libraries
 - [Dubai sunlight](https://github.com/taza-ae/dubai-sunlight): hours and strength of sun on each side of a home,
   month by month
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-cooling-costs&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
