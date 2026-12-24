@@ -97,5 +97,35 @@
    "cdd18": "Cooling degree days, base 18 °C",
    "cdd24": "Cooling degree days, base 24 °C"
   }
+ },
+ "assumptions.json": {
+  "description": "Every value the model uses, with its low, central and high case"
+ },
+ "tariffs.json": {
+  "description": "The DEWA and district cooling tariffs the model reads"
+ },
+ "METHOD.md": {
+  "description": "The heat balance step by step, with its limits"
+ },
+ "DATA.md": {
+  "description": "Every column explained"
+ },
+ "SOURCES.md": {
+  "description": "Every source with its terms and the date it was read"
+ },
+ "LICENSE.md": {
+  "description": "Licence terms"
+ },
+ "NOTICE": {
+  "description": "Source and credit notice"
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by release"
+ },
+ "CITATION.cff": {
+  "description": "How to cite"
+ },
+ "llms.txt": {
+  "description": "Short summary for AI assistants"
  }
 }
