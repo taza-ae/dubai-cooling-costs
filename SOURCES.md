@@ -35,4 +35,7 @@ allows reuse with attribution. The tidy tables in `data/official/` are derived f
 | Dubai Electricity and Water Authority | Gross Power Generation in Megawatt-Hours | generation by month |
 | Dubai Airport Freezone | Chiller Plant Optimization | electricity per ton-hour of a metered chiller plant |
 
+DEWA's estimate of the saving per degree of thermostat (up to 5%) is quoted from [Gulf News, 28 November 2026](https://gulfnews.com/uae/how-much-electricity-could-you-save-by-raising-your-ac-thermostat-by-1c-1.500763993);
+all rights reserved, one figure cited.
+
 None of these publishers has reviewed or endorsed this work.

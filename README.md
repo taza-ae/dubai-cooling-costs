@@ -71,6 +71,11 @@ Yearly cooling cost of the one-bedroom flat, AED:
   <img src="img/thermostat-light.svg" alt="Line chart: yearly cooling cost against thermostat setting for five home types." width="100%">
 </picture>
 
+DEWA's own rule of thumb is lower: raising the thermostat by 1 °C can cut the electricity used for cooling by up to
+5% ([Gulf News, 28 November 2026](https://gulfnews.com/uae/how-much-electricity-could-you-save-by-raising-your-ac-thermostat-by-1c-1.500763993)). The model's figure is for a home that keeps one setting day and night all
+year; Dubai's outdoor average is only a few degrees above the setting, so each degree is a large share of the heat
+that gets in. Take 5% to 9% as the range.
+
 ## Compared with official figures
 
 A model is worth as much as its checks. Three official series from Dubai's open data portal, tidied by
@@ -183,7 +188,7 @@ electricity and half of it falls in four months; and DEWA's slabs make each extr
 2,000 kWh in a month.
 
 **Does 1 °C on the thermostat matter?** About 9% of the cooling per
-degree around 24 °C in this model.
+degree around 24 °C in this model; DEWA says up to 5%.
 
 **Is district cooling more expensive?** On the one published tariff, for this model's flat, yes for the resident's
 bill; see the section above for what that bill pays for and who carries the capacity charge.
