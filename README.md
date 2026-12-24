@@ -18,7 +18,7 @@ every figure, and the district-cooling case priced from a provider's published t
 > bills; climate of 2016 to 2025, DEWA tariff of December 2026.
 
 Written by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data
-about the city. People choosing a home here ask what the summer will cost; nobody publishes that by month, so we
+about the city. People choosing a home here ask what the summer will cost; we did not find that published by month, so we
 built the sum in the open, where every assumption can be changed.
 
 **[Open the calculator](https://taza-ae.github.io/dubai-cooling-costs/)** (English and Arabic, works on a phone)
