@@ -1,5 +1,5 @@
 {
-  "about": "Tariffs the model prices cooling with. The DEWA figures are not collected here: they are the records of https://github.com/taza-ae/dubai-home-running-costs (rules/electricity.json), named by their id, with the date that repository last checked them. tests/test_tariffs.py fails if the two repositories disagree.",
+  "about": "Tariffs the model prices cooling with. The DEWA figures are not collected here: they are the records of https://github.com/taza-ae/dubai-home-running-costs (rules/electricity.json), named by their id, with the date that repository last checked them. tests/test_model.py compares the two when both repositories are on disk.",
   "dewa": {
     "from": "dubai-home-running-costs",
     "checked": "2026-12-13",
