@@ -4,7 +4,7 @@
 
 | Source | What is used | Licence and terms |
 |---|---|---|
-| ERA5 hourly reanalysis, Copernicus Climate Change Service (C3S) / ECMWF, read through Open-Meteo's archive and the cache of [dubai-climate](https://github.com/taza-ae/dubai-climate) | hourly air temperature and dew point, three points of Dubai, 1980 to 2025 | Copernicus licence, free reuse with attribution: "Contains modified Copernicus Climate Change Service information". Open-Meteo data CC BY 4.0. Only monthly statistics derived from it are in this repository |
+| ERA5 hourly reanalysis, Copernicus Climate Change Service (C3S) / ECMWF, read through Open-Meteo's archive and the cache of [dubai-climate](https://github.com/taza-ae/dubai-climate) | hourly air temperature and dew point, four points of Dubai, 1980 to 2025 | Copernicus licence, free reuse with attribution: "Contains modified Copernicus Climate Change Service information". Open-Meteo data CC BY 4.0. Only monthly statistics derived from it are in this repository |
 | [NASA POWER](https://power.larc.nasa.gov/), hourly solar irradiance, 25.25°N 55.25°E, 2015 to 2024 | sun on walls and roof by month | NASA data, free and open, credit asked: "These data were obtained from the NASA Langley Research Center POWER Project funded through the NASA Earth Science Directorate Applied Science Program" |
 
 ## Prices

@@ -5,12 +5,12 @@ and [`docs/model.js`](docs/model.js), and the two are held equal by `tests/vecto
 
 ## 1. Weather statistics
 
-From the hourly ERA5 record of a point (coast, mid-city, inland) and a period of years, for each calendar month
-and each base temperature `b` from 10 to 32 °C in half degrees:
+From the hourly ERA5 record of a point (coast, south-west coast, suburbs, inland) and a period of years, for each calendar month
+and each whole-degree base temperature `b` from 8 to 34 °C, with linear interpolation between them:
 
 - `CDH(b)`: cooling degree hours, the sum over hours of `max(0, T - b)`, averaged per month over the years;
 - `HA(b)`: the number of hours with `T > b`;
-- `MH(t)`: moisture hours for a thermostat setting `t`, the sum over hours with `T > t - margin` of
+- `MH(t)`: moisture hours for a thermostat setting `t`, the sum over all hours of the month of
   `max(0, w_out - w_in)`, where `w` is grams of water per kilogram of dry air, `w_out` from the dew point and
   `w_in` the air at `t` and 50% relative humidity.
 
@@ -41,12 +41,12 @@ or 4 °C in the three cases).
 ## 3. Heat removed in a month
 
     sensible = ( H * CDH(T_base) + (H * (T_base - thermostat) + G) * HA(T_base) ) / 1000            kWh
-    latent   = 0.000817 * ACH * V * MH(thermostat)                                                   kWh
+    latent   = 0.000817 * ACH * V * MH(thermostat) * HA(T_base) / hours in the month                 kWh
 
 `T_base` is the higher of `T_bal` and `thermostat - margin`. In every hour warmer than `T_base` the unit removes
 the heat that flows in, `H * (T - thermostat)`, and the gains `G`; the line above is that sum written with the
 monthly statistics. The latent term is the energy to condense the
-moisture that outside air brings in.
+moisture that outside air brings in, taken for the share of the month's hours in which the unit runs.
 
 ## 4. Electricity and money
 

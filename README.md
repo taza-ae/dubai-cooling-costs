@@ -120,7 +120,7 @@ against AED 1,343 for its own units on the DEWA meter. Three things to read with
 
 ## How it works
 
-1. **Weather.** Hourly temperature and humidity for three points of the city from ERA5, through the cache of
+1. **Weather.** Hourly temperature and humidity for four points of the city from ERA5, through the cache of
    [dubai-climate](https://github.com/taza-ae/dubai-climate). [`scripts/degree_hours.py`](scripts/degree_hours.py)
    turns them into cooling degree hours for every base temperature, hours above the base, and moisture hours, by
    month and period. Sun on walls and windows by orientation comes from NASA POWER.

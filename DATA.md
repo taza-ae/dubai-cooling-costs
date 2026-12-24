@@ -28,9 +28,9 @@ climate of 2016 to 2025, own air conditioners on the DEWA meter.
 
 | File | Columns |
 |---|---|
-| `data/degree_hours.csv` | `point` (coast, mid, inland), `period` (for example 2016-2025), `month`, `base_c`, `degree_hours` (mean sum of degrees above the base over the month's hours), `hours_above` |
+| `data/degree_hours.csv` | `point` (coast, coast_west towards Jebel Ali, suburbs, inland), `period` (for example 2016-2025), `month`, `base_c`, `degree_hours` (mean sum of degrees above the base over the month's hours), `hours_above` |
 | `data/degree_hours_by_year.csv` | `point`, `year`, `base_c`, `degree_hours` for the whole year |
-| `data/moisture_hours.csv` | `point`, `period`, `month`, `indoor_g_per_kg` (moisture of the indoor air the unit holds), `moisture_hours` (sum over cooling hours of grams of water per kilogram of air above it) |
+| `data/moisture_hours.csv` | `point`, `period`, `month`, `indoor_g_per_kg` (moisture of the indoor air the unit holds), `moisture_hours` (sum over all hours of the month of grams of water per kilogram of air above it) |
 | `data/climate_months.csv` | `point`, `period`, `month`, `hours`, mean temperature, mean dew point, mean humidity ratio, the 99.6th percentile temperature |
 | `data/solar_by_month.csv` | `month`, mean irradiance over all hours in W/m² on a horizontal surface and on walls facing north, east, south and west |
 

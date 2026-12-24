@@ -34,7 +34,7 @@
  "degree_hours.csv": {
   "description": "Cooling degree hours and hours above each base temperature, by point, period and month, from hourly ERA5.",
   "columns": {
-   "point": "coast, mid or inland",
+   "point": "Part of the city: coast, coast_west (towards Jebel Ali), suburbs or inland",
    "period": "Years averaged, e.g. 2016-2025",
    "month": "Month, 1 to 12",
    "base_c": "Base temperature, °C",
@@ -45,11 +45,11 @@
  "moisture_hours.csv": {
   "description": "Moisture hours by point, period, month and indoor humidity, from hourly ERA5.",
   "columns": {
-   "point": "coast, mid or inland",
+   "point": "Part of the city: coast, coast_west (towards Jebel Ali), suburbs or inland",
    "period": "Years averaged, e.g. 2016-2025",
    "month": "Month, 1 to 12",
    "indoor_g_per_kg": "Water in the indoor air the unit holds, grams per kilogram of dry air",
-   "moisture_hours": "Sum over the month's cooling hours of grams per kilogram by which outdoor air exceeds it"
+   "moisture_hours": "Sum over all hours of the month of grams per kilogram by which outdoor air exceeds it"
   }
  },
  "solar_by_month.csv": {
