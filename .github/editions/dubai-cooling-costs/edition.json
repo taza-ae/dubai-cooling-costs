@@ -18,6 +18,7 @@
     "data/degree_hours.csv",
     "data/moisture_hours.csv",
     "data/solar_by_month.csv",
+    "data/hourly_check.csv",
     "data/assumptions.json",
     "data/tariffs.json",
     "data/official/*.csv",
@@ -82,5 +83,5 @@
     "beginner",
     "pandas"
   ],
-  "sources": "Hourly air temperature and dew point from ERA5 (contains modified Copernicus Climate Change Service information), read through dubai-climate; solar irradiance from the NASA POWER project; the DEWA residential tariff as recorded in dubai-home-running-costs; district cooling tariff from Empower's 2022 prospectus; building values from Najini et al. 2020 (doi:10.3390/su12218773); official series from Dubai's open data portal under the Dubai Open Data Licence. Every source with its terms is in SOURCES.md."
+  "sources": "Hourly air temperature and dew point from ERA5 (contains modified Copernicus Climate Change Service information), read through dubai-climate; solar irradiance from the NASA POWER project; the DEWA residential tariff as recorded in dubai-home-running-costs; district cooling tariff from the provider's charges page and the caps of Dubai's regulator, read in December 2026; housing units from the Dubai Statistics Centre; building values from Najini et al. 2020 (doi:10.3390/su12218773); official series from Dubai's open data portal under the Dubai Open Data Licence. Every source with its terms is in SOURCES.md."
 }

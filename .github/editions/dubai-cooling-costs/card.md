@@ -4,14 +4,14 @@
 
 # Dubai cooling costs
 
-What Dubai's heat does to a home's electricity bill, **month by month, as an open model**: cooling demand from
-hourly temperature and humidity history, a heat balance of the home, and the DEWA slab tariff with fuel surcharge
-and VAT. Five home types, three ways of building, thermostat from 20 to 27 °C, a low and a high case.
+How much air conditioning (AC) adds to an electricity bill in Dubai, **month by month, as an open model**: cooling demand
+from hourly temperature and humidity history, a heat balance of the home, and the DEWA slab tariff with fuel surcharge
+and VAT. Five home types, three ways of building, thermostat from 20 to 27 °C, a low and a high case; district cooling
+(chiller charges) at the tariff in force.
 
-**A one-bedroom flat kept at 24 °C spends about AED 1,343 a year on cooling
-(AED 775 to 2,625); its electricity bill is about
-AED 279 in August and AED 105 in January.** Model results, not
-metered bills.
+**A one-bedroom flat kept at 24 °C spends about AED 1,456 a year on cooling
+(AED 853 to 2,729); its electricity bill is about AED 287 in August and AED 115 in January.** Model
+results, not metered bills. Weighted with the city's flats and houses the typical case is 36% below DEWA's average residential account, so read it as a low estimate.
 
 **[Map of Dubai homes](https://taza.ae/)** ·
 [GitHub]({{GITHUB_URL}}) (the model in Python and JavaScript, the calculator, the method) ·

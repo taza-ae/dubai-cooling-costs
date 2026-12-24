@@ -13,7 +13,7 @@
    "bill_aed": "Electricity bill with fuel surcharge and VAT, AED",
    "cooling_share_of_kwh": "Cooling as a share of the electricity",
    "cooling_share_of_cost": "Cooling as a share of the bill",
-   "capacity_tons": "Rough cooling capacity the home needs, tons of refrigeration"
+   "capacity_tons": "The model's own estimate of the cooling capacity the home needs, tons of refrigeration; agreements are usually written for more"
   }
  },
  "model_monthly.csv": {
@@ -127,5 +127,22 @@
  },
  "llms.txt": {
   "description": "Short summary for AI assistants"
+ },
+ "hourly_check.csv": {
+  "description": "The same homes computed hour by hour, beside the model's monthly sum.",
+  "columns": {
+   "home": "studio, flat_1br, flat_2br, townhouse_3br or villa_4br",
+   "method": "monthly (gains spread over the month, as in the model), mass (the sun of each hour, delayed by the building) or no_mass (the sun of each hour at once)",
+   "cooling_heat_kwh_year": "Heat the air conditioner removes in a year, kWh",
+   "ratio_to_monthly": "The same divided by the monthly method"
+  }
+ },
+ "housing_units_2019.csv": {
+  "description": "Housing units of Dubai by kind, 2019, Dubai Statistics Centre.",
+  "columns": {
+   "kind": "apartments, villas, arabic_houses, rooms, other or all",
+   "units": "Number of housing units",
+   "share_of_all": "Share of all housing units, 0 to 1"
+  }
  }
 }
