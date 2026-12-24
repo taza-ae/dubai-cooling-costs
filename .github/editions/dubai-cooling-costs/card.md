@@ -21,8 +21,8 @@ metered bills.
 
 ## This edition
 
-Synced from GitHub release [{{REF}}]({{RELEASE_URL}}). {{ROWS:model_annual.csv}} yearly results and
-{{ROWS:model_monthly.csv}} monthly ones. `case` is `low` (careful home), `central` (typical) or `high` (leaky, hot
+Synced from GitHub release [{{REF}}]({{RELEASE_URL}}). {{ROWS:data/model_annual.csv}} yearly results and
+{{ROWS:data/model_monthly.csv}} monthly ones. `case` is `low` (careful home), `central` (typical) or `high` (leaky, hot
 home); every assumption is in `assumptions.json` and the formulas in `METHOD.md`.
 
 ## How to credit
