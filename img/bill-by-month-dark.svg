@@ -16,54 +16,54 @@
 <line x1="62" x2="428" y1="136.0" y2="136.0" stroke="#24384d"/>
 <text x="56" y="140.0" font-size="11.5" text-anchor="end" fill="#a3b4c4">500</text>
 <rect x="66.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="66.9" y="342.9" width="20.7" height="9.4" rx="2" fill="#4fbfe6"/>
-<path d="M77.2 311.5V355.4M73.2 311.5h8M73.2 355.4h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="66.9" y="337.9" width="20.7" height="14.4" rx="2" fill="#4fbfe6"/>
+<path d="M77.2 306.8V352.7M73.2 306.8h8M73.2 352.7h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="77.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Jan</text>
 <rect x="97.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="97.4" y="339.9" width="20.7" height="12.4" rx="2" fill="#4fbfe6"/>
-<path d="M107.8 305.9V354.0M103.8 305.9h8M103.8 354.0h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="97.4" y="334.4" width="20.7" height="17.9" rx="2" fill="#4fbfe6"/>
+<path d="M107.8 301.4V350.7M103.8 301.4h8M103.8 350.7h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="107.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Feb</text>
 <rect x="127.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="127.9" y="323.5" width="20.7" height="28.8" rx="2" fill="#4fbfe6"/>
-<path d="M138.2 279.9V344.0M134.2 279.9h8M134.2 344.0h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="127.9" y="317.1" width="20.7" height="35.2" rx="2" fill="#4fbfe6"/>
+<path d="M138.2 275.0V339.7M134.2 275.0h8M134.2 339.7h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="138.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Mar</text>
 <rect x="158.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="158.4" y="304.5" width="20.7" height="47.8" rx="2" fill="#4fbfe6"/>
-<path d="M168.8 254.5V331.2M164.8 254.5h8M164.8 331.2h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="158.4" y="299.3" width="20.7" height="53.0" rx="2" fill="#4fbfe6"/>
+<path d="M168.8 250.2V327.3M164.8 250.2h8M164.8 327.3h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="168.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Apr</text>
 <rect x="188.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="188.9" y="280.9" width="20.7" height="71.4" rx="2" fill="#4fbfe6"/>
-<path d="M199.2 213.0V316.8M195.2 213.0h8M195.2 316.8h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="188.9" y="276.5" width="20.7" height="75.9" rx="2" fill="#4fbfe6"/>
+<path d="M199.2 208.6V313.5M195.2 208.6h8M195.2 313.5h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="199.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">May</text>
 <rect x="219.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="219.4" y="262.9" width="20.7" height="89.4" rx="2" fill="#4fbfe6"/>
-<path d="M229.8 177.4V307.0M225.8 177.4h8M225.8 307.0h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="219.4" y="258.6" width="20.7" height="93.7" rx="2" fill="#4fbfe6"/>
+<path d="M229.8 173.0V303.9M225.8 173.0h8M225.8 303.9h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="229.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Jun</text>
 <rect x="249.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="249.9" y="250.9" width="20.7" height="101.4" rx="2" fill="#4fbfe6"/>
-<path d="M260.2 153.6V300.4M256.2 153.6h8M256.2 300.4h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="249.9" y="246.5" width="20.7" height="105.8" rx="2" fill="#4fbfe6"/>
+<path d="M260.2 149.1V297.3M256.2 149.1h8M256.2 297.3h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="260.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Jul</text>
 <rect x="280.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="280.4" y="252.1" width="20.7" height="100.3" rx="2" fill="#4fbfe6"/>
-<path d="M290.8 155.9V301.0M286.8 155.9h8M286.8 301.0h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="280.4" y="247.6" width="20.7" height="104.7" rx="2" fill="#4fbfe6"/>
+<path d="M290.8 151.4V297.9M286.8 151.4h8M286.8 297.9h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="290.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Aug</text>
 <rect x="310.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="310.9" y="263.0" width="20.7" height="89.4" rx="2" fill="#4fbfe6"/>
-<path d="M321.2 176.6V307.3M317.2 176.6h8M317.2 307.3h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="310.9" y="258.7" width="20.7" height="93.6" rx="2" fill="#4fbfe6"/>
+<path d="M321.2 172.3V304.2M317.2 172.3h8M317.2 304.2h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="321.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Sep</text>
 <rect x="341.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="341.4" y="278.4" width="20.7" height="73.9" rx="2" fill="#4fbfe6"/>
-<path d="M351.8 206.4V316.0M347.8 206.4h8M347.8 316.0h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="341.4" y="274.0" width="20.7" height="78.4" rx="2" fill="#4fbfe6"/>
+<path d="M351.8 201.9V312.7M347.8 201.9h8M347.8 312.7h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="351.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Oct</text>
 <rect x="371.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="371.9" y="306.9" width="20.7" height="45.4" rx="2" fill="#4fbfe6"/>
-<path d="M382.2 257.4V333.2M378.2 257.4h8M378.2 333.2h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="371.9" y="301.7" width="20.7" height="50.6" rx="2" fill="#4fbfe6"/>
+<path d="M382.2 253.0V329.2M378.2 253.0h8M378.2 329.2h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="382.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Nov</text>
 <rect x="402.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#43586c"/>
-<rect x="402.4" y="330.3" width="20.7" height="22.0" rx="2" fill="#4fbfe6"/>
-<path d="M412.8 291.8V348.1M408.8 291.8h8M408.8 348.1h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="402.4" y="324.6" width="20.7" height="27.8" rx="2" fill="#4fbfe6"/>
+<path d="M412.8 286.9V344.0M408.8 286.9h8M408.8 344.0h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="412.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Dec</text>
-<text x="62" y="438" font-size="12" fill="#e8eef4">August 279, January 105, cooling 1,343 a year</text>
+<text x="62" y="438" font-size="12" fill="#e8eef4">August 287, January 115, cooling 1,456 a year</text>
 <text x="492" y="120" font-size="14" font-weight="700" fill="#e8eef4">Four-bedroom villa, 350 m²</text>
 <line x1="492" x2="858" y1="398.0" y2="398.0" stroke="#24384d"/>
 <text x="486" y="402.0" font-size="11.5" text-anchor="end" fill="#a3b4c4">0</text>
@@ -76,54 +76,54 @@
 <line x1="492" x2="858" y1="136.0" y2="136.0" stroke="#24384d"/>
 <text x="486" y="140.0" font-size="11.5" text-anchor="end" fill="#a3b4c4">4,000</text>
 <rect x="496.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="496.9" y="371.7" width="20.7" height="5.3" rx="2" fill="#4fbfe6"/>
-<path d="M507.2 353.9V378.1M503.2 353.9h8M503.2 378.1h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="496.9" y="368.8" width="20.7" height="8.3" rx="2" fill="#4fbfe6"/>
+<path d="M507.2 351.0V376.5M503.2 351.0h8M503.2 376.5h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="507.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Jan</text>
 <rect x="527.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="527.4" y="369.6" width="20.7" height="7.5" rx="2" fill="#4fbfe6"/>
-<path d="M537.8 349.0V377.1M533.8 349.0h8M533.8 377.1h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="527.4" y="366.3" width="20.7" height="10.7" rx="2" fill="#4fbfe6"/>
+<path d="M537.8 346.2V375.1M533.8 346.2h8M533.8 375.1h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="537.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Feb</text>
 <rect x="557.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="557.9" y="357.9" width="20.7" height="19.1" rx="2" fill="#4fbfe6"/>
-<path d="M568.2 326.3V369.8M564.2 326.3h8M564.2 369.8h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="557.9" y="353.2" width="20.7" height="23.8" rx="2" fill="#4fbfe6"/>
+<path d="M568.2 323.2V367.0M564.2 323.2h8M564.2 367.0h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="568.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Mar</text>
 <rect x="588.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="588.4" y="340.6" width="20.7" height="36.5" rx="2" fill="#4fbfe6"/>
-<path d="M598.8 300.8V359.6M594.8 300.8h8M594.8 359.6h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="588.4" y="336.6" width="20.7" height="40.5" rx="2" fill="#4fbfe6"/>
+<path d="M598.8 297.7V356.8M594.8 297.7h8M594.8 356.8h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="598.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Apr</text>
 <rect x="618.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="618.9" y="318.1" width="20.7" height="59.0" rx="2" fill="#4fbfe6"/>
-<path d="M629.2 258.0V345.4M625.2 258.0h8M625.2 345.4h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="618.9" y="314.6" width="20.7" height="62.5" rx="2" fill="#4fbfe6"/>
+<path d="M629.2 254.3V342.8M625.2 254.3h8M625.2 342.8h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="629.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">May</text>
 <rect x="649.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="649.4" y="300.3" width="20.7" height="76.8" rx="2" fill="#4fbfe6"/>
-<path d="M659.8 217.5V335.7M655.8 217.5h8M655.8 335.7h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="649.4" y="296.5" width="20.7" height="80.5" rx="2" fill="#4fbfe6"/>
+<path d="M659.8 213.9V333.3M655.8 213.9h8M655.8 333.3h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="659.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Jun</text>
 <rect x="679.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="679.9" y="287.9" width="20.7" height="89.2" rx="2" fill="#4fbfe6"/>
-<path d="M690.2 190.3V329.2M686.2 190.3h8M686.2 329.2h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="679.9" y="284.0" width="20.7" height="93.1" rx="2" fill="#4fbfe6"/>
+<path d="M690.2 186.6V326.7M686.2 186.6h8M686.2 326.7h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="690.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Jul</text>
 <rect x="710.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="710.4" y="289.0" width="20.7" height="88.0" rx="2" fill="#4fbfe6"/>
-<path d="M720.8 192.9V329.8M716.8 192.9h8M716.8 329.8h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="710.4" y="285.1" width="20.7" height="91.9" rx="2" fill="#4fbfe6"/>
+<path d="M720.8 189.2V327.3M716.8 189.2h8M716.8 327.3h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="720.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Aug</text>
 <rect x="740.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="740.9" y="301.3" width="20.7" height="75.8" rx="2" fill="#4fbfe6"/>
-<path d="M751.2 218.1V336.6M747.2 218.1h8M747.2 336.6h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="740.9" y="297.5" width="20.7" height="79.5" rx="2" fill="#4fbfe6"/>
+<path d="M751.2 214.5V334.2M747.2 214.5h8M747.2 334.2h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="751.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Sep</text>
 <rect x="771.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="771.4" y="317.5" width="20.7" height="59.6" rx="2" fill="#4fbfe6"/>
-<path d="M781.8 253.6V345.9M777.8 253.6h8M777.8 345.9h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="771.4" y="314.0" width="20.7" height="63.1" rx="2" fill="#4fbfe6"/>
+<path d="M781.8 249.9V343.3M777.8 249.9h8M777.8 343.3h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="781.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Oct</text>
 <rect x="801.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="801.9" y="344.1" width="20.7" height="32.9" rx="2" fill="#4fbfe6"/>
-<path d="M812.2 305.9V362.0M808.2 305.9h8M808.2 362.0h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="801.9" y="340.2" width="20.7" height="36.9" rx="2" fill="#4fbfe6"/>
+<path d="M812.2 302.7V359.4M808.2 302.7h8M808.2 359.4h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="812.2" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Nov</text>
 <rect x="832.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#43586c"/>
-<rect x="832.4" y="363.4" width="20.7" height="13.6" rx="2" fill="#4fbfe6"/>
-<path d="M842.8 337.6V373.2M838.8 337.6h8M838.8 373.2h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
+<rect x="832.4" y="359.9" width="20.7" height="17.1" rx="2" fill="#4fbfe6"/>
+<path d="M842.8 334.6V370.7M838.8 334.6h8M838.8 370.7h8" stroke="#e8eef4" stroke-width="1.4" fill="none"/>
 <text x="842.8" y="415" font-size="11" text-anchor="middle" fill="#a3b4c4">Dec</text>
-<text x="492" y="438" font-size="12" fill="#e8eef4">August 1,663, January 401, cooling 8,782 a year</text>
+<text x="492" y="438" font-size="12" fill="#e8eef4">August 1,723, January 446, cooling 9,465 a year</text>
 <rect x="24" y="76" width="11" height="11" rx="2" fill="#4fbfe6"/><text x="41" y="86" font-size="12" fill="#a3b4c4">Cooling</text>
 <rect x="104" y="76" width="11" height="11" rx="2" fill="#43586c"/><text x="121" y="86" font-size="12" fill="#a3b4c4">Everything else</text>
 <path d="M239 75v13m-4 -13h8m-8 13h8" stroke="#e8eef4" stroke-width="1.4"/><text x="250" y="86" font-size="12" fill="#a3b4c4">Careful home to leaky, hot home</text>

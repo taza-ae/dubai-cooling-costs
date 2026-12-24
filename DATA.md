@@ -20,7 +20,7 @@ climate of 2016 to 2025, own air conditioners on the DEWA meter.
 | `cooling_cost_aed` | DEWA bill with cooling minus the bill without it, with fuel surcharge and VAT |
 | `bill_aed` | the year's electricity bill |
 | `cooling_share_of_kwh`, `cooling_share_of_cost` | cooling as a share of the year's electricity and of its cost |
-| `capacity_tons` | rough cooling capacity the home needs, tons of refrigeration |
+| `capacity_tons` | the model's own estimate of the cooling capacity the home needs, tons of refrigeration; cooling agreements are usually written for more |
 
 `data/model_monthly.csv`: the same by `month` (1 to 12).
 
@@ -38,7 +38,10 @@ climate of 2016 to 2025, own air conditioners on the DEWA meter.
 
 `data/assumptions.json`: homes (areas, outside wall, glass share, roof, people, other electricity), envelopes
 (U-values and glass), the three cases, physical constants; each with its `basis`.
-`data/tariffs.json`: the DEWA records by reference to dubai-home-running-costs, and the district cooling tariff.
+`data/tariffs.json`: the DEWA records by reference to dubai-home-running-costs, the district cooling tariff in force and
+the regulator's caps on it.
+`data/hourly_check.csv`: `home`, `method` (`monthly`: gains spread over the month as in the model; `mass`: the sun of
+each hour, delayed by the building; `no_mass`: the sun of each hour at once), `cooling_heat_kwh_year`, `ratio_to_monthly`.
 `data/facts.json`: the figures quoted in the README, written by `scripts/build.py`.
 
 ## Official series, `data/official/`
@@ -48,6 +51,7 @@ climate of 2016 to 2025, own air conditioners on the DEWA meter.
 | `residential_electricity_by_year.csv` | `year`, `residential_customers`, `residential_gwh`, `kwh_per_customer`, and whether the same total stands in DEWA's statistics booklet |
 | `power_generation_by_month.csv` | `year`, `month`, `generation_mwh`, `gwh_per_day`, cooling degree days of the month to bases 18 and 24 °C, mean temperature, and whether the year's sum matches the published total (years that do not are left out of the fit) |
 | `chiller_plant_by_month.csv` | `year`, `month`, `cooling_ton_hours`, `plant_kwh`, `kwh_per_ton_hour`, degree days |
+| `housing_units_2019.csv` | `kind` of housing unit, `units`, `share_of_all`; Dubai Statistics Centre |
 | `summary.json` | the comparison figures quoted in the README |
 
 ## `tests/vectors.json`
