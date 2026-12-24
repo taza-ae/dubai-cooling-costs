@@ -1,0 +1,24 @@
+name: An assumption or figure looks wrong
+description: A value in assumptions.json, a tariff, or a result that does not match a metered bill.
+title: "[model] "
+labels: ["model"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A metered comparison is the most useful thing you can send: the home, the thermostat habit and the kWh by month.
+        Do not post your bill, account number or address here; issues are public.
+  - type: input
+    id: what
+    attributes:
+      label: Assumption, tariff or result
+      description: For example "scenarios.central.cop" (see data/assumptions.json).
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What you measured or the source that says otherwise
+      description: A link to an official page or a paper, or your own readings.
+    validations:
+      required: true

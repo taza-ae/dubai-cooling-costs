@@ -1,0 +1,39 @@
+# Once a month: checks that the DEWA figures used here still equal the records of dubai-home-running-costs,
+# and opens an issue when that repository has moved (a new fuel surcharge, a new slab).
+name: monthly tariff check
+on:
+  schedule:
+    - cron: "23 6 3 * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: taza-ae/dubai-home-running-costs
+          path: running-costs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare the tariff with dubai-home-running-costs
+        id: check
+        env:
+          RUNNING_COSTS: running-costs
+        run: |
+          set +e
+          python3 tests/test_model.py > report.txt 2>&1
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat report.txt
+      - name: Open an issue if the tariff moved
+        if: steps.check.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'DEWA tariff changed in:title' --json number --jq '.[0].number')" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "DEWA tariff changed: rebuild the model" --body-file report.txt
+          fi
