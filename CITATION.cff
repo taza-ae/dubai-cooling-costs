@@ -3,13 +3,13 @@ message: "Source: Taza (https://taza.ae), dubai-cooling-costs. If you use this w
 type: software
 title: "Dubai cooling costs: what the heat does to a home's electricity bill, by month"
 abstract: >-
-  An open model of what air conditioning adds to a Dubai home's electricity bill month by month: cooling demand from hourly ERA5 temperature and humidity (variable-base cooling degree hours and moisture hours), a steady-state heat balance for five home types and three building envelopes, and the DEWA slab tariff with fuel surcharge and VAT; low, central and high cases; the district-cooling case priced from a provider's published tariff; a comparison with official consumption and generation statistics; the model in Python and JavaScript with a shared test suite, and a calculator in English and Arabic.
+  How much air conditioning adds to an electricity bill in Dubai, month by month, as an open model: cooling demand from hourly ERA5 temperature and humidity (variable-base cooling degree hours and moisture hours), a steady-state heat balance for five home types and three building envelopes, and the DEWA slab tariff with fuel surcharge and VAT; low, central and high cases; district cooling (chiller charges) at the tariff in force, with the contracted capacity as a range; a comparison with official consumption and generation statistics, which puts the typical case below the average account; the model in Python and JavaScript with a shared test suite, and a calculator in English and Arabic.
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.0"
-date-released: "2026-12-23"
+version: "1.1.0"
+date-released: "2026-12-24"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/dubai-cooling-costs"
 license:

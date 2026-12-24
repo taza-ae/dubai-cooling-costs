@@ -74,7 +74,8 @@ def test_energy_balance_in_a_hot_month():
     # loss x degree hours at the balance temperature plus the moisture term.
     r = m.estimate()
     aug = r["months"][7]
-    dh, hours = m.degree_hours("coast", "2016-2025", 8, aug["balance_temperature_c"])
+    offset = m.A["points"]["coast"]["station_offset_c"]          # the outdoor air is this much warmer than the table
+    dh, hours = m.degree_hours("coast", "2016-2025", 8, aug["balance_temperature_c"] - offset)
     assert abs(hours - 744) < 1e-6
     assert abs(aug["sensible_heat_kwh"] - r["heat_loss_w_per_k"] * dh / 1000) < 1e-6
 
@@ -83,9 +84,136 @@ def test_district_cooling_arithmetic():
     r = m.estimate(system="district", contracted_tons=2)
     for x in r["months"]:
         assert abs(x["capacity_charge_aed"] - 750 * 2 / 12 * 1.05) < 1e-9
-        assert abs(x["consumption_charge_aed"] - x["cooling_heat_kwh"] / 3.517 * (0.568 + 0.065) * 1.05) < 1e-9
+        assert abs(x["consumption_charge_aed"] - x["cooling_heat_kwh"] / 3.517 * (0.568 + 0.061) * 1.05) < 1e-9
+        assert abs(x["meter_charge_aed"] - 30 * 1.05) < 1e-9
+        assert abs(x["cooling_cost_aed"] - x["capacity_charge_aed"] - x["consumption_charge_aed"] - 31.5) < 1e-9
     free = m.estimate(system="district", capacity_paid_by_resident=False)
     assert all(x["capacity_charge_aed"] == 0 for x in free["months"])
+
+
+def test_no_case_is_priced_above_the_regulators_caps():
+    # release 1.0.0 had a surcharge of 0.083 in the high case, above the cap of 0.075
+    d = m.T["district_cooling"]
+    cap, tariff = d["regulator_caps"], d["published_tariff"]
+    for name, s in m.A["scenarios"].items():
+        assert s["fuel_surcharge_per_rth"] <= cap["fuel_surcharge_aed_per_ton_hour"], name
+        assert (tariff["consumption_aed_per_ton_hour"] + s["fuel_surcharge_per_rth"]
+                <= cap["consumption_with_surcharge_aed_per_ton_hour"] + 1e-9), name
+        assert s["meter_charge_aed_per_month"] <= cap["billing_services_aed_per_month"], name
+
+
+def test_contracted_tons_are_a_range_not_the_models_own_peak():
+    for home, h in m.A["homes"].items():
+        low, high = h["contracted_tons_range"]
+        r = {k: m.estimate(home=home, system="district", scenario=k) for k in ("low", "central", "high")}
+        assert abs(r["low"]["contracted_tons"] - r["low"]["capacity_tons"]) < 1e-9
+        assert (r["central"]["contracted_tons"], r["high"]["contracted_tons"]) == (low, high)
+        assert r["central"]["capacity_tons"] < low < high, home
+    assert m.estimate(system="district", contracted_tons=2.4)["contracted_tons"] == 2.4
+
+
+def test_people_give_off_moisture():
+    empty = dict(m.A["homes"]["flat_1br"], people=0)
+    with_people, without = m.estimate()["months"][7], m.estimate(home=empty)["months"][7]
+    # two people, 45 W, 60% of the time, all 744 hours of August
+    assert abs(with_people["latent_heat_kwh"] - without["latent_heat_kwh"] - 2 * 45 * 0.6 * 744 / 1000) < 1e-6
+
+
+def test_coast_is_corrected_to_the_airport_station():
+    # 1.386 °C low by day and 0.350 by night (dubai-climate): the mean goes back on, at the coastal point only
+    assert {k: v["station_offset_c"] for k, v in m.A["points"].items()} == {
+        "coast": round((1.386 + 0.350) / 2, 2), "coast_west": 0.0, "suburbs": 0.0, "inland": 0.0}
+    raw = m.estimate(outdoor_offset_c=-0.87)["year"]["cooling_kwh"]
+    assert raw < m.estimate()["year"]["cooling_kwh"]
+
+
+def test_against_dewa_is_a_weighted_average():
+    f = json.load(open(os.path.join(ROOT, "data", "facts.json"), encoding="utf-8"))
+    a, k = f["against_dewa_average"], f["homes_current_rules_24c"]
+    kwh = lambda h: k[h]["central"]["total_kwh_year"]
+    flats, houses = 542604, 120545 + 5979
+    middle = (flats * kwh("flat_1br") + houses * (kwh("townhouse_3br") + kwh("villa_4br")) / 2) / (flats + houses)
+    assert abs(a["central"]["middle"]["kwh"] - middle) <= 1
+    assert abs(a["central"]["middle"]["against_dewa"] - (middle / 19188 - 1)) < 1e-3
+
+
+def test_texts_quote_the_built_figures():
+    """The texts are written by hand; the figures in them must be those of data/facts.json."""
+    f = json.load(open(os.path.join(ROOT, "data", "facts.json"), encoding="utf-8"))
+    n = lambda x: "{:,}".format(x)
+    r, d, w = f["reference"], f["district_cooling_reference"], f["against_dewa_average"]
+    gap = "%.0f%% below" % (-100 * w["central"]["middle"]["against_dewa"])
+    main = ["AED " + n(r["cooling_cost_year_aed"]), n(r["cooling_cost_year_aed_low"]) + " to " + n(r["cooling_cost_year_aed_high"]),
+            "AED %d in August" % r["bill_august_aed"], "AED %d in January" % r["bill_january_aed"], gap]
+    district = ["AED " + n(d["total_aed_year"]), n(d["total_aed_year_low"]) + " to " + n(d["total_aed_year_high"])]
+    table = [n(v["central"]["cooling_kwh_year"]) + " (" + n(v["low"]["cooling_kwh_year"]) for v in f["homes_current_rules_24c"].values()]
+    table += [n(v) for v in f["thermostat_cost_year_aed"].values()] + [n(v) for v in d["by_contracted_tons"].values()]
+    for path, wanted in (("README.md", main + district + table), ("llms.txt", main + district),
+                         (os.path.join(".github", "editions", "dubai-cooling-costs", "card.md"), main)):
+        text = " ".join(open(os.path.join(ROOT, path), encoding="utf-8").read().replace("\n>", "\n").split())
+        for x in wanted:
+            assert x in text, (path, x)
+    for old in ("3,222", "4,410", "1,343"):
+        assert old not in open(os.path.join(ROOT, "README.md"), encoding="utf-8").read(), old
+
+
+def test_version_is_the_same_everywhere():
+    v = m.__version__
+    for path, mark in (("CITATION.cff", 'version: "%s"'), (".zenodo.json", '"version": "%s"'), ("CHANGELOG.md", "## %s\n"),
+                       ("python/pyproject.toml", 'version = "%s"'), ("docs/index.html", '"softwareVersion":"%s"'),
+                       (".github/editions/dubai-cooling-costs/notebook.py", 'RELEASE = "v%s"')):
+        assert mark % v in open(os.path.join(ROOT, path), encoding="utf-8").read(), path
+
+
+def test_every_published_column_is_described():
+    import glob
+    folder = os.path.join(ROOT, ".github", "editions", "dubai-cooling-costs")
+    columns = json.load(open(os.path.join(folder, "columns.json"), encoding="utf-8"))
+    for pattern in json.load(open(os.path.join(folder, "edition.json"), encoding="utf-8"))["files"]:
+        for path in glob.glob(os.path.join(ROOT, pattern)):
+            if path.endswith(".csv"):
+                head = next(csv.reader(open(path, encoding="utf-8")))
+                assert not set(head) - set(columns[os.path.basename(path)]["columns"]), path
+
+
+def test_page_in_both_languages():
+    import re
+    texts = json.load(open(os.path.join(ROOT, "scripts", "page", "text.json"), encoding="utf-8"))
+    assert set(texts["en"]) == set(texts["ar"])
+    for k, v in texts["en"].items():
+        if isinstance(v, str):
+            assert sorted(set(re.findall(r"\{\w+\}", v))) == sorted(set(re.findall(r"\{\w+\}", texts["ar"][k]))), k
+    for path, lang in (("docs/index.html", "en"), ("docs/ar/index.html", "ar")):
+        html = open(os.path.join(ROOT, path), encoding="utf-8").read()
+        assert '<html lang="%s"' % lang in html and "<title>%s</title>" % texts[lang]["title"] in html
+        assert 'property="og:image"' in html and '"inLanguage":"%s"' % lang in html
+
+
+def test_tariff_check_tells_changed_from_unread():
+    import contextlib
+    import datetime
+    import io
+    import tempfile
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import check_tariff
+    d = m.T["dewa"]
+    rules = [{"id": d[k]["rule"], "value": d[k]["value"], "effective_to": None}
+             for k in ("electricity_slabs", "fuel_surcharge_aed_per_kwh", "vat")]
+    read = datetime.date.fromisoformat(m.T["district_cooling"]["checked"])
+
+    def run(rules, days=10):
+        with tempfile.TemporaryDirectory() as folder, contextlib.redirect_stdout(io.StringIO()) as out:
+            if rules is not None:
+                os.mkdir(os.path.join(folder, "rules"))
+                with open(os.path.join(folder, "rules", "electricity.json"), "w", encoding="utf-8") as f:
+                    json.dump({"rules": rules}, f)
+            return check_tariff.main(["--rules", folder], read + datetime.timedelta(days=days)), out.getvalue()
+
+    assert run(rules)[0] == 0
+    code, text = run([dict(rules[0]), dict(rules[1], value=0.07), dict(rules[2])])
+    assert code == 1 and "0.07" in text
+    assert run(None)[0] == 2 and "NOT COMPARED" in run(None)[1]
+    assert run(rules, days=200)[0] == 2 and "DUE BY HAND" in run(rules, days=200)[1]
 
 
 def test_tables_are_complete():
