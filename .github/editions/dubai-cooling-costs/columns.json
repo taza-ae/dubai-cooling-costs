@@ -1,0 +1,45 @@
+{
+ "model_annual.csv": {
+  "description": "Yearly cooling energy and cost from the model: one row per home, envelope, thermostat setting and case.",
+  "columns": {
+   "home": "studio, flat_1br, flat_2br, townhouse_3br or villa_4br",
+   "envelope": "current_rules, earlier_insulated or uninsulated",
+   "thermostat_c": "Thermostat setting, \u00b0C",
+   "case": "low (careful home), central (typical) or high (leaky, hot home)",
+   "cooling_heat_kwh": "Heat the air conditioner removes, sensible and latent, kWh",
+   "cooling_kwh": "Electricity used for cooling, kWh",
+   "other_kwh": "The home's other electricity, kWh",
+   "cooling_cost_aed": "DEWA bill with cooling minus the bill without it, AED",
+   "bill_aed": "Electricity bill with fuel surcharge and VAT, AED",
+   "cooling_share_of_kwh": "Cooling as a share of the electricity",
+   "cooling_share_of_cost": "Cooling as a share of the bill",
+   "capacity_tons": "Rough cooling capacity the home needs, tons of refrigeration"
+  }
+ },
+ "model_monthly.csv": {
+  "description": "The same by month.",
+  "columns": {
+   "home": "studio, flat_1br, flat_2br, townhouse_3br or villa_4br",
+   "envelope": "current_rules, earlier_insulated or uninsulated",
+   "thermostat_c": "Thermostat setting, \u00b0C",
+   "case": "low (careful home), central (typical) or high (leaky, hot home)",
+   "month": "Month, 1 to 12",
+   "cooling_heat_kwh": "Heat the air conditioner removes, sensible and latent, kWh",
+   "cooling_kwh": "Electricity used for cooling, kWh",
+   "other_kwh": "The home's other electricity, kWh",
+   "cooling_cost_aed": "DEWA bill with cooling minus the bill without it, AED",
+   "bill_aed": "Electricity bill with fuel surcharge and VAT, AED"
+  }
+ },
+ "degree_hours.csv": {
+  "description": "Cooling degree hours and hours above each base temperature, by point, period and month, from hourly ERA5.",
+  "columns": {
+   "point": "coast, mid or inland",
+   "period": "Years averaged, e.g. 2016-2025",
+   "month": "Month, 1 to 12",
+   "base_c": "Base temperature, \u00b0C",
+   "degree_hours": "Mean sum over the month's hours of degrees above the base",
+   "hours_above": "Mean number of hours above the base"
+  }
+ }
+}

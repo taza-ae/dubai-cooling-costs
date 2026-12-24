@@ -1,0 +1,86 @@
+{
+  "name": "dubai-cooling-costs",
+  "github": "taza-ae/dubai-cooling-costs",
+  "doi": "",
+  "title": "Dubai Cooling Costs by Month: an Open Model",
+  "subtitle": "What air conditioning adds to a Dubai electricity bill, with ranges",
+  "pretty_name": "Dubai cooling costs",
+  "licence": {
+    "hf": {
+      "license": "cc-by-4.0"
+    },
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "data/model_annual.csv",
+    "data/model_monthly.csv",
+    "data/degree_hours.csv",
+    "data/moisture_hours.csv",
+    "data/solar_by_month.csv",
+    "data/assumptions.json",
+    "data/tariffs.json",
+    "data/official/*.csv",
+    "METHOD.md",
+    "DATA.md",
+    "SOURCES.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "kaggle_exclude": [],
+  "hf_images": [],
+  "cover": [
+    ".github/social-preview.png",
+    ".github/social-preview.jpg",
+    "img/cover.webp"
+  ],
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "energy",
+    "air-conditioning",
+    "cooling-degree-hours",
+    "electricity",
+    "climate",
+    "housing",
+    "cost-of-living",
+    "open-data",
+    "tabular"
+  ],
+  "hf_size": "1K<n<10K",
+  "hf_configs": [
+    {
+      "config_name": "annual",
+      "data_files": "data/model_annual.csv",
+      "default": true
+    },
+    {
+      "config_name": "monthly",
+      "data_files": "data/model_monthly.csv"
+    },
+    {
+      "config_name": "degree_hours",
+      "data_files": "data/degree_hours.csv"
+    }
+  ],
+  "kaggle_keywords": [
+    "energy",
+    "electricity",
+    "weather and climate",
+    "housing",
+    "tabular",
+    "middle east"
+  ],
+  "notebook_title": "Dubai cooling costs: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-cooling-costs",
+  "notebook_tags": [
+    "energy",
+    "climate",
+    "housing",
+    "beginner",
+    "pandas"
+  ]
+}
