@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai cooling cost calculator · Taza</title>
+<meta name="description" content="What air conditioning adds to a Dubai home's electricity bill, month by month: a transparent model built on hourly temperature history and the official DEWA slab tariff. By Taza, taza.ae.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-cooling-costs/">
+<style>
+:root{--ink:#0f2742;--sub:#4a6178;--bg:#f5f8fa;--card:#fff;--line:#d9e2ea;--cool:#1c8fb8;--rest:#b9c8d6;--accent:#0b4a68;--chip:#e6f3f7;--warn:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--ink:#e8eef4;--sub:#a3b4c4;--bg:#0d1b2a;--card:#132639;--line:#24384d;--cool:#4fbfe6;--rest:#43586c;--accent:#7fd0ea;--chip:#15313f;--warn:#e8c26a}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:1000px;margin:0 auto;padding:18px 14px 40px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header a{color:var(--accent);font-weight:700;text-decoration:none}
+.hero{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;object-position:50% 46%;border-radius:14px;margin:.8rem 0 0;border:1px solid var(--line);background:var(--chip)}
+@media (min-width:900px){.hero{aspect-ratio:16/4;object-position:50% 24%}}
+@media (prefers-color-scheme:dark){.hero{filter:brightness(.86)}}
+.err{color:var(--warn,#a4541f);font-size:.85rem;margin:.3rem 0 0}
+input[aria-invalid=true]{border-color:var(--warn,#a4541f)}
+h1{font-size:1.5rem;line-height:1.2;margin:.7rem 0 .3rem}
+h2{font-size:1.05rem;margin:0 0 .4rem}
+.lead{color:var(--sub);margin:0 0 1rem}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:14px}
+@media (max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
+.card+.card{margin-top:14px}
+.inputs{align-self:start}
+label,.lab{display:block;font-size:.9rem;color:var(--sub);margin:.7rem 0 .2rem}
+select,input[type=number]{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:inherit}
+input[type=range]{width:100%;accent-color:var(--accent);margin:.2rem 0}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.seg button{flex:1;padding:8px 6px;border:0;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;min-height:40px}
+.seg button.on{background:var(--accent);color:var(--card);font-weight:700}
+.seg button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--cool);outline-offset:2px}
+.tval{display:flex;justify-content:space-between;align-items:baseline}
+.tval strong{font-size:1.3rem;color:var(--ink)}
+details{margin-top:.9rem}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+.big{font-size:2.1rem;font-weight:800;letter-spacing:-.02em;margin:.1rem 0 0;line-height:1.15}
+.range{color:var(--sub);margin:0 0 .5rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:.7rem 0}
+.two div{background:var(--bg);border-radius:10px;padding:10px;min-width:0}
+.two strong{display:block;font-size:1.25rem}
+.two span{font-size:.86rem;color:var(--sub)}
+.muted{color:var(--sub);font-size:.88rem}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.88rem;color:var(--sub);margin:.3rem 0}
+.legend b{display:inline-block;width:11px;height:11px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.legend i{display:inline-block;width:2px;height:12px;background:var(--ink);margin-inline-end:7px;vertical-align:-2px}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--sub);font-size:11px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:.4rem}
+td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:start}
+td.n,th.n{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--sub);font-size:.82rem;vertical-align:bottom}
+th.n{white-space:normal}
+tfoot td{font-weight:700;border-bottom:0}
+.note{background:var(--chip);border-radius:10px;padding:10px 12px;font-size:.9rem;margin-top:.8rem}
+.note p{margin:.2rem 0}
+ul.as{margin:.3rem 0;padding-inline-start:1.1rem;font-size:.9rem;color:var(--sub)}
+ul.as li{margin:.25rem 0}
+footer{margin-top:22px;color:var(--sub);font-size:.88rem}
+footer a,.note a,.muted a{color:var(--accent)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://taza.ae/" aria-label="taza.ae">taza.ae</a>
+  <nav class="seg" aria-label="Language"><button id="l-en" class="on" type="button" lang="en">English</button><button id="l-ar" type="button" lang="ar">العربية</button></nav>
+</header>
+<img class="hero" src="room.webp" width="1100" height="840" alt="" data-alt="heroalt">
+<h1 data-t="h1">What air conditioning adds to a Dubai electricity bill</h1>
+<p class="lead" data-t="lead">A model, not a meter reading: hourly temperature history, a simple heat balance of the home and the official DEWA slab tariff. Every assumption is listed below and in the repository.</p>
+
+<div class="grid">
+  <form class="card inputs" id="f" onsubmit="return false">
+    <label for="home" data-t="home">Home</label>
+    <select id="home"></select>
+    <label for="envelope" data-t="envelope">How it is built</label>
+    <select id="envelope"></select>
+    <div class="lab tval"><label for="thermostat" data-t="thermostat" style="margin:0">Thermostat</label><strong id="tshow">24 °C</strong></div>
+    <input id="thermostat" type="range" min="20" max="27" step="0.5" value="24">
+    <span class="lab" data-t="system">Cooling comes from</span>
+    <div class="seg" id="system"><button type="button" data-v="own" class="on" data-t="own">Own AC units</button><button type="button" data-v="district" data-t="district">District cooling</button></div>
+    <div id="capbox" hidden>
+      <span class="lab" data-t="cap">Yearly capacity charge is paid by</span>
+      <div class="seg" id="cap"><button type="button" data-v="me" class="on" data-t="capme">Me</button><button type="button" data-v="owner" data-t="capowner">The owner</button></div>
+      <label for="tons" data-t="tons">Contracted capacity in tons, from your cooling agreement</label>
+      <input id="tons" type="number" inputmode="decimal" min="0.1" max="60" step="0.1">
+      <p class="err" id="tonserr" data-t="tonserr" hidden></p>
+    </div>
+    <details>
+      <summary data-t="more">More settings</summary>
+      <label for="point" data-t="point">Part of the city</label>
+      <select id="point"></select>
+      <label for="orientation" data-t="orientation">Windows face</label>
+      <select id="orientation"></select>
+      <label for="other" data-t="other">Electricity for everything else, kWh a month</label>
+      <input id="other" type="number" inputmode="numeric" min="0" max="5000" step="10">
+      <p class="err" id="othererr" data-t="othererr" hidden></p>
+      <label for="period" data-t="period">Weather of the years</label>
+      <select id="period"></select>
+    </details>
+  </form>
+
+  <div>
+    <section class="card" aria-live="polite">
+      <h2 data-t="yearh">Cooling over a year</h2>
+      <p class="big" id="year"></p>
+      <p class="range" id="yearrange"></p>
+      <div class="two">
+        <div><span data-t="aug">Electricity bill in August</span><strong id="augbill"></strong><span id="augcool"></span></div>
+        <div><span data-t="jan">Electricity bill in January</span><strong id="janbill"></strong><span id="jancool"></span></div>
+      </div>
+      <div class="legend"><span><b style="background:var(--cool)"></b><span data-t="lcool">Cooling</span></span><span><b style="background:var(--rest)"></b><span data-t="lrest">Everything else</span></span><span><i></i><span data-t="lrange">Careful home to leaky, hot home</span></span></div>
+      <div id="chart" role="img"></div>
+      <p class="muted" id="degree"></p>
+      <div class="note" id="dcnote" hidden></div>
+    </section>
+
+    <section class="card">
+      <h2 data-t="tableh">Month by month</h2>
+      <table>
+        <thead><tr><th data-t="cmonth">Month</th><th class="n" data-t="ckwh">Cooling, kWh</th><th class="n" data-t="ccool">Cooling, AED</th><th class="n" data-t="cbill">Electricity bill, AED</th></tr></thead>
+        <tbody id="rows"></tbody>
+        <tfoot><tr><td data-t="total">Year</td><td class="n" id="tk"></td><td class="n" id="tc"></td><td class="n" id="tb"></td></tr></tfoot>
+      </table>
+      <p class="muted" data-t="billnote">The bill is electricity only, with the fuel surcharge and 5% VAT. Water, sewerage, the housing fee and the meter charge are on the same DEWA bill and are not shown here.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-t="ash">What this assumes</h2>
+      <ul class="as" id="as"></ul>
+      <p class="muted" data-t="aslink">The method, every constant and the comparison with official statistics are in the <a href="https://github.com/taza-ae/dubai-cooling-costs">repository</a>. For water, sewerage and the housing fee see <a href="https://github.com/taza-ae/dubai-home-running-costs">dubai-home-running-costs</a>.</p>
+    </section>
+  </div>
+</div>
+
+<footer>
+  <p data-t="foot">Made by <a href="https://taza.ae/">Taza</a>, a free map of Dubai homes with what they sell and rent for. The tariff is DEWA's, checked on <span id="checked"></span>. This page sends nothing anywhere: the sums run in your browser.</p>
+</footer>
+</div>
+<script src="data.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
