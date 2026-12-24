@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect width="880" height="480" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#0f2742">What cooling adds to the electricity bill, month by month</text>
+<text x="24" y="56" font-size="13" fill="#4a6178">Model for Dubai, thermostat at 24 °C, built to the current rules, DEWA slab tariff with fuel surcharge and VAT. AED a month.</text>
+<text x="62" y="120" font-size="14" font-weight="700" fill="#0f2742">One-bedroom flat, 70 m²</text>
+<line x1="62" x2="428" y1="398.0" y2="398.0" stroke="#d9e2ea"/>
+<text x="56" y="402.0" font-size="11.5" text-anchor="end" fill="#4a6178">0</text>
+<line x1="62" x2="428" y1="345.6" y2="345.6" stroke="#d9e2ea"/>
+<text x="56" y="349.6" font-size="11.5" text-anchor="end" fill="#4a6178">100</text>
+<line x1="62" x2="428" y1="293.2" y2="293.2" stroke="#d9e2ea"/>
+<text x="56" y="297.2" font-size="11.5" text-anchor="end" fill="#4a6178">200</text>
+<line x1="62" x2="428" y1="240.8" y2="240.8" stroke="#d9e2ea"/>
+<text x="56" y="244.8" font-size="11.5" text-anchor="end" fill="#4a6178">300</text>
+<line x1="62" x2="428" y1="188.4" y2="188.4" stroke="#d9e2ea"/>
+<text x="56" y="192.4" font-size="11.5" text-anchor="end" fill="#4a6178">400</text>
+<line x1="62" x2="428" y1="136.0" y2="136.0" stroke="#d9e2ea"/>
+<text x="56" y="140.0" font-size="11.5" text-anchor="end" fill="#4a6178">500</text>
+<rect x="66.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="66.9" y="342.9" width="20.7" height="9.4" rx="2" fill="#1c8fb8"/>
+<path d="M77.2 311.5V355.4M73.2 311.5h8M73.2 355.4h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="77.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Jan</text>
+<rect x="97.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="97.4" y="339.9" width="20.7" height="12.4" rx="2" fill="#1c8fb8"/>
+<path d="M107.8 305.9V354.0M103.8 305.9h8M103.8 354.0h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="107.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Feb</text>
+<rect x="127.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="127.9" y="323.5" width="20.7" height="28.8" rx="2" fill="#1c8fb8"/>
+<path d="M138.2 279.9V344.0M134.2 279.9h8M134.2 344.0h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="138.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Mar</text>
+<rect x="158.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="158.4" y="304.5" width="20.7" height="47.8" rx="2" fill="#1c8fb8"/>
+<path d="M168.8 254.5V331.2M164.8 254.5h8M164.8 331.2h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="168.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Apr</text>
+<rect x="188.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="188.9" y="280.9" width="20.7" height="71.4" rx="2" fill="#1c8fb8"/>
+<path d="M199.2 213.0V316.8M195.2 213.0h8M195.2 316.8h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="199.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">May</text>
+<rect x="219.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="219.4" y="262.9" width="20.7" height="89.4" rx="2" fill="#1c8fb8"/>
+<path d="M229.8 177.4V307.0M225.8 177.4h8M225.8 307.0h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="229.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Jun</text>
+<rect x="249.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="249.9" y="250.9" width="20.7" height="101.4" rx="2" fill="#1c8fb8"/>
+<path d="M260.2 153.6V300.4M256.2 153.6h8M256.2 300.4h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="260.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Jul</text>
+<rect x="280.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="280.4" y="252.1" width="20.7" height="100.3" rx="2" fill="#1c8fb8"/>
+<path d="M290.8 155.9V301.0M286.8 155.9h8M286.8 301.0h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="290.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Aug</text>
+<rect x="310.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="310.9" y="263.0" width="20.7" height="89.4" rx="2" fill="#1c8fb8"/>
+<path d="M321.2 176.6V307.3M317.2 176.6h8M317.2 307.3h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="321.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Sep</text>
+<rect x="341.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="341.4" y="278.4" width="20.7" height="73.9" rx="2" fill="#1c8fb8"/>
+<path d="M351.8 206.4V316.0M347.8 206.4h8M347.8 316.0h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="351.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Oct</text>
+<rect x="371.9" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="371.9" y="306.9" width="20.7" height="45.4" rx="2" fill="#1c8fb8"/>
+<path d="M382.2 257.4V333.2M378.2 257.4h8M378.2 333.2h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="382.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Nov</text>
+<rect x="402.4" y="353.3" width="20.7" height="44.7" rx="2" fill="#b9c8d6"/>
+<rect x="402.4" y="330.3" width="20.7" height="22.0" rx="2" fill="#1c8fb8"/>
+<path d="M412.8 291.8V348.1M408.8 291.8h8M408.8 348.1h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="412.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Dec</text>
+<text x="62" y="438" font-size="12" fill="#0f2742">August 279, January 105, cooling 1,343 a year</text>
+<text x="492" y="120" font-size="14" font-weight="700" fill="#0f2742">Four-bedroom villa, 350 m²</text>
+<line x1="492" x2="858" y1="398.0" y2="398.0" stroke="#d9e2ea"/>
+<text x="486" y="402.0" font-size="11.5" text-anchor="end" fill="#4a6178">0</text>
+<line x1="492" x2="858" y1="332.5" y2="332.5" stroke="#d9e2ea"/>
+<text x="486" y="336.5" font-size="11.5" text-anchor="end" fill="#4a6178">1,000</text>
+<line x1="492" x2="858" y1="267.0" y2="267.0" stroke="#d9e2ea"/>
+<text x="486" y="271.0" font-size="11.5" text-anchor="end" fill="#4a6178">2,000</text>
+<line x1="492" x2="858" y1="201.5" y2="201.5" stroke="#d9e2ea"/>
+<text x="486" y="205.5" font-size="11.5" text-anchor="end" fill="#4a6178">3,000</text>
+<line x1="492" x2="858" y1="136.0" y2="136.0" stroke="#d9e2ea"/>
+<text x="486" y="140.0" font-size="11.5" text-anchor="end" fill="#4a6178">4,000</text>
+<rect x="496.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="496.9" y="371.7" width="20.7" height="5.3" rx="2" fill="#1c8fb8"/>
+<path d="M507.2 353.9V378.1M503.2 353.9h8M503.2 378.1h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="507.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Jan</text>
+<rect x="527.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="527.4" y="369.6" width="20.7" height="7.5" rx="2" fill="#1c8fb8"/>
+<path d="M537.8 349.0V377.1M533.8 349.0h8M533.8 377.1h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="537.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Feb</text>
+<rect x="557.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="557.9" y="357.9" width="20.7" height="19.1" rx="2" fill="#1c8fb8"/>
+<path d="M568.2 326.3V369.8M564.2 326.3h8M564.2 369.8h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="568.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Mar</text>
+<rect x="588.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="588.4" y="340.6" width="20.7" height="36.5" rx="2" fill="#1c8fb8"/>
+<path d="M598.8 300.8V359.6M594.8 300.8h8M594.8 359.6h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="598.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Apr</text>
+<rect x="618.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="618.9" y="318.1" width="20.7" height="59.0" rx="2" fill="#1c8fb8"/>
+<path d="M629.2 258.0V345.4M625.2 258.0h8M625.2 345.4h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="629.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">May</text>
+<rect x="649.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="649.4" y="300.3" width="20.7" height="76.8" rx="2" fill="#1c8fb8"/>
+<path d="M659.8 217.5V335.7M655.8 217.5h8M655.8 335.7h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="659.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Jun</text>
+<rect x="679.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="679.9" y="287.9" width="20.7" height="89.2" rx="2" fill="#1c8fb8"/>
+<path d="M690.2 190.3V329.2M686.2 190.3h8M686.2 329.2h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="690.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Jul</text>
+<rect x="710.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="710.4" y="289.0" width="20.7" height="88.0" rx="2" fill="#1c8fb8"/>
+<path d="M720.8 192.9V329.8M716.8 192.9h8M716.8 329.8h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="720.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Aug</text>
+<rect x="740.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="740.9" y="301.3" width="20.7" height="75.8" rx="2" fill="#1c8fb8"/>
+<path d="M751.2 218.1V336.6M747.2 218.1h8M747.2 336.6h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="751.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Sep</text>
+<rect x="771.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="771.4" y="317.5" width="20.7" height="59.6" rx="2" fill="#1c8fb8"/>
+<path d="M781.8 253.6V345.9M777.8 253.6h8M777.8 345.9h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="781.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Oct</text>
+<rect x="801.9" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="801.9" y="344.1" width="20.7" height="32.9" rx="2" fill="#1c8fb8"/>
+<path d="M812.2 305.9V362.0M808.2 305.9h8M808.2 362.0h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="812.2" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Nov</text>
+<rect x="832.4" y="378.1" width="20.7" height="19.9" rx="2" fill="#b9c8d6"/>
+<rect x="832.4" y="363.4" width="20.7" height="13.6" rx="2" fill="#1c8fb8"/>
+<path d="M842.8 337.6V373.2M838.8 337.6h8M838.8 373.2h8" stroke="#0f2742" stroke-width="1.4" fill="none"/>
+<text x="842.8" y="415" font-size="11" text-anchor="middle" fill="#4a6178">Dec</text>
+<text x="492" y="438" font-size="12" fill="#0f2742">August 1,663, January 401, cooling 8,782 a year</text>
+<rect x="24" y="76" width="11" height="11" rx="2" fill="#1c8fb8"/><text x="41" y="86" font-size="12" fill="#4a6178">Cooling</text>
+<rect x="104" y="76" width="11" height="11" rx="2" fill="#b9c8d6"/><text x="121" y="86" font-size="12" fill="#4a6178">Everything else</text>
+<path d="M239 75v13m-4 -13h8m-8 13h8" stroke="#0f2742" stroke-width="1.4"/><text x="250" y="86" font-size="12" fill="#4a6178">Careful home to leaky, hot home</text>
+<text x="24" y="466" font-size="11.5" fill="#4a6178">Source: Taza (https://taza.ae), dubai-cooling-costs. A model, not metered bills.</text>
+<text x="856" y="466" font-size="11.5" font-weight="700" text-anchor="end" fill="#0f2742">taza.ae</text>
+</svg>
