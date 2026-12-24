@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة تكلفة التكييف في دبي: المكيّفات وتبريد المناطق شهراً بشهر · Taza</title>
+<meta name="description" content="كم يضيف التكييف إلى فاتورة كهرباء ديوا في دبي شهراً بشهر، وكم يكلّف تبريد المناطق للمنزل نفسه: الاستهلاك والأطنان المتعاقد عليها والعدّاد. نموذج مفتوح من إعداد Taza.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-cooling-costs/ar/">
+<link rel="alternate" hreflang="en" href="https://taza-ae.github.io/dubai-cooling-costs/">
+<link rel="alternate" hreflang="ar" href="https://taza-ae.github.io/dubai-cooling-costs/ar/">
+<link rel="alternate" hreflang="x-default" href="https://taza-ae.github.io/dubai-cooling-costs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Taza">
+<meta property="og:title" content="حاسبة تكلفة التكييف في دبي: المكيّفات وتبريد المناطق شهراً بشهر · Taza">
+<meta property="og:description" content="كم يضيف التكييف إلى فاتورة كهرباء ديوا في دبي شهراً بشهر، وكم يكلّف تبريد المناطق للمنزل نفسه: الاستهلاك والأطنان المتعاقد عليها والعدّاد. نموذج مفتوح من إعداد Taza.">
+<meta property="og:url" content="https://taza-ae.github.io/dubai-cooling-costs/ar/">
+<meta property="og:image" content="https://taza-ae.github.io/dubai-cooling-costs/social.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:locale" content="ar_AE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b4a68'/%3E%3Cpath d='M16 6v20M7.3 11l17.4 10M7.3 21l17.4-10' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"كم يضيف التكييف إلى فاتورة الكهرباء في دبي","url":"https://taza-ae.github.io/dubai-cooling-costs/ar/","description":"كم يضيف التكييف إلى فاتورة كهرباء ديوا في دبي شهراً بشهر، وكم يكلّف تبريد المناطق للمنزل نفسه: الاستهلاك والأطنان المتعاقد عليها والعدّاد. نموذج مفتوح من إعداد Taza.","inLanguage":"ar","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"softwareVersion":"1.1.0","image":"https://taza-ae.github.io/dubai-cooling-costs/social.jpg","isBasedOn":"https://github.com/taza-ae/dubai-cooling-costs","license":"https://creativecommons.org/licenses/by/4.0/","offers":{"@type":"Offer","price":"0","priceCurrency":"AED"},"creator":{"@type":"Organization","name":"Taza","url":"https://taza.ae/"}}</script>
+<link rel="stylesheet" href="../page.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://taza.ae/" aria-label="taza.ae">taza.ae</a>
+  <nav aria-label="اللغة"><a class="lang" id="other-lang" href="../" hreflang="en" lang="en">English</a></nav>
+</header>
+<img class="hero" src="../room.webp" width="1100" height="964" alt="مجسّم لغرفة معيشة: شمس العصر عبر النافذة ومكيّف على الجدار">
+<h1>كم يضيف التكييف إلى فاتورة الكهرباء في دبي</h1>
+<p class="lead">هذا نموذج حسابي وليس قراءة عدّاد: سجل درجات الحرارة لكل ساعة، وميزان حراري مبسّط للمنزل، وتعرفة الشرائح الرسمية لهيئة كهرباء ومياه دبي. كل الافتراضات مذكورة أدناه وفي المستودع.</p>
+
+<div class="grid">
+  <form class="card inputs" id="f" onsubmit="return false">
+    <label for="home">المنزل</label>
+    <select id="home"></select>
+    <label for="envelope">طريقة البناء</label>
+    <select id="envelope"></select>
+    <div class="lab tval"><label for="thermostat" style="margin:0">درجة التكييف</label><strong id="tshow">24 °C</strong></div>
+    <input id="thermostat" type="range" min="20" max="27" step="0.5" value="24">
+    <span class="lab">مصدر التبريد</span>
+    <div class="seg" id="system"><button type="button" data-v="own" class="on">مكيّفات خاصة</button><button type="button" data-v="district">تبريد المناطق</button></div>
+    <div id="capbox" hidden>
+      <span class="lab">رسم السعة السنوي يدفعه</span>
+      <div class="seg" id="cap"><button type="button" data-v="me" class="on">أنا</button><button type="button" data-v="owner">المالك</button></div>
+      <label for="tons">السعة المتعاقد عليها بالطن، من اتفاقية التبريد</label>
+      <input id="tons" type="number" inputmode="decimal" min="0.1" max="60" step="0.1">
+      <p class="hint" id="tonshint"></p>
+      <p class="err" id="tonserr" hidden>أدخل رقماً بين 0.1 و60 طناً. إلى ذلك الحين يُستخدم الرقم المعتاد.</p>
+    </div>
+    <details>
+      <summary>إعدادات أخرى</summary>
+      <label for="point">المنطقة من المدينة</label>
+      <select id="point"></select>
+      <label for="orientation">اتجاه النوافذ</label>
+      <select id="orientation"></select>
+      <label for="other">كهرباء كل ما عدا التكييف، كيلوواط ساعة في الشهر</label>
+      <input id="other" type="number" inputmode="numeric" min="0" max="5000" step="10">
+      <p class="err" id="othererr" hidden>أدخل رقماً بين 0 و5000 ك.و.س في الشهر. إلى ذلك الحين يُستخدم الرقم المعتاد للمنزل.</p>
+      <label for="period">طقس السنوات</label>
+      <select id="period"></select>
+    </details>
+  </form>
+
+  <div>
+    <section class="card" aria-live="polite">
+      <h2>التكييف خلال سنة</h2>
+      <p class="big" id="year"></p>
+      <p class="range" id="yearrange"></p>
+      <p class="muted low" id="low">التقدير منخفض على الأرجح. عند ترجيح المنازل بحسب عدد الشقق والفلل في المدينة، يقل استهلاك منازل النموذج في الحالة النموذجية بنسبة 36% عن متوسط الحساب السكني لدى الهيئة. المنزل الأقدم أو الأكبر أو المبرّد ليلاً ونهاراً أقرب إلى الرقم الأعلى.</p>
+      <div class="two">
+        <div><span>فاتورة الكهرباء في أغسطس</span><strong id="augbill"></strong><span id="augcool"></span></div>
+        <div><span>فاتورة الكهرباء في يناير</span><strong id="janbill"></strong><span id="jancool"></span></div>
+      </div>
+      <div class="legend"><span><b style="background:var(--cool)"></b><span>التكييف</span></span><span><b style="background:var(--rest)"></b><span>كل ما عداه</span></span><span><i></i><span>من منزل مقتصد إلى منزل حار كثير التسرّب</span></span></div>
+      <div id="chart" role="img"></div>
+      <p class="muted" id="degree"></p>
+      <div class="note" id="dcnote" hidden></div>
+    </section>
+
+    <section class="card">
+      <h2>شهراً بشهر</h2>
+      <table>
+        <thead><tr><th>الشهر</th><th class="n">التكييف، ك.و.س</th><th class="n">التكييف، درهم</th><th class="n">فاتورة الكهرباء، درهم</th></tr></thead>
+        <tbody id="rows"></tbody>
+        <tfoot><tr><td>السنة</td><td class="n" id="tk"></td><td class="n" id="tc"></td><td class="n" id="tb"></td></tr></tfoot>
+      </table>
+      <p class="muted">الفاتورة للكهرباء فقط مع رسم الوقود وضريبة القيمة المضافة 5%. المياه والصرف الصحي ورسم السكن ورسم العدّاد تظهر في فاتورة الهيئة نفسها وليست محسوبة هنا.</p>
+    </section>
+
+    <section class="card">
+      <h2>افتراضات الحساب</h2>
+      <ul class="as" id="as"></ul>
+      <p class="muted">الطريقة وكل الثوابت والمقارنة مع الإحصاءات الرسمية في <a href="https://github.com/taza-ae/dubai-cooling-costs">المستودع</a>. للمياه والصرف الصحي ورسم السكن انظر <a href="https://github.com/taza-ae/dubai-home-running-costs">dubai-home-running-costs</a>.</p>
+    </section>
+  </div>
+</div>
+
+<footer>
+  <p>من إعداد <a href="https://taza.ae/">Taza</a>، خريطة مجانية لمنازل دبي وأسعار بيعها وإيجارها. التعرفة تعرفة هيئة كهرباء ومياه دبي، تاريخ التحقق 24 ديسمبر 2026. هذه الصفحة لا ترسل أي بيانات: الحساب يجري في متصفحك.</p>
+</footer>
+</div>
+<script src="../data.js"></script>
+<script src="../model.js"></script>
+<script>window.PAGE_TEXT={"months":["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],"aed":"{n} درهم","ayear":"{n} درهم في السنة","range":"بين {a} و{b} درهم، بحسب المكيّف وتسرّب الهواء والتظليل","ofwhich":"منها التكييف {n} درهم","coolbill":"فاتورة التبريد {n} درهم","degree":"رفع درجة التكييف درجة واحدة يوفّر نحو {n} درهم في السنة ({p}%).","degreeup":"عند {t} °م لا يكاد هذا المنزل يحتاج إلى تبريد في النموذج.","kwh":"{n} ك.و.س","chart":"فاتورة الكهرباء شهرياً بالدرهم: التكييف وكل ما عداه","chartdc":"التكلفة شهرياً بالدرهم: فاتورة تبريد المناطق وفاتورة الكهرباء","points":{"coast":"قرب البحر، المدينة القديمة والخور","coast_west":"الساحل جنوب غرب المدينة باتجاه جبل علي","suburbs":"الضواحي خلف الساحل","inland":"الداخل باتجاه الصحراء"},"orient":{"mixed":"جهات مختلفة","north":"الشمال","east":"الشرق","south":"الجنوب","west":"الغرب"},"as":["الطقس: درجة حرارة الهواء والرطوبة لكل ساعة في السنوات {period} من بيانات ERA5 لهذه المنطقة من المدينة، وليس توقعاً{offset}.","المنزل: {area} م² مساحة، {wall} م² جدران خارجية منها {win}% زجاج{roof}، {people} أشخاص.","الحالة النموذجية: مكيّف ينقل {cop} ك.و.س من الحرارة لكل ك.و.س كهرباء، نصف تبديل هواء في الساعة، ستائر تحجب {shade}% من الشمس، وتُفتح النوافذ بدل التبريد إذا كان الخارج أبرد من الدرجة المضبوطة بـ{margin} °م على الأقل.","درجة التكييف ثابتة طوال اليوم وطوال السنة. المنزل المغلق والمطفأ تكييفه في الصيف يكلّف أقل من ذلك.","الكهرباء محسوبة بتعرفة الشرائح السكنية للهيئة ({s1} و{s2} و{s3} و{s4} فلساً لكل ك.و.س، شريحة بعد شريحة) ورسم الوقود {fs} فلس وضريبة 5%. تكلفة التكييف هي الفرق بين الفاتورة معه وبدونه."],"roof":"، {r} م² سقف","tonshint":"المعتاد لمنزل بهذه المساحة: من {a} إلى {b} أطنان. تقدير النموذج للحمل الأقصى: {m}.","rangedc":"بين {a} و{b} درهم، بحسب الأطنان المتعاقد عليها وتسرّب الهواء والتظليل","dcparts":"بنود فاتورة تبريد المناطق الثلاثة في السنة","dcuse":"الاستهلاك: {h} طن ساعة بسعر {c} درهم زائد رسم وقود {f} درهم","dccap":"السعة: {t} طن بسعر {d} درهم","dcmeter":"العدّاد: {m} درهم في الشهر","dccapowner":"السعة، يدفعها المالك في هذه الحالة","dcvat":"شاملة ضريبة القيمة المضافة 5%. ","dctons":"الأطنان المتعاقد عليها تحدد الفاتورة","dctonsrow":"{t} طن","dcnote":"الأسعار هي التي <a href=\"https://www.empower.ae/customer-care/charges-explanation/\">تنشرها «إمباور»<\/a>، وتاريخ قراءتها {day}؛ وقد تختلف لدى المزوّدين الآخرين. الحد الأقصى الذي يضعه المنظّم للاستهلاك مع رسم الوقود {cap} درهم لكل طن ساعة. وحدات المراوح داخل الشقة تعمل على عدّاد الكهرباء وليست محسوبة.","offset":"؛ وعلى الساحل تُضاف {o} °م لأن قراءة ERA5 أقل من محطة المطار بهذا القدر","dcday":"24 ديسمبر 2026"};</script>
+<script src="../app.js"></script>
+</body>
+</html>

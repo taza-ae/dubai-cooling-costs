@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{self}}">
+<link rel="alternate" hreflang="en" href="{{base}}">
+<link rel="alternate" hreflang="ar" href="{{base}}ar/">
+<link rel="alternate" hreflang="x-default" href="{{base}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Taza">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{self}}">
+<meta property="og:image" content="{{base}}social.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:locale" content="{{locale}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b4a68'/%3E%3Cpath d='M16 6v20M7.3 11l17.4 10M7.3 21l17.4-10' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{{jsonld}}</script>
+<link rel="stylesheet" href="{{up}}page.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://taza.ae/" aria-label="taza.ae">taza.ae</a>
+  <nav aria-label="{{langlabel}}"><a class="lang" id="other-lang" href="{{other_href}}" hreflang="{{other_lang}}" lang="{{other_lang}}">{{other_name}}</a></nav>
+</header>
+<img class="hero" src="{{up}}room.webp" width="1100" height="964" alt="{{heroalt}}">
+<h1>{{h1}}</h1>
+<p class="lead">{{lead}}</p>
+
+<div class="grid">
+  <form class="card inputs" id="f" onsubmit="return false">
+    <label for="home">{{home}}</label>
+    <select id="home"></select>
+    <label for="envelope">{{envelope}}</label>
+    <select id="envelope"></select>
+    <div class="lab tval"><label for="thermostat" style="margin:0">{{thermostat}}</label><strong id="tshow">24 °C</strong></div>
+    <input id="thermostat" type="range" min="20" max="27" step="0.5" value="24">
+    <span class="lab">{{system}}</span>
+    <div class="seg" id="system"><button type="button" data-v="own" class="on">{{own}}</button><button type="button" data-v="district">{{district}}</button></div>
+    <div id="capbox" hidden>
+      <span class="lab">{{cap}}</span>
+      <div class="seg" id="cap"><button type="button" data-v="me" class="on">{{capme}}</button><button type="button" data-v="owner">{{capowner}}</button></div>
+      <label for="tons">{{tons}}</label>
+      <input id="tons" type="number" inputmode="decimal" min="0.1" max="60" step="0.1">
+      <p class="hint" id="tonshint"></p>
+      <p class="err" id="tonserr" hidden>{{tonserr}}</p>
+    </div>
+    <details>
+      <summary>{{more}}</summary>
+      <label for="point">{{point}}</label>
+      <select id="point"></select>
+      <label for="orientation">{{orientation}}</label>
+      <select id="orientation"></select>
+      <label for="other">{{other}}</label>
+      <input id="other" type="number" inputmode="numeric" min="0" max="5000" step="10">
+      <p class="err" id="othererr" hidden>{{othererr}}</p>
+      <label for="period">{{period}}</label>
+      <select id="period"></select>
+    </details>
+  </form>
+
+  <div>
+    <section class="card" aria-live="polite">
+      <h2>{{yearh}}</h2>
+      <p class="big" id="year"></p>
+      <p class="range" id="yearrange"></p>
+      <p class="muted low" id="low">{{low}}</p>
+      <div class="two">
+        <div><span>{{aug}}</span><strong id="augbill"></strong><span id="augcool"></span></div>
+        <div><span>{{jan}}</span><strong id="janbill"></strong><span id="jancool"></span></div>
+      </div>
+      <div class="legend"><span><b style="background:var(--cool)"></b><span>{{lcool}}</span></span><span><b style="background:var(--rest)"></b><span>{{lrest}}</span></span><span><i></i><span>{{lrange}}</span></span></div>
+      <div id="chart" role="img"></div>
+      <p class="muted" id="degree"></p>
+      <div class="note" id="dcnote" hidden></div>
+    </section>
+
+    <section class="card">
+      <h2>{{tableh}}</h2>
+      <table>
+        <thead><tr><th>{{cmonth}}</th><th class="n">{{ckwh}}</th><th class="n">{{ccool}}</th><th class="n">{{cbill}}</th></tr></thead>
+        <tbody id="rows"></tbody>
+        <tfoot><tr><td>{{total}}</td><td class="n" id="tk"></td><td class="n" id="tc"></td><td class="n" id="tb"></td></tr></tfoot>
+      </table>
+      <p class="muted">{{billnote}}</p>
+    </section>
+
+    <section class="card">
+      <h2>{{ash}}</h2>
+      <ul class="as" id="as"></ul>
+      <p class="muted">{{aslink}}</p>
+    </section>
+  </div>
+</div>
+
+<footer>
+  <p>{{foot}}</p>
+</footer>
+</div>
+<script src="{{up}}data.js"></script>
+<script src="{{up}}model.js"></script>
+<script>window.PAGE_TEXT={{text}};</script>
+<script src="{{up}}app.js"></script>
+</body>
+</html>
