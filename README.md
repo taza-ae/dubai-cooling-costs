@@ -6,6 +6,8 @@
 
 # Dubai cooling costs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25604595.svg)](https://doi.org/10.5281/zenodo.25604595)
+
 How much air conditioning (AC) adds to an electricity bill in Dubai, **month by month, as an open model**: cooling
 demand from 46 years of hourly temperature and humidity, a simple heat balance of the home, and the official DEWA
 slab tariff with its fuel surcharge. Five home types, three ways of building, any thermostat setting, a low and a high
@@ -34,6 +36,8 @@ built the sum in the open, where every assumption can be changed.
 </picture>
 
 *A model with stated assumptions, not advice and not a forecast of your bill. Your own meter prevails.*
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604595)
 
 ## What it says
 
@@ -235,6 +239,8 @@ all year on more tons than the flat uses. See the section above for what that bi
 ## How to credit
 
 > Source: Taza (https://taza.ae), dubai-cooling-costs
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604595
 
 Model results, tables, charts and text: CC BY 4.0. Code: MIT. The official series keep the licence of Dubai's open
 data portal. See [LICENSE.md](LICENSE.md), [SOURCES.md](SOURCES.md) and [CITATION.cff](CITATION.cff).

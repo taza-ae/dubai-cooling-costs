@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-cooling-costs"><img src="img/cover.png" alt="Dubai cooling costs: what the heat does to a home's electricity bill, month by month. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai cooling costs
@@ -15,6 +17,7 @@ results, not metered bills. Weighted with the city's flats and houses the typica
 
 **[Map of Dubai homes](https://taza.ae/)** ·
 [GitHub]({{GITHUB_URL}}) (the model in Python and JavaScript, the calculator, the method) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-cooling-costs)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-cooling-costs)<!--/kaggle-->
 
 *A model with stated assumptions, not advice and not a forecast of your bill.*
@@ -31,3 +34,17 @@ home); every assumption is in `assumptions.json` and the formulas in `METHOD.md`
 
 Results and text CC BY 4.0. Contains modified Copernicus Climate Change Service information; official series from
 Dubai's open data portal keep its licence. `SOURCES.md` lists every source.
+
+To cite: Taza, "Dubai cooling costs: what the heat does to a home's electricity bill, by month",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_cooling_costs,
+  author       = {{Taza}},
+  title        = {Dubai cooling costs: what the heat does to a home's electricity bill, by month},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-cooling-costs}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-cooling-costs}
+}
+```

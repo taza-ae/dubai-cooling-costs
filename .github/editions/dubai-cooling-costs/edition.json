@@ -1,7 +1,7 @@
 {
   "name": "dubai-cooling-costs",
   "github": "taza-ae/dubai-cooling-costs",
-  "doi": "",
+  "doi": "10.5281/zenodo.25604595",
   "title": "Dubai Cooling Costs by Month: an Open Model",
   "subtitle": "What air conditioning adds to a Dubai electricity bill, with ranges",
   "pretty_name": "Dubai cooling costs",
@@ -83,5 +83,6 @@
     "beginner",
     "pandas"
   ],
+  "update_frequency": "annually",
   "sources": "Hourly air temperature and dew point from ERA5 (contains modified Copernicus Climate Change Service information), read through dubai-climate; solar irradiance from the NASA POWER project; the DEWA residential tariff as recorded in dubai-home-running-costs; district cooling tariff from the provider's charges page and the caps of Dubai's regulator, read in December 2026; housing units from the Dubai Statistics Centre; building values from Najini et al. 2020 (doi:10.3390/su12218773); official series from Dubai's open data portal under the Dubai Open Data Licence. Every source with its terms is in SOURCES.md."
 }
