@@ -4,7 +4,7 @@
   "columns": {
    "home": "studio, flat_1br, flat_2br, townhouse_3br or villa_4br",
    "envelope": "current_rules, earlier_insulated or uninsulated",
-   "thermostat_c": "Thermostat setting, \u00b0C",
+   "thermostat_c": "Thermostat setting, °C",
    "case": "low (careful home), central (typical) or high (leaky, hot home)",
    "cooling_heat_kwh": "Heat the air conditioner removes, sensible and latent, kWh",
    "cooling_kwh": "Electricity used for cooling, kWh",
@@ -21,7 +21,7 @@
   "columns": {
    "home": "studio, flat_1br, flat_2br, townhouse_3br or villa_4br",
    "envelope": "current_rules, earlier_insulated or uninsulated",
-   "thermostat_c": "Thermostat setting, \u00b0C",
+   "thermostat_c": "Thermostat setting, °C",
    "case": "low (careful home), central (typical) or high (leaky, hot home)",
    "month": "Month, 1 to 12",
    "cooling_heat_kwh": "Heat the air conditioner removes, sensible and latent, kWh",
@@ -37,9 +37,65 @@
    "point": "coast, mid or inland",
    "period": "Years averaged, e.g. 2016-2025",
    "month": "Month, 1 to 12",
-   "base_c": "Base temperature, \u00b0C",
+   "base_c": "Base temperature, °C",
    "degree_hours": "Mean sum over the month's hours of degrees above the base",
    "hours_above": "Mean number of hours above the base"
+  }
+ },
+ "moisture_hours.csv": {
+  "description": "Moisture hours by point, period, month and indoor humidity, from hourly ERA5.",
+  "columns": {
+   "point": "coast, mid or inland",
+   "period": "Years averaged, e.g. 2016-2025",
+   "month": "Month, 1 to 12",
+   "indoor_g_per_kg": "Water in the indoor air the unit holds, grams per kilogram of dry air",
+   "moisture_hours": "Sum over the month's cooling hours of grams per kilogram by which outdoor air exceeds it"
+  }
+ },
+ "solar_by_month.csv": {
+  "description": "Mean solar irradiance over all hours, W/m2, from NASA POWER.",
+  "columns": {
+   "month": "Month, 1 to 12",
+   "horizontal_w_m2": "On a horizontal surface",
+   "north_w_m2": "On a wall facing north",
+   "east_w_m2": "On a wall facing east",
+   "south_w_m2": "On a wall facing south",
+   "west_w_m2": "On a wall facing west"
+  }
+ },
+ "residential_electricity_by_year.csv": {
+  "description": "DEWA residential customers and electricity consumption by year, tidied from Dubai's open data portal.",
+  "columns": {
+   "year": "Year",
+   "residential_customers": "Residential accounts",
+   "residential_gwh": "Residential consumption, GWh",
+   "kwh_per_customer": "Consumption per account, kWh",
+   "same_gwh_in_dewa_booklet": "Whether the same total stands in DEWA's statistics booklet"
+  }
+ },
+ "power_generation_by_month.csv": {
+  "description": "DEWA gross power generation by month with the month's cooling degree days.",
+  "columns": {
+   "year": "Year",
+   "month": "Month, 1 to 12",
+   "generation_mwh": "Generation, MWh",
+   "gwh_per_day": "Generation per day, GWh",
+   "cdd18": "Cooling degree days, base 18 °C",
+   "cdd24": "Cooling degree days, base 24 °C",
+   "temp_mean_c": "Mean temperature, °C",
+   "year_matches_published_total": "Whether the year's months sum to the published total"
+  }
+ },
+ "chiller_plant_by_month.csv": {
+  "description": "One metered chiller plant by month: cooling delivered and electricity used.",
+  "columns": {
+   "year": "Year",
+   "month": "Month, 1 to 12",
+   "cooling_ton_hours": "Cooling delivered, ton-hours",
+   "plant_kwh": "Electricity used by the plant, kWh",
+   "kwh_per_ton_hour": "Electricity per ton-hour, kWh",
+   "cdd18": "Cooling degree days, base 18 °C",
+   "cdd24": "Cooling degree days, base 24 °C"
   }
  }
 }
