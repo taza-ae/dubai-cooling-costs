@@ -25,14 +25,14 @@
 |---|---|---|---|
 | `najini2020` | H. Najini, M. Nour, S. Al-Zuhair, F. Ghaith, "Techno-Economic Analysis of Green Building Codes in United Arab Emirates Based on a Case Study Office Building", *Sustainability* 2020, 12, 8773, [doi:10.3390/su12218773](https://doi.org/10.3390/su12218773), Table 1 | U-values of walls, roof and glazing and the shading coefficient under Dubai's Al Sa'fat rules and for the reference building; infiltration rate | CC BY 4.0 (open access) |
 | `ashrae_people` | ASHRAE Handbook, Fundamentals, chapter "Nonresidential Cooling and Heating Load Calculations", Table 1, "Representative Rates at Which Heat and Moisture Are Given Off by Human Beings" | a seated adult in an apartment: 70 W of heat and 45 W of moisture | copyright ASHRAE; two figures cited |
-| `saudi_meps` | "Minimum energy performance standards" for split units in Saudi Arabia, Table 5 of [PMC7185004](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185004/) | since 2018 at least EER 11.8 at 35 °C and 8.30 at 46 °C for units up to 65,000 Btu/h | open access article, cited |
+| `saudi_meps` | "Transitioning to high efficiency air conditioning in Saudi Arabia: A benefit cost analysis for residential buildings", *Journal of Building Engineering* (2020), Table 5, minimum energy performance standards for split units: [PMC7185004](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185004/) | since 2018 at least EER 11.8 at 35 °C and 8.30 at 46 °C for units up to 65,000 Btu/h | open access article, cited |
 | `uae_s_5010` | UAE.S 5010-1 energy label for air conditioners, as set out in Intertek's guide to the UAE scheme | star bands of split units at 46 °C, EER 6.80 to 9.01 | cited |
 
 ## Consumption the model is compared with
 
 | Source | What is used | Terms |
 |---|---|---|
-| Dubai Statistics Centre, Housing and Building Statistics of the Emirate of Dubai, 2019, through the [KAPSARC data portal](https://datasource.kapsarc.org/explore/dataset/housing-and-building-statistics-of-emirate-of-dubai/) | 542,604 apartments, 120,545 villas, 5,979 Arabic houses of 686,480 housing units | figures cited with attribution |
+| Dubai Statistics Centre, Housing and Building Statistics of the Emirate of Dubai, 2019, through the [KAPSARC data portal](https://datasource.kapsarc.org/explore/dataset/housing-and-building-statistics-of-emirate-of-dubai/) | 542,604 apartments, 120,545 villas, 5,979 Arabic houses of 686,480 housing units | public domain, as the portal states |
 | A. Giusti, M. Almoosawi, "Impact of building characteristics and occupants' behaviour on the electricity consumption of households in Abu Dhabi (UAE)", *Energy and Buildings* 151 (2017), [S0378778817307454](https://www.sciencedirect.com/science/article/abs/pii/S0378778817307454) | 15 Emirati family villas in Abu Dhabi: 349 kWh per m² a year, cooling on day and night in most rooms of 12 of them | abstract cited |
 | assumption | stated in [`data/assumptions.json`](data/assumptions.json) with the reasoning | home sizes, efficiency of units, shading, presence, the three cases | ours |
 
