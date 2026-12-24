@@ -15,7 +15,7 @@ import glob
 import matplotlib.pyplot as plt
 import pandas as pd
 
-RELEASE = "v1.1.0"
+RELEASE = "v1.1.1"
 RAW = f"https://raw.githubusercontent.com/taza-ae/dubai-cooling-costs/{RELEASE}"
 
 

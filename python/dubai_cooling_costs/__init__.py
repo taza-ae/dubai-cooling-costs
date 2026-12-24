@@ -10,7 +10,7 @@ estimate(). The method is written out in METHOD.md. It is a model, not a meter: 
 import json
 import os
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(_HERE, "data.json"), encoding="utf-8") as _f:

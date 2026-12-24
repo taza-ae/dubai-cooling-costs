@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dubai-cooling-costs"
-version = "1.1.0"
+version = "1.1.1"
 description = "What air conditioning adds to a Dubai home's electricity bill, month by month: an open model with stated assumptions."
 readme = "README.md"
 license = {text = "MIT (code); CC BY 4.0 (data)"}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+No change to the data, the tables or the code: the release that is archived on Zenodo, so that this work can be cited
+by DOI.
+
 ## 1.1.0
 
 - **Beside DEWA's average the model is low, and the README now says so first.** Release 1.0.0 set its range of homes
