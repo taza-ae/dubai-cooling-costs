@@ -203,11 +203,14 @@ bill; see the section above for what that bill pays for and who carries the capa
 Model results, tables, charts and text: CC BY 4.0. Code: MIT. The official series keep the licence of Dubai's open
 data portal. See [LICENSE.md](LICENSE.md), [SOURCES.md](SOURCES.md) and [CITATION.cff](CITATION.cff).
 
-## Related work by Taza
+## More open data from Taza
 
-- [dubai-climate](https://github.com/taza-ae/dubai-climate): the hourly weather history this model runs on
-- [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs): every running cost of a Dubai
-  home; the DEWA tariff used here is its record, by reference
-- [uae-utility-tariffs](https://github.com/taza-ae/uae-utility-tariffs): the tariffs of the seven emirates side by side
-- [dubai-sunlight](https://github.com/taza-ae/dubai-sunlight): sun on a facade by orientation and month
-- [taza.ae](https://taza.ae/): the map of Dubai homes
+- [Dubai climate at home](https://github.com/taza-ae/dubai-climate): balcony evenings, hot nights and humidity by
+  month since 1940
+- [UAE utility tariffs](https://github.com/taza-ae/uae-utility-tariffs): electricity and water rates of the seven
+  emirates side by side, with a bill function for Python and JavaScript
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [Dubai sunlight](https://github.com/taza-ae/dubai-sunlight): hours and strength of sun on each side of a home,
+  month by month
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
