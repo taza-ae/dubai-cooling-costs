@@ -25,3 +25,4 @@ This is not advice and not a forecast of anyone's bill.
 
 - [Taza](https://taza.ae/): a free map of Dubai homes with prices and rents
 - [dubai-climate](https://github.com/taza-ae/dubai-climate), [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs), [uae-utility-tariffs](https://github.com/taza-ae/uae-utility-tariffs)
+- [All open data and tools from Taza](https://taza.ae/open-data/)
