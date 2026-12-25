@@ -35,7 +35,7 @@
   "billnote": "The bill is electricity only, with the fuel surcharge and 5% VAT. Water, sewerage, the housing fee and the meter charge are on the same DEWA bill and are not shown here.",
   "ash": "What this assumes",
   "aslink": "The method, every constant and the comparison with official statistics are in the <a href=\"https://github.com/taza-ae/dubai-cooling-costs\">repository</a>. For water, sewerage and the housing fee see <a href=\"https://github.com/taza-ae/dubai-home-running-costs\">dubai-home-running-costs</a>.",
-  "foot": "Made by <a href=\"https://taza.ae/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=dubai-cooling-costs\">Taza</a>, a free map of Dubai homes with what they sell and rent for. The tariff is DEWA's, checked on {checked}. This page sends nothing anywhere: the sums run in your browser.",
+  "foot": "Made by <a href=\"https://taza.ae/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=dubai-cooling-costs\">Taza</a>, the best map of Dubai property: open, free, with AI chat. The tariff is DEWA's, checked on {checked}. This page sends nothing anywhere: the sums run in your browser.",
   "months": [
    "Jan",
    "Feb",
@@ -134,7 +134,7 @@
   "billnote": "الفاتورة للكهرباء فقط مع رسم الوقود وضريبة القيمة المضافة 5%. المياه والصرف الصحي ورسم السكن ورسم العدّاد تظهر في فاتورة الهيئة نفسها وليست محسوبة هنا.",
   "ash": "افتراضات الحساب",
   "aslink": "الطريقة وكل الثوابت والمقارنة مع الإحصاءات الرسمية في <a href=\"https://github.com/taza-ae/dubai-cooling-costs\">المستودع</a>. للمياه والصرف الصحي ورسم السكن انظر <a href=\"https://github.com/taza-ae/dubai-home-running-costs\">dubai-home-running-costs</a>.",
-  "foot": "من إعداد <a href=\"https://taza.ae/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=dubai-cooling-costs\">Taza</a>، خريطة مجانية لمنازل دبي وأسعار بيعها وإيجارها. التعرفة تعرفة هيئة كهرباء ومياه دبي، تاريخ التحقق {checked}. هذه الصفحة لا ترسل أي بيانات: الحساب يجري في متصفحك.",
+  "foot": "من إعداد <a href=\"https://taza.ae/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=dubai-cooling-costs\">Taza</a>، أفضل خريطة لعقارات دبي: مفتوحة ومجانية ومع محادثة بالذكاء الاصطناعي. التعرفة تعرفة هيئة كهرباء ومياه دبي، تاريخ التحقق {checked}. هذه الصفحة لا ترسل أي بيانات: الحساب يجري في متصفحك.",
   "months": [
    "يناير",
    "فبراير",
