@@ -37,7 +37,7 @@ built the sum in the open, where every assumption can be changed.
 
 *A model with stated assumptions, not advice and not a forecast of your bill. Your own meter prevails.*
 
-**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604595)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604595) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-cooling-costs) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-cooling-costs)
 
 ## What it says
 
