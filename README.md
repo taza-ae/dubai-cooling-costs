@@ -242,6 +242,17 @@ all year on more tons than the flat uses. See the section above for what that bi
 
 In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604595
 
+```bibtex
+@misc{taza_dubai_cooling_costs,
+  author       = {{Taza}},
+  title        = {Dubai cooling costs: what the heat does to a home's electricity bill, by month},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-cooling-costs}},
+  doi          = {10.5281/zenodo.25604595},
+  note         = {Source: Taza (https://taza.ae), dubai-cooling-costs}
+}
+```
+
 Model results, tables, charts and text: CC BY 4.0. Code: MIT. The official series keep the licence of Dubai's open
 data portal. See [LICENSE.md](LICENSE.md), [SOURCES.md](SOURCES.md) and [CITATION.cff](CITATION.cff).
 
