@@ -27,6 +27,8 @@ built the sum in the open, where every assumption can be changed.
 
 **[Open the cooling cost calculator](https://taza-ae.github.io/dubai-cooling-costs/)** · [in Arabic](https://taza-ae.github.io/dubai-cooling-costs/ar/)
 
+For context, see [how often Dubai nights stay at or above 30 °C](https://taza.ae/research/dubai-hot-nights/).
+
 <p align="center"><img src="img/calculator.webp" alt="The calculator on a phone: moving the thermostat from 20 to 27 °C changes the yearly cooling cost and the bill of every month." width="320"></p>
 
 <picture>
